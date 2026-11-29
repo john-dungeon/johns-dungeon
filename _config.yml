@@ -14,5 +14,3 @@ defaults:
       layout: base
 exclude:
   - README.md
-  - dev-notes.md
-  - assets/PERSONAL-NOTES.md
