@@ -31,7 +31,7 @@ To survive for as long as you have, you've learned to fight ruthlessly, granting
 
 ***Dogfight.*** Immediately after you hit a creature with an attack roll on your turn, you can take a Bonus Action to use the Grapple or Shove option of your Unarmed Strike on that creature. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.
 
-***Resourceful.*** You have proficiency with improvised weapons. When you wield an improvised weapon, you can treat it as a Simple Melee weapon with the Finesse and Thrown (range 20/60 feet) properties and the Sap mastery property (you can use this property, and it doesn't count against the number of properties you can use with Weapon Mastery).
+***Resourceful.*** You have proficiency with improvised weapons. In addition, when you wield an improvised weapon, you can treat it as a Simple Melee weapon with the Finesse and Thrown (range 20/60 feet) properties and the Sap mastery property (you can use this property, and it doesn't count against the number of properties you can use with Weapon Mastery).
 
 ## Level 9: Text
 Text
