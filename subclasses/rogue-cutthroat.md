@@ -22,7 +22,7 @@ Your life experiences have taught you tenacity and tempered your will to survive
 
 ***Sneak Attack.*** When you use your Sneak Attack, you can expend a number of Grit Dice up to your Proficiency Bonus and add them to that Sneak Attack's extra damage.
 
-***Cunning Strike.*** Beginning when you reach Rogue level 5, you can substitute your Sneak Attack dice with Grit Dice for the die costs of your Cunning Strike options. When you do so, expend a number of Grit Dice for the Cunning Strike option instead of forgoing Sneak Attack dice.
+***Cunning Strike.*** Beginning when you reach Rogue level 5, you can substitute your Sneak Attack dice with Grit Dice for the die costs of your Cunning Strike options. When you do so, expend a number of Grit Dice for the Cunning Strike option and don't forgo an equal amount of Sneak Attack dice.
 
 ## Level 3: Cutthroat Style
 You've learned to fight with whatever is available, granting you these benefits.
