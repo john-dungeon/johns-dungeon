@@ -43,7 +43,7 @@ A wounded target or another creature within 5 feet of it can take an action to m
 ***Menace (Cost: 2d6).*** Each creature of your choice within 10 feet of you must succeed on a Wisdom saving throw or have the Frightened condition until the start of your next turn. A Frightened target can't take Reactions while you're within its line of sight.
 
 ## Level 13: Underhanded Tactics
-When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 3d6 damage with the attack if your target fulfills any of the following requirements: the target is Bloodied or has one or more of the following conditions: Blinded, Deafened, Frightened, Grappled, Incapacitated, Prone, or Restrained. The extra damage's type is the same as your Sneak Attack's damage type.
+When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 3d6 damage with the attack if your target is Bloodied or has one or more of the following conditions: Blinded, Deafened, Frightened, Grappled, Incapacitated, Prone, or Restrained. The extra damage's type is the same as your Sneak Attack's damage type.
 
 
 ## Level 17: Survival of the Fittest
