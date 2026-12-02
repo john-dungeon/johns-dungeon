@@ -24,7 +24,13 @@
   {%- assign it_extra = "" -%}
   {%- assign it_attunement_l = it_attunement | downcase -%}
   {%- if it_attunement_l == "true" -%}{%- assign it_extra = "Requires Attunement" -%}{%- endif -%}
-  {%- if it_note_rarity != "" -%}{%- assign it_extra = it_extra | append: it_note_rarity -%}{%- endif -%}
+  {%- if it_note_rarity != "" -%}
+   {%- assign it_note_first = it_note_rarity | slice: 0 -%}
+   {%- if it_extra != "" and it_note_first != ";" and it_note_first != "," -%}
+    {%- assign it_extra = it_extra | append: " " -%}
+   {%- endif -%}
+   {%- assign it_extra = it_extra | append: it_note_rarity -%}
+ {%- endif -%}
   {%- if it_extra != "" -%}{%- assign it_line1 = it_line1 | append: " (" | append: it_extra | append: ")" -%}{%- endif -%}
 {%- endif -%}
 
