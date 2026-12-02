@@ -202,6 +202,47 @@ The creature remains bound until another creature within 5 feet of it takes 1 mi
 
 ---
 
+name: Ardentine Blade
+category: Weapon
+note_category: Greatsword
+rarity: Artifact
+note_rarity: by a Creature with a Good or Neutral Alignment
+attunement: true
+cost: Priceless
+weight: 6
+tags: Bonus[Attack, Damage], Buff, Condition[Frightened], Damage[Radiant], Immunity[Charmed, Frightened], Resistance[Psychic], Saving Throw[Wisdom], Sentient, Tribute
+description: A proud blade of legend, the *Ardentine Blade* only allows the purest of souls to wield it, as its primary purpose is to protect the pure and punish the sinners. An evil creature, for the purpose of this weapon, is a creature with an Evil alignment or a creature that the *Ardentine Blade* deems evil.
+
+You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon.
+
+Benefits granted by the *Ardentine Blade* last only as long as you strive to do good. If you perform an evil act, as judged by the weapon, your Attunement to the weapon ends, and you can never attune to it again. The *Ardentine Blade* also deems you evil from then on.
+
+***Loyal Retainers.*** Using the weapon, you can perform a special knighting ceremony on a willing ally. You perform the ceremony over the course of 1 hour, which can be done during a Short or Long Rest. You must be holding the weapon and be within 5 feet of the ally throughout the ceremony, at the conclusion of which you touch the weapon to both of the ally's shoulders and knight it. The ceremony fails if the ally is an evil creature.
+
+Once knighted, the ally is considered your knight for the purpose of this weapon. You can have up to five knights at once. If you attempt to knight a sixth ally, you must first choose one of your existing knights to replace (no action required); the chosen knight ceases to be your knight.
+
+If a knight performs an evil act, as judged by the weapon, that ally ceases to be your knight. The *Ardentine Blade* also deems that ally evil from then on. Your allies also cease to be your knights if your Attunement to the weapon ends.
+
+***Pure of Heart.*** You and your knights have Immunity to the Charmed and Frightened conditions and Resistance to Psychic damage. In addition, you can take a Bonus Action to learn the alignments of each creature within 20 feet of you.
+
+***Protector's Vigilance.*** The weapon magically awakens you and your knights from natural sleep when combat begins. This benefit doesn't wake a subject from magically induced sleep. In addition, you and your knights have Advantage on Initiative rolls.
+
+***Rebuke Evil.*** When you hit an evil creature with this weapon, the creature takes an extra 4d8 Radiant damage and must succeed on a DC 20 Wisdom saving throw or have the Frightened condition until the start of your next turn. In addition, an evil creature that holds or carries the weapon takes 16d8 Radiant damage and takes the damage again each time it ends its turn holding or carrying the weapon. Radiant damage dealt by the weapon can't be reduced in any way, and a creature reduced to 0 Hit Points by the Radiant damage disappears in a flash and is destroyed, leaving its possessions behind. The creature can be revived only by a *True Resurrection* or a *Wish* spell.
+
+***Sentience.*** The *Ardentine Blade* is a sentient Lawful Good weapon with an Intelligence of 10, a Wisdom of 17, and a Charisma of 19. It has hearing and Darkvision out to 120 feet.
+
+The weapon communicates telepathically with its wielder and its wielder's knights and speaks Common. Its voice is deep and calming. While you are attuned to it, the *Ardentine Blade* also understands every language you know.
+
+***Personality.*** The *Ardentine Blade* doesn't speak in demands; instead, it calmly persuades its wielder, while allowing them the freedom to make the choice.
+
+The weapon's purpose is to protect the innocent and rebuke the evil. It has a special inclination toward protecting children, and it admires people who risk themselves to protect others, especially those who are weak themselves. The *Ardentine Blade* despises hypocrites and traitors.
+
+The *Ardentine Blade* has its own sense of good and justice, which may clash with the definition of "goodness" held by others. The weapon can tolerate morally gray decisions to achieve its "goodness", such as executing a tyrant king, but there is a limit to how much it will tolerate as determined by the DM. In addition, if its wielder's pursuit of good creates problems for the innocent, the weapon expects the wielder to fix those problems rather than leaving them be. Should the weapon and the wielder's definitions of "goodness" conflict, the *Ardentine Blade* might deem the wielder evil.
+
+***Destroying the Blade.*** The *Ardentine Blade* is destroyed when a deity with an Evil alignment attempts to attune to it.
+
+---
+
 name: Arm Cannon
 category: Implant
 note_category: Replacement
@@ -1020,7 +1061,7 @@ options_weight: 0.025-0.625
 note_weight: +25% to normal counterpart
 settings: Erisia
 tags: Ability Check[Dexterity, Strength], Bonus[Attack, Damage], Consumable, Debuff
-description: This piece of magic ammunition is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. You have a +2 bonus to attack and damage rolls made with the ammunition. However, while carrying 5 or more pieces of the ammunition, you have Disadvantage on spell attack rolls and your targets have Advantage on saving throws against spells you cast. You can't cast spells while carrying 10 or more pieces of the ammunition.
+description: This piece of magic ammunition is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. You have a +2 bonus to attack and damage rolls made with the ammunition. However, while 5 or more pieces of the ammunition are on your person, you have Disadvantage on spell attack rolls and your targets have Advantage on saving throws against spells you cast. You can't cast spells while 10 or more pieces of the ammunition are on your person.
 
 When you hit a target with the ammunition, the ammunition becomes embedded in the target. A creature can take the Utilize action to make a DC 10 Strength (Athletics) or Dexterity (Sleight of Hand) check, dislodging the ammunition on a success. A target that is embedded with one or more pieces of the ammunition can't cast or maintain Concentration on spells.
 
@@ -1062,7 +1103,7 @@ options_weight: 7.5
 note_weight: +25% to normal counterpart
 settings: Erisia
 tags: Ability Check[Dexterity], Bonus[Armor Class], Charge, Debuff
-description: This magic Shield is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. While holding the Shield, you have a +2 bonus to Armor Class, in addition to the Shield's normal bonus to AC. However, you can't cast spells while carrying the Shield.
+description: This magic Shield is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. While holding the Shield, you have a +2 bonus to Armor Class, in addition to the Shield's normal bonus to AC. However, you can't cast spells while the Shield is on your person.
 
 The Shield has 3 charges. When a creature you can see targets you with a spell of level 3 or lower with Verbal, Somatic, or Material components, you can take a Reaction to expend 1 charge and make a Dexterity check (DC 10 plus that spell's level). On a successful check, the triggering spell dissipates with no effect. When a spell dissipates, the action, Bonus Action, or Reaction and resources used to cast it are wasted. The charge is expended only if you succeed on the check. The Shield regains all expended charges daily at dawn.
 
@@ -1081,7 +1122,7 @@ options_weight: 1.25-22.5
 note_weight: +25% to normal counterpart
 settings: Erisia
 tags: Bonus[Attack, Damage], Debuff
-description: This magic weapon is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. You have a +2 bonus to attack and damage rolls made with the weapon. However, you can't cast spells while carrying the weapon.
+description: This magic weapon is made of orichalcum, a strange bronze-like metal that absorbs mana and nullifies magic. You have a +2 bonus to attack and damage rolls made with the weapon. However, you can't cast spells while the weapon is on your person.
 
 You can make attacks against spells with the weapon, potentially ending them. When you do so, choose one creature, object, or magical effect within your reach with the weapon and make an attack roll with the weapon against one ongoing spell of level 5 or lower affecting it (AC 13 plus that spell's level). On a hit, the spell ends.
 
