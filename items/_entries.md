@@ -206,7 +206,7 @@ name: Ardentine Blade
 category: Weapon
 note_category: Greatsword
 rarity: Artifact
-note_rarity: by a Creature with a Good or Neutral Alignment
+note_rarity: by a Creature Who Isn't Deemed Evil by the Weapon
 attunement: true
 cost: Priceless
 weight: 6
