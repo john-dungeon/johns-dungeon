@@ -1,6 +1,6 @@
 template: item
 noun: items
-tags: [universal, Bonus, Charge, Command Word, Consumable, Cover, Cursed, Magic Item, Mastery Property, Setting-Specific, Special Mastery Property, Special Property, Spell, Variant, Weapon Property]
+tags: [universal, Bonus, Charge, Command Word, Consumable, Cover, Cursed, Magic Item, Mastery Property, Sentient, Setting-Specific, Special Mastery Property, Special Property, Spell, Variant, Weapon Property]
 auto_tags:
   - { tag: Magic Item, field: rarity }
   - { tag: Setting-Specific, field: settings }
