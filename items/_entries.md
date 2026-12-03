@@ -392,7 +392,7 @@ rarity: Rare
 attunement: false
 cost: 3333
 weight: 0
-tags: Consumable, Revival, Spell
+tags: Buff, Consumable, Revival, Spell
 description: This inky lotus emits an unsettling aura and stinks of death. If you can stomach it, it will certainly save your life. As a Utilize action, you can eat the lotus and gain the effects of the *Death Ward* spell for 24 hours.
 
 Alternatively, you can take a Utilize action to grind the lotus into a paste and feed it to a creature that has died within the last minute. That creature revives with 1 Hit Point. The lotus can't revive a creature that has died of old age, nor does it restore any missing body parts.
@@ -436,6 +436,19 @@ weight: Varies
 options_weight: 0.02-0.5
 tags: Area[Sphere], Consumable, Damage[Fire], Saving Throw[Dexterity]
 description: When you hit or miss with an attack roll using this piece of magic ammunition, the ammunition explodes and is destroyed. The target of the attack and each creature within 5 feet of it must make a DC 13 Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.
+
+---
+
+name: Blue Rose
+category: Wondrous Item
+rarity: Common
+attunement: false
+cost: 50
+weight: 0
+tags: Consumable, Debuff, Tribute
+description: This aquamarine rose has an ambiguous, indescribable smell and is surrounded by a veil of Transmutation magic. As a Utilize action, you can eat the rose, magically distorting your face for 1 hour. While your facial features are distorted, your face appears flat and resembles a crudely drawn smiley face, and you are unable to make other expressions. At the end of the duration, your face returns to normal.
+
+If you steep the rose's petals in hot water for at least 10 minutes, you can create a blue rose tea (8 ounces). As a Utilize action, you can drink the tea and gain the rose's effects for 4 hours.
 
 ---
 
@@ -682,6 +695,46 @@ tags: Consumable, Spell, Teleportation
 description: This ornate silver key measures about 2 inches in length and weighs about two ounces. Typically, 1d4 + 4 Dimension Keys are found together, bound by a silver keyring.
 
 You can turn the key in the air, as if unlocking a door, and cast the *Dimension Door* spell with it. Once the spell is cast, the key crumbles to dust. If the casting is interrupted, the key isn't lost.
+
+---
+
+name: Dirt Wyrm
+category: Wondrous Item
+rarity: Artifact
+attunement: true
+cost: Priceless
+weight: 300000000
+tags: Area[Cone, Sphere], Condition[Frightened, Stunned], Damage[Fire, Force], Immunity[Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Psychic, Radiant, Slashing, Thunder], Saving Throw[Dexterity, Wisdom], Tribute
+description: Also known as the Nidhogg, this item is a titanic flying galleon ship made of adamantine. The ship measures 880 feet from bowsprit to stern, with a beam of 250 feet and several horizontal masts extending 300 feet from its port and starboard. It wears a draconic figurehead and horizontal sails that look like colossal dragon wings, blotting out the sky as it cruises overhead. The ship also carries immortal spirits that operate and maintain it, massive heavy weapons, and several magical functions that make it an unstoppable war machine, earning it the titles of "Vessel of the Apocalypse" and "God-Slaying Ship".
+
+The ship has the following properties. For the purpose of the ship, the creature attuned to the ship is considered the captain, and any creatures the captain designates (no action required) are considered officers. The ship can have up to ten officers at a time, and the captain can revoke any creature's officer status (no action required).
+
+***Spirit Crew.*** The ship comes with an innumerable army of intangible, invulnerable spirits bound to it. The spirits are Tiny and appear as spectral floating hands. The spirits maintain the ship automatically and allow it to function even without a crew. The ship regains 1 Hit Point at the end of each minute if it has at least 1 Hit Point, as the spirits continuously repair it.
+
+While on the ship, the captain or any officers can issue commands to the spirits. The spirits can always hear these commands and will obey them, prioritizing the captain's commands if they conflict. The spirits can perform simple tasks that a human could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring drinks. The spirits can also pilot the ship, but they can't attack, fire the ship's cannons, or perform any other task that would directly damage a creature. The spirits can perform any number of tasks at a time, and each task is always completed at the start of the turn 1 round from when the command was issued.
+
+***Horn of Ragnarok.*** While on the ship, the captain can take a Magic action to sound the ship's apocalyptic horn, unleashing a deafening sound that instills dread in all that hear it. Each creature outside of the ship within 1 mile of it must make a DC 25 Wisdom saving throw. On a failed save, a creature has the Frightened condition for 1 minute. On a successful save, a creature is immune to this property for 24 hours. A Frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success.
+
+***Flame of Disaster.*** The ship's draconic figurehead doubles as a war machine. As a Magic action while on the ship, the captain can command the figurehead to unleash a 1,000-foot Cone of hellfire from itself in a direction of the captain's choice. Each creature in the area must make a DC 30 Dexterity saving throw, taking 30d6 Fire damage, which ignores Resistance and Immunity, on a failed save or half as much damage on a successful one. If this damage reduces a target to 0 Hit Points, the target and everything it is wearing and carrying, except for Artifacts, are disintegrated into black ash. The target can be revived only by a *True Resurrection* or a *Wish* spell. Once this property is used, it can't be used again until the next dawn.
+
+***Doomfall Cannon.*** The port and starboard sides of the ship each have twenty giant cannons, totaling forty cannons, evenly lined up on the deck directly below the top deck. These cannons are attached to the ship, each one 40 feet from adjacent cannons, and can't be moved. As a Magic action, the captain can command a cannon to fire while on the ship, or an officer can touch a cannon to fire it. When fired, a ball of magical force launches from the cannon and explodes in a 40-foot-radius Sphere centered on a point outside the ship within 5,000 feet of it. Each creature in the area must make a DC 20 Dexterity saving throw, taking 12d6 Force damage on a failed save or half as much damage on a successful save. On a failed save, a creature also has the Stunned condition until the end of its next turn. Once a cannon is fired, it can't be fired again until the next dawn.
+
+***Dimension Ripper.*** While on the ship, the captain can perform a ritual over the course of 1 hour, at the end of which the ship accelerates forward with a burst of speed and rips a hole between planes. The ship immediately enters the hole and appears just on the other side of it. The hole is just large enough to fit the ship and lasts until the end of the turn 3 rounds from when the hole was ripped.
+
+The hole leads to a different plane of existence of the captain's choice. The captain can specify a target destination in general terms, such as the City of Brass on the Elemental Plane of Fire or the palace of Dispater on the second level of the Nine Hells, and the hole in that plane appears in or near that destination, as determined by the DM.
+
+Once this property is used, it can't be used again for 7 days.
+
+***Force Shield.*** The ship is surrounded by an Invisible bubble of force, protecting everything on the ship. Nothing, except the Flame of Disaster and Doomfall Cannon properties, can physically pass through the bubble unless the captain allows it to. Any damage dealt to the bubble is dealt to the ship. If the ship is reduced to half of its Hit Point maximum or lower, this property is suppressed until the next dawn. In addition, this property is suppressed until the next dawn if a level 9 *Dispel Magic* spell or a *Wish* spell is cast on it.
+
+The bubble holds enough air for 80 years of breathing, divided by the number of breathing creatures inside. 10,000 breathing creatures deplete this air in 3 days.
+
+The ship is an airborne vehicle with the statistics shown in the table below. In addition, the ship has Immunity to all damage except Force damage.
+
+| Ship | Speed | Crew | Passengers | Cargo (Tons) | AC | HP | Damage Threshold | Cost |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Dirt Wyrm | 32 mph | — | 10,000 | 25,000 | 5 | 1,500 | 20 | Priceless |
+{: .catalog }
 
 ---
 
