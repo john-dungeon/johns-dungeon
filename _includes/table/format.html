@@ -3,6 +3,7 @@
   Types: money (i.e., 5 SP), weight (i.e., 1.2 oz.), cr (i.e., 1/2), signed (i.e., +3).
     With no type, a number gets the column's prefix and suffix.
   Anything that isn't a plain number (like "Varies") is shown as written.
+  Thousands commas come from table/group-digits.html.
 {%- endcomment -%}
 
 {%- assign fm_type = include.type | default: include.col.format -%}
@@ -52,8 +53,10 @@
       {%- comment -%} Show 2 instead of 2.0 when it's a whole number. {%- endcomment -%}
       {%- assign fm_floor = fm_shown | floor -%}
       {%- if fm_floor == fm_shown -%}{%- assign fm_shown = fm_floor -%}{%- endif -%}
+      {%- comment -%} Group the whole part with commas; any decimal part is added back after. {%- endcomment -%}
       {%- assign fm_parts = fm_shown | append: "" | split: "." -%}
-      {%- capture fm_shown_text %}{% include table/group-digits.html digits=fm_parts[0] %}{% endcapture -%}
+      {%- assign fm_shown_whole = fm_parts[0] -%}
+      {%- capture fm_shown_text %}{% include table/group-digits.html digits=fm_shown_whole %}{% endcapture -%}
       {%- if fm_parts[1] -%}
         {%- assign fm_shown_text = fm_shown_text | append: "." | append: fm_parts[1] -%}
       {%- endif -%}
