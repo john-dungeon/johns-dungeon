@@ -49,10 +49,8 @@
         {%- assign fm_unit = "lb." -%}
       {%- endif -%}
       {%- assign fm_shown = fm_value | times: fm_steps | round: 6 | ceil | divided_by: fm_steps -%}
-      {%- comment -%} Show 2 instead of 2.0 when it's a whole number. {%- endcomment -%}
       {%- assign fm_floor = fm_shown | floor -%}
       {%- if fm_floor == fm_shown -%}{%- assign fm_shown = fm_floor -%}{%- endif -%}
-      {%- comment -%} Group the whole part with commas; any decimal part is added back after. {%- endcomment -%}
       {%- assign fm_parts = fm_shown | append: "" | split: "." -%}
       {%- assign fm_shown_whole = fm_parts[0] -%}
       {%- capture fm_shown_text %}{% include table/group-digits.html digits=fm_shown_whole %}{% endcapture -%}
