@@ -27,16 +27,7 @@
         {%- assign fm_rest = fm_frac | slice: 2, fm_extra -%}
         {%- assign fm_cp_text = fm_cp | append: "." | append: fm_rest -%}
       {%- endif -%}
-      {%- assign fm_chars = fm_whole | split: "" -%}
-      {%- assign fm_size = fm_chars | size -%}
-      {%- assign fm_gold = "" -%}
-      {%- for fm_char in fm_chars -%}
-        {%- assign fm_left = fm_size | minus: forloop.index0 | modulo: 3 -%}
-        {%- if fm_left == 0 and forloop.first == false -%}
-          {%- assign fm_gold = fm_gold | append: "," -%}
-        {%- endif -%}
-        {%- assign fm_gold = fm_gold | append: fm_char -%}
-      {%- endfor -%}
+      {%- capture fm_gold %}{% include table/group-digits.html digits=fm_whole %}{% endcapture -%}
       {%- assign fm_has_cp = false -%}
       {%- if fm_cp > 0 or fm_extra > 0 -%}{%- assign fm_has_cp = true -%}{%- endif -%}
       {%- assign fm_items = "" -%}
@@ -61,7 +52,12 @@
       {%- comment -%} Show 2 instead of 2.0 when it's a whole number. {%- endcomment -%}
       {%- assign fm_floor = fm_shown | floor -%}
       {%- if fm_floor == fm_shown -%}{%- assign fm_shown = fm_floor -%}{%- endif -%}
-      {{- fm_shown }} {{ fm_unit -}}
+      {%- assign fm_parts = fm_shown | append: "" | split: "." -%}
+      {%- capture fm_shown_text %}{% include table/group-digits.html digits=fm_parts[0] %}{% endcapture -%}
+      {%- if fm_parts[1] -%}
+        {%- assign fm_shown_text = fm_shown_text | append: "." | append: fm_parts[1] -%}
+      {%- endif -%}
+      {{- fm_shown_text }} {{ fm_unit -}}
 
     {%- when "cr" -%}
       {%- case fm_raw -%}
