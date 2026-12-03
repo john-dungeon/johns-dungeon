@@ -725,9 +725,7 @@ The hole leads to a different plane of existence of the captain's choice. The ca
 
 Once this property is used, it can't be used again for 7 days.
 
-***Force Shield.*** The ship is surrounded by an Invisible bubble of force, protecting everything on the ship. Nothing, except the Flame of Disaster and Doomfall Cannon properties, can physically pass through the bubble unless the captain allows it to. Any damage dealt to the bubble is dealt to the ship. If the ship is reduced to half of its Hit Point maximum or lower, this property is suppressed until the next dawn. In addition, this property is suppressed until the next dawn if a level 9 *Dispel Magic* spell or a *Wish* spell is cast on it.
-
-The bubble holds enough air for 80 years of breathing, divided by the number of breathing creatures inside. 10,000 breathing creatures deplete this air in 3 days.
+***Force Shield.*** The ship is surrounded by an Invisible bubble of force, protecting everything on the ship. Nothing, except the Flame of Disaster and Doomfall Cannon properties, can physically pass through the bubble unless the captain allows it to. The bubble holds enough air for 80 years of breathing, divided by the number of breathing creatures inside. 10,000 breathing creatures deplete this air in 3 days. Any attacks made against or damage dealt to the bubble is considered to be targeting the ship. If the ship is reduced to half of its Hit Point maximum or lower, this property is suppressed until the next dawn. In addition, this property is suppressed until the next dawn if a level 9 *Dispel Magic* spell or a *Wish* spell is cast on it.
 
 The ship is an airborne vehicle with the statistics shown in the table below. In addition, the ship has Immunity to all damage except Force damage.
 
