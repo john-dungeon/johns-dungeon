@@ -217,7 +217,7 @@ You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon
 
 Benefits granted by the *Ardentine Blade* last only as long as you strive to do good. If you perform an evil act, as judged by the weapon, your Attunement to the weapon ends, and you can never attune to it again. The *Ardentine Blade* also deems you evil from then on.
 
-***Loyal Retainers.*** Using the weapon, you can perform a special knighting ceremony on a willing ally. You perform the ceremony over the course of 1 hour, which can be done during a Short or Long Rest. You must be holding the weapon and be within 5 feet of the ally throughout the ceremony, at the conclusion of which you touch the weapon to both of the ally's shoulders and knight it. The ceremony fails if the ally is an evil creature.
+***Loyal Retainers.*** Using the weapon, you can perform a special knighting ceremony on a willing ally. You perform the ceremony over the course of 1 hour, which can be done during a Short or Long Rest. You must be holding the weapon and be within 5 feet of the ally throughout the ceremony, at the conclusion of which you touch the weapon to the ally's shoulders and knight it. The ceremony fails if the ally is an evil creature.
 
 Once knighted, the ally is considered your knight for the purpose of this weapon. You can have up to five knights at once. If you attempt to knight a sixth ally, you must first choose one of your existing knights to replace (no action required); the chosen knight ceases to be your knight.
 
@@ -237,7 +237,7 @@ The weapon communicates telepathically with its wielder and its wielder's knight
 
 The weapon's purpose is to protect the innocent and rebuke the evil. It has a special inclination toward protecting children, and it admires people who risk themselves to protect others, especially those who are weak themselves. The *Ardentine Blade* despises hypocrites and traitors.
 
-The *Ardentine Blade* has its own sense of good and justice, which may clash with the definition of "goodness" held by others. The weapon can tolerate morally gray decisions to achieve its "goodness", such as executing a tyrant king, but there is a limit to how much it will tolerate as determined by the DM. In addition, if its wielder's pursuit of good creates problems for the innocent, the weapon expects the wielder to fix those problems rather than leaving them be. Should the weapon and the wielder's definitions of "goodness" conflict, the *Ardentine Blade* might deem the wielder evil.
+The *Ardentine Blade* has its own sense of good and justice, which may clash with the definition of "goodness" held by others. The weapon can tolerate morally gray decisions to achieve its "goodness", such as executing a tyrant king, but there is a limit to how much it will tolerate as determined by the DM. In addition, if its wielder's pursuit of good creates problems for the innocent, the weapon expects the wielder to fix those problems rather than leaving them be. Should the weapon and the wielder's definitions of "goodness" conflict, the *Ardentine Blade* might deem the wielder evil, though not without prior warning.
 
 ***Destroying the Blade.*** The *Ardentine Blade* is destroyed when a deity with an Evil alignment attempts to attune to it.
 
