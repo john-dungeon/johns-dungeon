@@ -1,0 +1,17 @@
+{%- comment -%}
+  Digit Grouper
+  Params: digits (required)
+  Adds a comma every three places. i.e., "1234567" becomes "1,234,567".
+{%- endcomment -%}
+
+{%- assign dg_chars = include.digits | split: "" -%}
+{%- assign dg_size = dg_chars | size -%}
+{%- assign dg_out = "" -%}
+{%- for dg_char in dg_chars -%}
+  {%- assign dg_left = dg_size | minus: forloop.index0 | modulo: 3 -%}
+  {%- if dg_left == 0 and forloop.first == false -%}
+    {%- assign dg_out = dg_out | append: "," -%}
+  {%- endif -%}
+  {%- assign dg_out = dg_out | append: dg_char -%}
+{%- endfor -%}
+{{- dg_out -}}
