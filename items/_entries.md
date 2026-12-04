@@ -707,17 +707,17 @@ weight: 300000000
 tags: Area[Cone, Sphere], Condition[Frightened, Stunned], Damage[Fire, Force], Immunity[Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Psychic, Radiant, Slashing, Thunder], Saving Throw[Dexterity, Wisdom], Tribute
 description: Also known as the Nidhogg, this item is a titanic flying galleon ship made of adamantine. The ship measures 880 feet from bowsprit to stern, with a beam of 250 feet and several horizontal masts extending 300 feet from its port and starboard. It wears a draconic figurehead and horizontal sails that look like colossal dragon wings, blotting out the sky as it cruises overhead. The ship also carries immortal spirits that operate and maintain it, massive heavy weapons, and several magical functions that make it an unstoppable war machine, earning it the titles of "Vessel of the Apocalypse" and "God-Slaying Ship".
 
-The ship has the following properties. For the purpose of the ship, the creature attuned to the ship is considered the captain, and any creatures the captain designates (no action required) are considered officers. The ship can have up to ten officers at a time, and the captain can revoke any creature's officer status (no action required).
+The ship has the following properties. For the purpose of the ship, the creature attuned to the ship is considered the captain, and any creatures the captain designates (no action required) are considered officers. The ship can have up to ten officers at a time, and the captain can revoke any creature's officer status (no action required). Every creature's officer status is automatically revoked if your Attunement to the ship ends.
 
-***Spirit Crew.*** The ship comes with an innumerable army of intangible, invulnerable spirits bound to it. The spirits are Tiny and appear as spectral floating hands. The spirits maintain the ship automatically and allow it to function even without a crew. The ship regains 1 Hit Point at the end of each minute if it has at least 1 Hit Point, as the spirits continuously repair it.
+***Spirit Crew.*** The ship comes with an innumerable army of intangible, invulnerable spirits bound to it. The spirits are Tiny and appear as spectral floating hands. The spirits maintain the ship automatically and allow it to function even without a crew. The ship regains 1 Hit Point at the end of each minute if it has at least 1 Hit Point, as the spirits continuously repair it. This property continues to function even if your Attunement to the ship ends.
 
 While on the ship, the captain or any officers can issue commands to the spirits. The spirits can always hear these commands and will obey them, prioritizing the captain's commands if they conflict. The spirits can perform simple tasks that a human could do, such as fetching things, cleaning, mending, folding clothes, lighting fires, serving food, and pouring drinks. The spirits can also pilot the ship, but they can't attack, fire the ship's cannons, or perform any other task that would directly damage a creature. The spirits can perform any number of tasks at a time, and each task is always completed at the start of the turn 1 round from when the command was issued.
 
 ***Horn of Ragnarok.*** While on the ship, the captain can take a Magic action to sound the ship's apocalyptic horn, unleashing a deafening sound that instills dread in all that hear it. Each creature outside of the ship within 1 mile of it must make a DC 25 Wisdom saving throw. On a failed save, a creature has the Frightened condition for 1 minute. On a successful save, a creature is immune to this property for 24 hours. A Frightened creature repeats the save at the end of each of its turns, ending the effect on itself on a success.
 
-***Flame of Disaster.*** The ship's draconic figurehead doubles as a war machine. As a Magic action while on the ship, the captain can command the figurehead to unleash a 1,000-foot Cone of hellfire from itself in a direction of the captain's choice. Each creature in the area must make a DC 30 Dexterity saving throw, taking 30d6 Fire damage, which ignores Resistance and Immunity, on a failed save or half as much damage on a successful one. If this damage reduces a target to 0 Hit Points, the target and everything it is wearing and carrying, except for Artifacts, are disintegrated into black ash. The target can be revived only by a *True Resurrection* or a *Wish* spell. Once this property is used, it can't be used again until the next dawn.
+***Flame of Disaster.*** The ship's draconic figurehead doubles as a war machine. As a Magic action while on the ship, the captain can command the figurehead to unleash a 1,000-foot Cone of hellfire from itself in a direction away from the ship. Each creature in the area must make a DC 30 Dexterity saving throw, taking 30d6 Fire damage, which ignores Resistance and Immunity, on a failed save or half as much damage on a successful one. If this damage reduces a target to 0 Hit Points, the target and everything it is wearing and carrying, except for Artifacts, are disintegrated into black ash. The target can be revived only by a *True Resurrection* or a *Wish* spell. Once this property is used, it can't be used again until the next dawn.
 
-***Doomfall Cannon.*** The port and starboard sides of the ship each have twenty giant cannons, totaling forty cannons, evenly lined up on the deck directly below the top deck. These cannons are attached to the ship, each one 40 feet from adjacent cannons, and can't be moved. As a Magic action, the captain can command a cannon to fire while on the ship, or an officer can touch a cannon to fire it. When fired, a ball of magical force launches from the cannon and explodes in a 40-foot-radius Sphere centered on a point outside the ship within 5,000 feet of it. Each creature in the area must make a DC 20 Dexterity saving throw, taking 12d6 Force damage on a failed save or half as much damage on a successful save. On a failed save, a creature also has the Stunned condition until the end of its next turn. Once a cannon is fired, it can't be fired again until the next dawn.
+***Doomfall Cannon.*** The port and starboard sides of the ship each have twenty giant cannons, totaling forty cannons, evenly lined up on the deck directly below the top deck. These cannons are attached to the ship, each one 40 feet from adjacent cannons, and can't be moved. As a Magic action, the captain can command a cannon to fire while on the ship, or an officer can touch a cannon to fire it. When fired, a ball of magical force launches from the cannon and explodes in a 40-foot-radius Sphere centered on a point outside the ship within 1 mile of it; a cannon on the port or starboard side can only target a Sphere on that side of the ship, not on the other side. Each creature in the area must make a DC 20 Dexterity saving throw, taking 12d6 Force damage on a failed save or half as much damage on a successful save. On a failed save, a creature also has the Stunned condition until the end of its next turn. Once a cannon is fired, it can't be fired again until the next dawn.
 
 ***Dimension Ripper.*** While on the ship, the captain can perform a ritual over the course of 1 hour, at the end of which the ship accelerates forward with a burst of speed and rips a hole between planes. The ship immediately enters the hole and appears just on the other side of it. The hole is just large enough to fit the ship and lasts until the end of the turn 3 rounds from when the hole was ripped.
 
@@ -725,7 +725,7 @@ The hole leads to a different plane of existence of the captain's choice. The ca
 
 Once this property is used, it can't be used again for 7 days.
 
-***Force Shield.*** The ship is surrounded by an Invisible bubble of force, protecting everything on the ship. Nothing, except the Flame of Disaster and Doomfall Cannon properties, can physically pass through the bubble unless the captain allows it to. The bubble holds enough air for 80 years of breathing, divided by the number of breathing creatures inside. 10,000 breathing creatures deplete this air in 3 days. Any attacks made against or damage dealt to the bubble is considered to be targeting the ship. If the ship is reduced to half of its Hit Point maximum or lower, this property is suppressed until the next dawn. In addition, this property is suppressed until the next dawn if a level 9 *Dispel Magic* spell or a *Wish* spell is cast on it.
+***Force Shield.*** The ship is surrounded by an Invisible bubble of force, protecting everything on the ship. Nothing, except the Flame of Disaster and Doomfall Cannon properties, can physically pass through the bubble unless the captain allows it to (no action required). The bubble holds enough air for 80 years of breathing, divided by the number of breathing creatures inside. 10,000 breathing creatures deplete this air in 3 days. The bubble is part of the ship, so attacking or damaging the bubble affects the ship. If the ship is reduced to half of its Hit Point maximum or lower, this property is suppressed until the next dawn. In addition, this property is suppressed until the next dawn if a level 9 *Dispel Magic* spell or a *Wish* spell is cast on it.
 
 The ship is an airborne vehicle with the statistics shown in the table below. In addition, the ship has Immunity to all damage except Force damage.
 
@@ -795,6 +795,31 @@ description: When you make a D20 Test, you can call upon the magic of this rabbi
 
 ---
 
+name: Fu's Pulse Shotgun
+category: Weapon
+note_category: Shotgun
+rarity: Uncommon
+attunement: false
+cost: 5000
+weight: 7
+tags: Bonus[Attack, Damage], Damage[Force], Forced Movement, Saving Throw[Strength]
+description: You gain a +1 bonus to attack rolls and damage rolls made with this weapon, which deals Force damage instead of Piercing damage. Once per turn when you hit a target with a ranged attack roll using the weapon, you can force it to make a DC 13 Strength saving throw. On a failed save, the target is pushed up to 20 feet away from you.
+
+***Enhanced Impact.*** When a target fails its save against the weapon, you can trigger an enhanced kinetic blast. The target takes an extra 2d8 Force damage and it can be pushed up to an additional 20 feet away from you. You can use this property three times, and you regain all expended uses daily at dawn.
+
+---
+
+name: Garhan's Fez of Noble Etiquette
+category: Wondrous Item
+rarity: Rare
+attunement: true
+cost: 4000
+weight: 0
+tags: Buff, Tribute
+description: This crimson felt fez with a black silk tassel looks very suave on your head. Your Wisdom and Charisma scores are 19 while you wear the fez. It has no effect on an ability score of yours if that ability score is 19 or higher without it. In addition, whenever you make a Charisma (Persuasion) check while wearing the fez, you can treat a d20 roll of 7 or lower as an 8.
+
+---
+
 name: Gauntlet
 prefix_category: Simple Melee
 category: Weapon
@@ -851,6 +876,17 @@ tags: Buff, Consumable
 description: You have Advantage on attack rolls made with this magic weapon. In addition, the weapon ignores Resistance to its damage type.
 
 ***Fragile.*** If you roll a 1 on any d20 rolled as part of an attack roll using this weapon, the weapon shatters into pieces immediately after the attack hits or misses; this includes any rerolled dice or additional dice rolled for Advantage or Disadvantage. For example, if you make an attack roll using this weapon with Advantage and roll a 17 and a 1 for it, you use the 17 for the attack. However, the weapon still shatters after you hit or miss.
+
+---
+
+name: Goblin Pebble
+category: Wondrous Item
+rarity: Common
+attunement: false
+cost: 100
+weight: 0
+tags: Area[Emanation], Light[Bright Light, Dim Light], Tribute
+description: This pebble has a green luster and a strange smell that faintly exudes from it, specifically evoking memories of a busy seaside tavern, even if you've never been to one before. Whenever a Goblinoid, Orc, or another green-skinned Humanoid or human-shaped creature enters a 120-foot Emanation around the pebble, the pebble glows and sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The pebble returns to normal if no creatures of those kinds are in the Emanation.
 
 ---
 
@@ -913,6 +949,33 @@ cost: 200
 weight: 1
 tags: Area[Sphere], Consumable, Damage[Lightning], Saving Throw[Dexterity]
 description: When you take the Attack action, you can replace one of your attacks with throwing Lightning in a Bottle at a point up to 60 feet away, where it explodes and creates a loud clap of thunder audible out to 300 feet. Each creature in a 10-foot-radius Sphere centered on that point makes a DC 13 Dexterity saving throw, taking 5d6 Lightning damage on a failed save or half as much damage on a successful one.
+
+---
+
+name: Lily's Mechanical Wings
+category: Wondrous Item
+rarity: Rare
+attunement: true
+cost: 5000
+weight: 25
+tags: Charge, Special Speed[Fly], Tribute
+description: This suit has mechanical, insect-like wings attached to its back. You can take a Utilize action to don the wings or doff them. The wings have 3 charges and regain 1 expended charge daily at dawn. While wearing the wings, you can take a Magic action to expend 1 charge, gaining a Fly Speed of 60 feet for 1 hour. If you are flying when the duration expires, you descend at a rate of 30 feet per round until you land, instead of falling.
+
+---
+
+name: Liuren's Shortsword of Bad Decisions
+category: Weapon
+note_category: Shortsword
+rarity: Rare
+attunement: true
+cost: 3010
+weight: 2
+tags: Bonus[Attack, Damage], Buff, Cursed, Damage[Force], Debuff, Tribute
+description: You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon. In addition, during the first round of each combat, you have Advantage on melee attack rolls made with the weapon, and they deal an extra 3d8 Force damage on a hit.
+
+***Curse.*** This weapon is cursed, and becoming attuned to it extends the curse to you. As long as you remain cursed, you are unwilling to part with the weapon, keeping it within reach at all times. You also have Disadvantage on attack rolls with weapons other than this one.
+
+While attuned to this weapon, your Wisdom score changes to 6, and your Hit Point maximum is halved. The curse has no effect on your Wisdom score if it is equal to or less than the curse's score.
 
 ---
 
@@ -1300,6 +1363,18 @@ The potion's rarity and purchase cost, the number of Hit Points it restores, and
 | +4 | Very Rare | 6 | Yes | 30,000 GP |
 | +5 | Legendary | 10 | Yes | 150,000 GP |
 {: .catalog }
+
+---
+
+name: Pulse Shotgun
+category: Weapon
+note_category: Shotgun
+rarity: Uncommon
+attunement: false
+cost: 5000
+weight: 7
+tags: Bonus[Attack, Damage], Damage[Force], Forced Movement
+description: You gain a +1 bonus to attack rolls and damage rolls made with this weapon, which deals Force damage instead of Piercing damage. When you hit a target with a ranged attack roll using the weapon, you can push the target up to 10 feet away from you.
 
 ---
 
