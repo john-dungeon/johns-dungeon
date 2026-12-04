@@ -1450,6 +1450,17 @@ Statistics for the Sailing Ship appear in the Player's Handbook. If the Sailing 
 
 ---
 
+name: Steglas's Bizarre Suit
+category: Wondrous Item
+rarity: Uncommon
+attunement: false
+cost: 1500
+weight: 4
+tags: Buff, Tribute
+description: This suit is a brightly colored jester's outfit, with a yellow base, puffy pink ruff and cuffs, red and blue buttons, orange leggings, and red boots. If you make a Charisma (Performance) check to distract one or more creatures that can see you while you're wearing the suit, the d20 roll automatically becomes a 20. Once you use this property, you can't do so again for 1 hour.
+
+---
+
 name: Stick of Stabbing
 category: Weapon
 note_category: Dagger
