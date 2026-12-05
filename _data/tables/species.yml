@@ -22,6 +22,7 @@ columns:
   - key: type
     label: Creature Type
     type: list
+    plain: true
     order: creature_types
   - key: size
     label: Size
