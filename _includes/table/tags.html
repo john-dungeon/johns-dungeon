@@ -25,7 +25,16 @@
 
   {%- elsif tg_rule.copy -%}
     {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_rule.field %}{% endcapture -%}
-    {%- assign tg_new = tg_value -%}
+    {%- if tg_rule.parens -%}
+      {%- assign tg_pieces = tg_value | split: "," -%}
+      {%- for tg_piece in tg_pieces -%}
+        {%- unless tg_piece contains "(" -%}{%- continue -%}{%- endunless -%}
+        {%- assign tg_inner = tg_piece | split: "(" | last | split: ")" | first | strip -%}
+        {%- assign tg_new = tg_new | append: tg_inner | append: "," -%}
+      {%- endfor -%}
+    {%- else -%}
+      {%- assign tg_new = tg_value -%}
+    {%- endif -%}
 
   {%- else -%}
     {%- capture tg_hit %}{% include table/rule-match.html packed=include.packed rule=tg_rule %}{% endcapture -%}
