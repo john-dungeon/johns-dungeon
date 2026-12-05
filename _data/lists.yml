@@ -40,6 +40,5 @@ tag_groups:
   Saving Throw: [abilities]
   Special Sense: [special_senses]
   Special Speed: [special_speeds]
-  Subspecies: [parent_species] # Built automatically from each listed "parent"
   Vulnerability: [damage_types]
   Weapon Property: [weapon_properties]
