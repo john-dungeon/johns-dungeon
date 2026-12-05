@@ -24,6 +24,21 @@
 {%- endfor -%}
 {%- assign st_all_packed = st_all_text | split: "¶¶" -%}
 
+{%- assign st_list_items = "" | split: "" -%}
+{%- for st_list in st_cfg.value_lists -%}
+  {%- assign st_list_field = st_list[1] -%}
+  {%- assign st_values = "" | split: "" -%}
+  {%- for st_other in st_all_packed -%}
+    {%- capture st_value %}{% include table/field.html packed=st_other key=st_list_field %}{% endcapture -%}
+    {%- if st_value != "" -%}{%- assign st_values = st_values | push: st_value -%}{%- endif -%}
+  {%- endfor -%}
+  {%- assign st_values_json = st_values | uniq | sort_natural | jsonify -%}
+  {%- assign st_list_item = '"' | append: st_list[0] | append: '":' | append: st_values_json -%}
+  {%- assign st_list_items = st_list_items | push: st_list_item -%}
+{%- endfor -%}
+{%- assign st_list_body = st_list_items | join: "," -%}
+{%- assign st_lists_json = "{" | append: st_list_body | append: "}" -%}
+
 {%- assign st_rows_html = "" -%}
 {%- assign st_details_html = "" -%}
 {%- for st_packed in st_all_packed -%}
@@ -75,7 +90,7 @@
   {%- assign st_details_html = st_details_html | append: st_detail_html -%}
 {%- endfor -%}
 
-<div class="search-table" data-config="{{ st_cfg | jsonify | escape }}">
+<div class="search-table" data-config="{{ st_cfg | jsonify | escape }}" data-lists="{{ st_lists_json | escape }}">
   <div class="st-tools">
     <input type="search" class="st-search" placeholder="{{ st_cfg.placeholder | default: st_ui.table_placeholder | escape }}" aria-label="{{ st_ui.table_search | escape }}" autocomplete="off">
     <button type="button" class="st-filter-toggle" aria-expanded="false">{{ st_ui.table_filter }}</button>
