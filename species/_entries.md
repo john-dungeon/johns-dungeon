@@ -56,35 +56,21 @@ traits:
 
 ---
 
-name: Beastfolk
-description: Ignored, because this species has subspecies.
+name: TESTSPECIES
+description: TEST
 settings: Erisia
 
 ---
 
-name: Bearfolk
-description: Big, strong, and fond of honey.
-type: Humanoid
+name: TEST
+description: TEST
+type: Humanoid (Goblinoid), Monstrosity
 size: Medium
 speed: 30 feet
-parent: Beastfolk
+parent: TESTSPECIES
 settings: Erisia
 traits:
-- trait_1: Thick Fur
-  description: You have Resistance to Cold damage.
+- trait_1: TEST
+  description: TEST
 
 ---
-
-name: Zombie
-description: A species alteration that changes you into an undead.
-alteration: true
-traits:
-- trait_1: Rotting Flesh
-  description: You have Vulnerability to Radiant damage.
-
----
-
-name: Broken Test
-description: Two categories at once.
-parent: Beastfolk
-alteration: true
