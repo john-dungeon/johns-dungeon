@@ -13,7 +13,6 @@ item_types: [Adventuring Gear, Armor, Augment, Implant, Ingredient, Mount, Potio
 lights: [Bright Light, Dim Light, Darkness]
 mastery_properties: [Cleave, Graze, Nick, Push, Sap, Slow, Topple, Vex]
 obscured_areas: [Lightly Obscured, Heavily Obscured]
-parent_species: []
 rarities: ["n/a", Varies, Common, Uncommon, Rare, Very Rare, Legendary, Artifact]
 schools: [Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation]
 sizes: [Tiny, Small, Medium, Large, Huge, Gargantuan]
@@ -41,6 +40,6 @@ tag_groups:
   Saving Throw: [abilities]
   Special Sense: [special_senses]
   Special Speed: [special_speeds]
-  Subspecies: [parent_species]
+  Subspecies: [parent_species] # Built automatically from each listed "parent"
   Vulnerability: [damage_types]
   Weapon Property: [weapon_properties]
