@@ -2,9 +2,22 @@ search_fields: [description, traits]
 template: species
 noun: species
 tags: [universal, Bonus, Monstrous, Shape-Shifter, Spellcaster, Subspecies]
+auto_tags:
+  - { prefix: Subspecies, field: parent }
 columns:
   - key: name
     label: Name
+    note: { field: parent }
+  - key: category
+    label: Category
+    type: rank
+    order: [Species, Subspecies, Evolution, Alteration]
+    derive:
+      fallback: Species
+      rules:
+        - { value: Subspecies, field: parent }
+        - { value: Evolution, field: evolution, equals: "true" }
+        - { value: Alteration, field: alteration, equals: "true" }
   - key: type
     label: Creature Type
     type: list
