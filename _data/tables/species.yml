@@ -4,6 +4,8 @@ noun: species
 tags: [universal, Bonus, Monstrous, Shape-Shifter, Spellcaster, Subspecies]
 auto_tags:
   - { prefix: Subspecies, field: parent }
+value_lists:
+  parent_species: parent
 columns:
   - key: name
     label: Name
