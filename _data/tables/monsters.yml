@@ -15,7 +15,7 @@ auto_tags:
   - { prefix: Vulnerability, field: vulnerabilities, values: [damage_types] }
   - { prefix: Special Sense, field: senses, values: [special_senses] }
   - { prefix: Special Speed, field: speed, values: [special_speeds] }
-  - { copy: true, field: note_type } # Creature Sub-Type
+  - { copy: true, field: type, parens: true } # Creature Sub-Type
 markers:
   - symbol: "𖤓"
     tag: Legendary
