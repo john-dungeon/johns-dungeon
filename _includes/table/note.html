@@ -1,0 +1,15 @@
+{%- comment -%}
+  Column Note Text
+  Params: col (required), note (the value of the note's field)
+  Prints the text that goes after a value (e.g., " (Beastfolk)"), or nothing.
+  Settings (under the column's "note"):
+    field (the entry field the note comes from)
+    format (optional; " (%s)" by default, where %s becomes the note)
+    show_if (optional; the note is only shown when it equals this; by default it shows whenever it isn't blank)
+{%- endcomment -%}
+
+{%- assign nt_note_l = include.note | downcase -%}
+{%- assign nt_show_if = include.col.note.show_if | default: nt_note_l | downcase -%}
+{%- if include.note and include.note != "" and nt_note_l == nt_show_if -%}
+  {{- include.col.note.format | default: " (%s)" | replace: "%s", include.note -}}
+{%- endif -%}
