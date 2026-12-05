@@ -1,5 +1,5 @@
 import { t, toNumber } from './utils.js';
-import { TAG, splitTag, expandTags } from './tags.js';
+import { TAG, splitTag, joinTag, expandTags } from './tags.js';
 
 const TYPES = {
   text: {},
@@ -48,16 +48,27 @@ function buildTree(col) {
   return [...nodes.values()];
 }
 
+function withSubs(items, col, lists) {
+  const subs = col.subs || {};
+  return items.flatMap(item => {
+    const source = subs[item];
+    if (!source) return [item];
+    if (!lists[source]) console.warn(`Unknown list "${source}" in column "${col.key}"`);
+    return [item, ...(lists[source] || []).map(sub => joinTag(item, sub))];
+  });
+}
+
 function prepareColumn(col, index, lists) {
   col.type = col.type || 'text';
   col.index = index;
   Object.assign(col, TYPES[col.type]);
   if (col.match) col.exact = col.match === 'exact';
+  if (col.subs) col.nested = true;
 
   const shared = typeof col.order === 'string';
   const source = shared ? lists[col.order] : col.order;
   if (shared && !source) console.warn(`Unknown list "${col.order}" in column "${col.key}"`);
-  const items = (source || []).map(String);
+  const items = withSubs((source || []).map(String), col, lists);
 
   const slot = items.indexOf(AMOUNTS);
   const named = items.filter(item => item !== AMOUNTS);
