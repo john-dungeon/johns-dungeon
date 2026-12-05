@@ -4,7 +4,6 @@
 {%- capture ms_swarm %}{% include table/field.html packed=include.packed key="swarm" %}{% endcapture -%}
 {%- capture ms_swarm_name %}{% include table/field.html packed=include.packed key="rename_swarm" %}{% endcapture -%}
 {%- capture ms_type %}{% include table/field.html packed=include.packed key="type" %}{% endcapture -%}
-{%- capture ms_note_type %}{% include table/field.html packed=include.packed key="note_type" %}{% endcapture -%}
 {%- capture ms_alignment %}{% include table/field.html packed=include.packed key="alignment" %}{% endcapture -%}
 {%- capture ms_ac %}{% include table/field.html packed=include.packed key="ac" %}{% endcapture -%}
 {%- capture ms_initiative %}{% include table/field.html packed=include.packed key="initiative" %}{% endcapture -%}
@@ -58,7 +57,6 @@
 {%- capture ms_size_text %}{% include table/join-words.html items=ms_size word="or" %}{% endcapture -%}
 {%- capture ms_type_text %}{% include table/join-words.html items=ms_type word="and" plural=ms_is_swarm %}{% endcapture -%}
 {%- assign ms_summary = ms_size_text | append: " " | append: ms_type_text -%}
-{%- if ms_note_type != "" -%}{%- assign ms_summary = ms_summary | append: " (" | append: ms_note_type | append: ")" -%}{%- endif -%}
 {%- if ms_is_swarm -%}
   {%- assign ms_group_word = ms_swarm_name | default: "Swarm" -%}
   {%- assign ms_summary = ms_group_word | append: " of " | append: ms_summary -%}
