@@ -7,14 +7,15 @@ import { buildPanel } from './panel.js';
 import { createDialog } from './dialog.js';
 import { watchHash } from './deeplink.js';
 
-const LISTS = globalThis.SITE_LISTS || {};
+const SHARED_LISTS = globalThis.SITE_LISTS || {};
 
 function init(root) {
   if (root.dataset.ready) return;
   root.dataset.ready = 'true';
 
   const config = JSON.parse(root.dataset.config);
-  const { columns, byKey, nameKey, tagCol } = prepareColumns(config, LISTS);
+  const lists = { ...SHARED_LISTS, ...JSON.parse(root.dataset.lists || '{}') };
+  const { columns, byKey, nameKey, tagCol } = prepareColumns(config, lists);
 
   const limits = {
     min: intOr(config.limit_min, 50),
