@@ -55,6 +55,10 @@
     {%- capture st_cell %}{% include table/value.html packed=st_packed col=st_col %}{% endcapture -%}
     {%- assign st_opt_key = "options_" | append: st_col.key -%}
     {%- capture st_opts_raw %}{% include table/field.html packed=st_packed key=st_opt_key %}{% endcapture -%}
+    {%- if st_col.derive -%}
+      {%- capture st_derived %}{% include table/derive.html packed=st_packed col=st_col %}{% endcapture -%}
+      {%- if st_derived contains "[" -%}{%- assign st_opts_raw = st_derived -%}{%- endif -%}
+    {%- endif -%}
     {%- capture st_opts_text %}{% include table/list.html csv=st_opts_raw sep=", " %}{% endcapture -%}
     {%- capture st_note_raw %}{% if st_col.note %}{% include table/field.html packed=st_packed key=st_col.note.field %}{% endif %}{% endcapture -%}
 
