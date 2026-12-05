@@ -1,4 +1,8 @@
-{%- capture val_raw %}{% include table/field.html packed=include.packed key=include.col.key %}{% endcapture -%}
+{%- if include.col.derive -%}
+  {%- capture val_raw %}{% include table/derive.html packed=include.packed col=include.col %}{% endcapture -%}
+{%- else -%}
+  {%- capture val_raw %}{% include table/field.html packed=include.packed key=include.col.key %}{% endcapture -%}
+{%- endif -%}
 {%- if include.col.zero_label and val_raw == "0" -%}
   {{- include.col.zero_label -}}
 {%- elsif include.col.type == "list" -%}
