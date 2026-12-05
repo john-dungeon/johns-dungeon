@@ -1,5 +1,6 @@
 {%- if include.col.derive -%}
-  {%- capture val_raw %}{% include table/derive.html packed=include.packed col=include.col %}{% endcapture -%}
+  {%- capture val_derived %}{% include table/derive.html packed=include.packed col=include.col %}{% endcapture -%}
+  {%- assign val_raw = val_derived | split: "[" | first | default: "" -%}
 {%- else -%}
   {%- capture val_raw %}{% include table/field.html packed=include.packed key=include.col.key %}{% endcapture -%}
 {%- endif -%}
