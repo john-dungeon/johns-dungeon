@@ -1,7 +1,6 @@
 name: Agony
 size: Large
-type: Monstrosity
-note_type: Welterbeast
+type: Monstrosity (Welterbeast)
 alignment: Chaotic Evil
 ac: 15
 hp: 147 (14d10 + 70)
@@ -63,8 +62,7 @@ legendary_actions:
 
 name: Anxiety
 size: Large
-type: Monstrosity
-note_type: Welterbeast
+type: Monstrosity (Welterbeast)
 alignment: Chaotic Evil
 ac: 15
 hp: 102 (12d10 + 36)
@@ -101,8 +99,7 @@ actions:
 
 name: Atar the Elder Skith
 size: Gargantuan
-type: Monstrosity
-note_type: Skith
+type: Monstrosity (Skith)
 alignment: Unaligned
 ac: 14
 hp: 101 (7d20 + 28)
@@ -226,7 +223,6 @@ reactions:
 name: Blue Slime
 size: Small
 type: Ooze
-note_type: Slime
 alignment: Unaligned
 ac: 8
 hp: 13 (2d6 + 6)
@@ -307,8 +303,7 @@ actions:
 
 name: Hellfire Skith
 size: Medium
-type: Monstrosity
-note_type: Skith
+type: Monstrosity (Skith)
 alignment: Unaligned
 ac: 16
 hp: 52 (7d8 + 21)
@@ -346,8 +341,7 @@ actions:
 
 name: Stone Sentinel
 size: Large
-type: Construct
-note_type: Stone Lion
+type: Construct (Stone Lion)
 alignment: Lawful Neutral
 ac: 18
 hp: 114 (12d10 + 48)
@@ -387,8 +381,7 @@ actions:
 
 name: Stone Warden
 size: Large
-type: Construct
-note_type: Stone Lion
+type: Construct (Stone Lion)
 alignment: Lawful Neutral
 ac: 20
 hp: 123 (13d10 + 52)
