@@ -257,11 +257,11 @@ weight: 10
 tags: Area[Sphere], Charge, Damage[Fire], Saving Throw[Dexterity]
 description: This magical arm replaces one that was lost or removed. You can attach the arm to yourself or remove it as a Magic action (no Attunement required), and it can't be removed against your will while you are alive. While the arm is attached to you, you can use and move it as if it were your natural arm.
 
-The arm has 7 charges. As a Bonus Action, you can transform the arm into a cannon, or vice versa. While the cannon is active, you can take the Magic action to expend 1 charge and fire a blast from the cannon that explodes a 10-foot-radius Sphere centered on a point within 60 feet of you. Each creature in the Sphere makes a Dexterity saving throw, taking Fire damage on a failed save or half as much damage on a successful one. A Construct has Disadvantage on the save. A nonmagical object that isn’t being worn or carried also takes the damage if it’s in the blast’s area.
+The arm has 7 charges. As a Bonus Action, you can transform the arm into a cannon, or vice versa. While the cannon is active, you can take the Magic action to expend 1 charge and fire a blast from the cannon that explodes a 10-foot-radius Sphere centered on a point within 60 feet of you. Each creature in the Sphere makes a Dexterity saving throw, taking Fire damage on a failed save or half as much damage on a successful one. A Construct has Disadvantage on the save. A nonmagical object that isn't being worn or carried also takes the damage if it's in the blast's area.
 
-While your arm is transformed into a cannon, you can’t use that hand for any other purpose but to fire blasts.
+While your arm is transformed into a cannon, you can't use that hand for any other purpose but to fire blasts.
 
-***Regaining Charges.*** The arm regains 1d6 + 1 expended charges daily at dawn. If you expend the arm’s last charge, roll 1d20. On a 1, the arm overheats and deals 3d8 Fire damage to you. After overheating, the arm can't be used as a cannon for 3 days.
+***Regaining Charges.*** The arm regains 1d6 + 1 expended charges daily at dawn. If you expend the arm's last charge, roll 1d20. On a 1, the arm overheats and deals 3d8 Fire damage to you. After overheating, the arm can't be used as a cannon for 3 days.
 
 The arm's save DC, Fire damage, and purchase cost are determined by its potency, as shown in the table below.
 
@@ -290,9 +290,9 @@ description: This magical arm replaces one that was lost or removed. You can att
 
 The arm has 7 charges. As a Bonus Action, you can transform the arm into a machine gun, or vice versa. While the machine gun is active, when you take the Attack action on your turn, you can expend 1 to 3 charges to replace one of your attacks with a barrage of bullets at targets within 120 feet of you. For each charge spent, make a ranged attack against a target. These attacks can target the same target or different ones. On a hit, the target takes Piercing damage.
 
-While your arm is transformed into a machine gun, you can’t use that hand for any other purpose but to unleash bullet barrages.
+While your arm is transformed into a machine gun, you can't use that hand for any other purpose but to unleash bullet barrages.
 
-***Regaining Charges.*** The arm regains 1d6 + 1 expended charges daily at dawn. If you expend the arm’s last charge, roll 1d20. On a 1, the arm overheats and deals 3d8 Fire damage to you. After overheating, the arm can't be used as a machine gun for 3 days.
+***Regaining Charges.*** The arm regains 1d6 + 1 expended charges daily at dawn. If you expend the arm's last charge, roll 1d20. On a 1, the arm overheats and deals 3d8 Fire damage to you. After overheating, the arm can't be used as a machine gun for 3 days.
 
 The arm's Piercing damage and purchase cost are determined by its potency, as shown in the table below.
 
@@ -340,9 +340,9 @@ weight: 300
 tags: Forced Movement, Summon
 description: This magic item is a module that can transform a mech (see [[items:Mech Frame]]) into an autonomous war machine. While the module is attached, the augmented armor (mech) gains the following magical properties:
 
-**Autonomous.** While doffed, the mech enters an autonomous state, becoming a Construct that uses the **[[monsters:Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the mech also has the Incapacitated condition and its Speed becomes 0 and can’t increase.
+**Autonomous.** While doffed, the mech enters an autonomous state, becoming a Construct that uses the **[[monsters:Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the mech also has the Incapacitated condition and its Speed becomes 0 and can't increase.
 
-While donned, the mech becomes armor and can't be targeted as a creature, but it retains its current Hit Points. If the mech is reduced to 0 Hit Points, it is broken, and you can no longer don it. If the mech is reduced to 0 Hit Points while you’re wearing it, you are ejected from the mech; you are forced to doff the mech and are moved to an unoccupied space within 10 feet of it.
+While donned, the mech becomes armor and can't be targeted as a creature, but it retains its current Hit Points. If the mech is reduced to 0 Hit Points, it is broken, and you can no longer don it. If the mech is reduced to 0 Hit Points while you're wearing it, you are ejected from the mech; you are forced to doff the mech and are moved to an unoccupied space within 10 feet of it.
 
 You can spend 2 hours, which can occur during a Long Rest, to repair a broken mech, returning it to life with all its Hit Points restored. In addition, the mech returns to life, if it is dead, and regains all of its Hit Points daily at dawn.
 
@@ -1014,7 +1014,7 @@ description: This magic item is a module that can transform armor into a combat 
 
 **Mech.** The armor is considered a mech for the purpose of any rule that cares whether it is a mech or not.
 
-**Fixed Speed.** While wearing the armor, your Speed becomes 30 feet and can’t increase, and you can’t use any special speeds you have. If you don the armor and lack training in it, your Speed becomes 0 and can’t increase.
+**Fixed Speed.** While wearing the armor, your Speed becomes 30 feet and can't increase, and you can't use any special speeds you have. If you don the armor and lack training in it, your Speed becomes 0 and can't increase.
 
 **No Strength Requirement.** If the armor normally has a Strength requirement, the armor lacks this requirement. In addition, the armor and any augments attached to it are weightless for its wearer.
 
@@ -1480,7 +1480,7 @@ weight: 3
 description: **Ability:** Wisdom\
 **Utilize:** Collect a tissue sample from a creature (DC 10), or identify a disease or injury (DC 15)
 
-If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too.
+If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that's used with that check, you have Advantage on the check too.
 
 ---
 
@@ -1546,6 +1546,26 @@ The scroll's rarity and purchase cost, the level of the spell on it, and the spe
 
 ---
 
+name: The EN-4CER
+category: Weapon
+note_category: Revolver
+rarity: Rare
+attunement: true
+cost: 6000
+weight: 3
+tags: Bonus[Attack, Damage], Condition[Prone], Debuff, Forced Movement, Saving Throw[Strength], Tribute
+description: This magic revolver is optimized for making trick shots with machine-like precision. You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.
+
+Once per turn when you hit a target with a ranged attack using the weapon, you can use one of the following properties. If a property requires a saving throw, the DC equals 10 plus your Dexterity modifier and Proficiency Bonus.
+
+***Disarming Shot.*** The target must succeed on a Strength saving throw or drop one object of your choice that it's holding, with the object either landing in its space or being pushed up to 15 feet away from you (your choice). 
+
+***Winging Shot.*** If the target is Large or smaller, it must make a Strength saving throw. On a failed save, the target has the Prone condition and is moved up to 10 feet in a direction of your choice.
+
+***Enforcing Shot.*** You gain a +10 bonus to the attack's damage. However, you have Disadvantage on ranged attack rolls using the weapon until the end of your next turn.
+
+---
+
 name: Tracking Ammunition
 category: Weapon
 note_category: Any Ammunition
@@ -1594,6 +1614,29 @@ The scroll's rarity and purchase cost, and the level of the spell on it, are det
 Any spell that you prepare from a Tutorial Scroll is no longer prepared when you finish another Long Rest, unless you spend that rest studying the scroll again.
 
 ***Copying a Scroll into a Spellbook.*** A Wizard spell on a Tutorial Scroll can be copied into a spellbook. When the spell is copied, the Tutorial Scroll is destroyed.
+
+---
+
+name: Ulpian's Bag of Magic Bullets
+category: Wondrous Item
+rarity: Very Rare
+attunement: true
+cost: 45000
+weight: 5
+tags: Bonus[Attack, Damage], Charge, Condition[Stunned], Consumable, Damage[Force, Lightning, Thunder], Debuff, Saving Throw[Constitution, Wisdom, Charisma], Spell, Tribute
+description: This blue-rimmed cloth bag appears empty, but jingles metallically when shaken, like a sack of coins. Reaching inside, however, reveals the loose bullets haphazardly rolling around within.
+
+The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. You can pull your choice of a Firearm Bullet or Sling Bullet from the bag (no action required), which vanishes at the end of the current turn or immediately after it hits or misses a target. You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. In addition, when you pull the ammunition from the bag, you can expend 1 charge to imbue it with a random effect. Roll on the Magic Bullet table to determine the ammunition's effect. If you imbued a piece of ammunition with an effect but didn't use it to make a ranged attack, the bag regains 1 expended charge when the ammunition vanishes.
+
+### Magic Bullet
+
+| d4 | Effect |
+| :---: | :--- |
+| 1 | On a hit, the target must succeed on a DC 15 Charisma saving throw or be banished as though affected by the *Banishment* spell without requiring Concentration. |
+| 2 | On a hit, the target takes an extra 2d8 Lightning damage, and each other creature within 10 feet of the target must succeed on a DC 15 Constitution saving throw or take 1d8 Thunder damage. |
+| 3 | On a hit, the target takes an extra 1d10 Force damage and must succeed on a DC 15 Wisdom saving throw or have the Stunned condition until the end of its next turn. |
+| 4 | On a hit, the target is marked for 24 hours. You always know the marked target's location, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you. |
+{: .catalog }
 
 ---
 
