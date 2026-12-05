@@ -53,3 +53,38 @@ traits:
   description: You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.
 - trait_5: Vital Surge
   description: As a Bonus Action, you can roll a number of d4s equal to two times your Proficiency Bonus. You regain a number of Hit Points equal to the roll’s total. Once you use this trait, you can't do so again until you finish a Long Rest, and your Regeneration trait doesn't function until you finish a Short or Long Rest.
+
+---
+
+name: Beastfolk
+description: Ignored, because this species has subspecies.
+settings: Erisia
+
+---
+
+name: Bearfolk
+description: Big, strong, and fond of honey.
+type: Humanoid
+size: Medium
+speed: 30 feet
+parent: Beastfolk
+settings: Erisia
+traits:
+- trait_1: Thick Fur
+  description: You have Resistance to Cold damage.
+
+---
+
+name: Zombie
+description: A species alteration that changes you into an undead.
+alteration: true
+traits:
+- trait_1: Rotting Flesh
+  description: You have Vulnerability to Radiant damage.
+
+---
+
+name: Broken Test
+description: Two categories at once.
+parent: Beastfolk
+alteration: true
