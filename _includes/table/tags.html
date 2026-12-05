@@ -1,5 +1,3 @@
-{%- capture tg_nl %}
-{% endcapture -%}
 {%- capture tg_raw %}{% include table/field.html packed=include.packed key="tags" %}{% endcapture -%}
 {%- capture tg_expanded %}{% include table/expand-tag-groups.html text=tg_raw %}{% endcapture -%}
 {%- capture tg_csv %}{% include table/list.html csv=tg_expanded sep="," %}{% endcapture -%}
@@ -9,59 +7,33 @@
   {%- assign tg_new = "" -%}
 
   {%- if tg_rule.prefix -%}
-    {%- assign tg_pool = "|" -%}
-    {%- for tg_list in tg_rule.values -%}
-      {%- assign tg_joined = site.data.lists[tg_list] | join: "|" | downcase -%}
-      {%- assign tg_pool = tg_pool | append: tg_joined | append: "|" -%}
-    {%- endfor -%}
     {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_rule.field %}{% endcapture -%}
-    {%- assign tg_tokens = tg_value | replace: ";", "," | split: "," -%}
-    {%- for tg_token in tg_tokens -%}
-      {%- assign tg_word = tg_token | strip | split: " " | first | downcase -%}
-      {%- assign tg_probe = "|" | append: tg_word | append: "|" -%}
-      {%- if tg_word != "" and tg_pool contains tg_probe -%}
-        {%- assign tg_name = tg_word | capitalize -%}
-        {%- assign tg_new = tg_new | append: tg_rule.prefix | append: "[" | append: tg_name | append: "]" | append: "," -%}
-      {%- endif -%}
-    {%- endfor -%}
+    {%- if tg_rule.values -%}
+      {%- assign tg_pool = "|" -%}
+      {%- for tg_list in tg_rule.values -%}
+        {%- assign tg_joined = site.data.lists[tg_list] | join: "|" | downcase -%}
+        {%- assign tg_pool = tg_pool | append: tg_joined | append: "|" -%}
+      {%- endfor -%}
+      {%- assign tg_tokens = tg_value | replace: ";", "," | split: "," -%}
+      {%- for tg_token in tg_tokens -%}
+        {%- assign tg_word = tg_token | strip | split: " " | first | downcase -%}
+        {%- assign tg_probe = "|" | append: tg_word | append: "|" -%}
+        {%- if tg_word != "" and tg_pool contains tg_probe -%}
+          {%- assign tg_name = tg_word | capitalize -%}
+          {%- assign tg_new = tg_new | append: tg_rule.prefix | append: "[" | append: tg_name | append: "]" | append: "," -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- elsif tg_value != "" -%}
+      {%- assign tg_new = tg_rule.prefix | append: "[" | append: tg_value | append: "]" -%}
+    {%- endif -%}
 
   {%- elsif tg_rule.copy -%}
     {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_rule.field %}{% endcapture -%}
     {%- assign tg_new = tg_value -%}
 
   {%- else -%}
-    {%- assign tg_hit = false -%}
-    {%- assign tg_fields = tg_rule.field | split: "," -%}
-    {%- for tg_field_raw in tg_fields -%}
-      {%- assign tg_field = tg_field_raw | strip -%}
-      {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_field %}{% endcapture -%}
-      {%- if tg_rule.item -%}
-        {%- assign tg_item_l = tg_rule.item | downcase -%}
-        {%- assign tg_lines = tg_value | split: tg_nl -%}
-        {%- for tg_line in tg_lines -%}
-          {%- assign tg_head = tg_line | slice: 0, 2 -%}
-          {%- if tg_head == "- " -%}
-            {%- capture tg_name %}{% include table/item-name.html line=tg_line %}{% endcapture -%}
-            {%- assign tg_name_l = tg_name | downcase -%}
-            {%- if tg_name_l == tg_item_l -%}{%- assign tg_hit = true -%}{%- break -%}{%- endif -%}
-          {%- endif -%}
-        {%- endfor -%}
-      {%- elsif tg_rule.equals -%}
-        {%- assign tg_value_l = tg_value | downcase -%}
-        {%- assign tg_equals_l = tg_rule.equals | downcase -%}
-        {%- if tg_value_l == tg_equals_l -%}{%- assign tg_hit = true -%}{%- endif -%}
-      {%- elsif tg_rule.contains -%}
-        {%- assign tg_value_l = tg_value | downcase -%}
-        {%- assign tg_contains_l = tg_rule.contains | downcase -%}
-        {%- if tg_value_l contains tg_contains_l -%}{%- assign tg_hit = true -%}{%- endif -%}
-      {%- elsif tg_value != "" -%}
-        {%- assign tg_value_l = tg_value | downcase -%}
-        {%- assign tg_skip = tg_rule.ignore | downcase | split: ", " -%}
-        {%- unless tg_skip contains tg_value_l -%}{%- assign tg_hit = true -%}{%- endunless -%}
-      {%- endif -%}
-      {%- if tg_hit -%}{%- break -%}{%- endif -%}
-    {%- endfor -%}
-    {%- if tg_hit -%}{%- assign tg_new = tg_rule.tag -%}{%- endif -%}
+    {%- capture tg_hit %}{% include table/rule-match.html packed=include.packed rule=tg_rule %}{% endcapture -%}
+    {%- if tg_hit == "true" -%}{%- assign tg_new = tg_rule.tag -%}{%- endif -%}
   {%- endif -%}
 
   {%- assign tg_adds = tg_new | split: "," -%}
