@@ -1,0 +1,47 @@
+{%- comment -%}
+  Rule Matcher
+  Params: packed (required), rule (required)
+  Prints "true" if the entry meets the rule, and nothing if it doesn't.
+  Settings:
+    field (required; one field name, or several separated by commas; any one of them can meet the rule)
+    item (a "- name" list item with this name exists in the field)
+    equals (the field's whole value equals this)
+    contains (the field's value includes this text)
+    ignore (only used when none of the three above is set; values, separated by ", ", that count as blank)
+  With none of item, equals, or contains, the rule is met when the field isn't blank.
+{%- endcomment -%}
+
+{%- capture rm_nl %}
+{% endcapture -%}
+{%- assign rm_hit = false -%}
+{%- assign rm_fields = include.rule.field | split: "," -%}
+{%- for rm_field_raw in rm_fields -%}
+  {%- assign rm_field = rm_field_raw | strip -%}
+  {%- capture rm_value %}{% include table/field.html packed=include.packed key=rm_field %}{% endcapture -%}
+  {%- if include.rule.item -%}
+    {%- assign rm_item_l = include.rule.item | downcase -%}
+    {%- assign rm_lines = rm_value | split: rm_nl -%}
+    {%- for rm_line in rm_lines -%}
+      {%- assign rm_head = rm_line | slice: 0, 2 -%}
+      {%- if rm_head == "- " -%}
+        {%- capture rm_name %}{% include table/item-name.html line=rm_line %}{% endcapture -%}
+        {%- assign rm_name_l = rm_name | downcase -%}
+        {%- if rm_name_l == rm_item_l -%}{%- assign rm_hit = true -%}{%- break -%}{%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- elsif include.rule.equals -%}
+    {%- assign rm_value_l = rm_value | downcase -%}
+    {%- assign rm_equals_l = include.rule.equals | downcase -%}
+    {%- if rm_value_l == rm_equals_l -%}{%- assign rm_hit = true -%}{%- endif -%}
+  {%- elsif include.rule.contains -%}
+    {%- assign rm_value_l = rm_value | downcase -%}
+    {%- assign rm_contains_l = include.rule.contains | downcase -%}
+    {%- if rm_value_l contains rm_contains_l -%}{%- assign rm_hit = true -%}{%- endif -%}
+  {%- elsif rm_value != "" -%}
+    {%- assign rm_value_l = rm_value | downcase -%}
+    {%- assign rm_skip = include.rule.ignore | downcase | split: ", " -%}
+    {%- unless rm_skip contains rm_value_l -%}{%- assign rm_hit = true -%}{%- endunless -%}
+  {%- endif -%}
+  {%- if rm_hit -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if rm_hit -%}true{%- endif -%}
