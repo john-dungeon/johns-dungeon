@@ -15,13 +15,18 @@
 {%- capture st_marked_entries %}{% include table/split-entries.html file="_entries.md" %}{% endcapture -%}
 {%- assign st_entry_texts = st_marked_entries | split: "¶¶" -%}
 
-{%- assign st_rows_html = "" -%}
-{%- assign st_details_html = "" -%}
+{%- assign st_all_text = "" -%}
 {%- for st_entry_text in st_entry_texts -%}
   {%- assign st_entry_probe = st_entry_text | strip -%}
   {%- if st_entry_probe == "" -%}{%- continue -%}{%- endif -%}
+  {%- capture st_parsed %}{% include table/parse-entry.html text=st_entry_text %}{% endcapture -%}
+  {%- assign st_all_text = st_all_text | append: st_parsed | append: "¶¶" -%}
+{%- endfor -%}
+{%- assign st_all_packed = st_all_text | split: "¶¶" -%}
 
-  {%- capture st_packed %}{% include table/parse-entry.html text=st_entry_text %}{% endcapture -%}
+{%- assign st_rows_html = "" -%}
+{%- assign st_details_html = "" -%}
+{%- for st_packed in st_all_packed -%}
   {%- capture st_tags_csv %}{% include table/tags.html packed=st_packed rules=st_cfg.auto_tags %}{% endcapture -%}
   {%- capture st_marker_html -%}
     {%- for st_marker_cfg in st_markers -%}
@@ -37,9 +42,18 @@
     {%- capture st_opts_raw %}{% include table/field.html packed=st_packed key=st_opt_key %}{% endcapture -%}
     {%- capture st_opts_text %}{% include table/list.html csv=st_opts_raw sep=", " %}{% endcapture -%}
     {%- capture st_note_raw %}{% if st_col.note %}{% include table/field.html packed=st_packed key=st_col.note.field %}{% endif %}{% endcapture -%}
-    {%- capture st_attr_text %} data-v-{{ st_col.key }}="{{ st_cell | downcase | escape }}"{% if st_opts_text != "" %} data-o-{{ st_col.key }}="{{ st_opts_text | escape }}"{% endif %}{% if st_col.note.sort and st_note_raw != "" %} data-s-{{ st_col.key }}="{{ st_note_raw | downcase | escape }}"{% endif %}{% endcapture -%}
+
+    {%- assign st_shown = st_cell -%}
+    {%- if forloop.first -%}
+      {%- capture st_name_note %}{% include table/note.html col=st_col note=st_note_raw %}{% endcapture -%}
+      {%- assign st_entry_name = st_cell -%}
+      {%- assign st_shown = st_cell | append: st_name_note -%}
+      {%- assign st_entry_label = st_shown -%}
+    {%- endif -%}
+
+    {%- capture st_attr_text %} data-v-{{ st_col.key }}="{{ st_shown | downcase | escape }}"{% if st_opts_text != "" %} data-o-{{ st_col.key }}="{{ st_opts_text | escape }}"{% endif %}{% if st_col.note.sort and st_note_raw != "" %} data-s-{{ st_col.key }}="{{ st_note_raw | downcase | escape }}"{% endif %}{% endcapture -%}
     {%- assign st_row_attrs = st_row_attrs | append: st_attr_text -%}
-    {%- if forloop.first -%}{%- assign st_entry_name = st_cell -%}{%- continue -%}{%- endif -%}
+    {%- if forloop.first -%}{%- continue -%}{%- endif -%}
     {%- capture st_td_html %}{% include table/cell.html col=st_col cell=st_cell note=st_note_raw %}{% endcapture -%}
     {%- assign st_row_cells = st_row_cells | append: st_td_html -%}
   {%- endfor -%}
@@ -47,12 +61,12 @@
   {%- assign st_entry_slug = st_entry_name | slugify -%}
   {%- capture st_row_html -%}
   <tr class="st-row" id="{{ st_entry_slug }}" tabindex="0" data-tag-names="{{ st_tags_csv | escape }}"{{ st_row_attrs }}>
-    <td><span class="st-name">{{ st_entry_name | escape }}</span>{{ st_marker_html }}</td>
+    <td><span class="st-name">{{ st_entry_label | escape }}</span>{{ st_marker_html }}</td>
     {{ st_row_cells }}
   </tr>
   {%- endcapture -%}
 
-  {%- capture st_popup_md %}{% include {{ st_template }} packed=st_packed cols=st_cols tags=st_tags_csv %}{% endcapture -%}
+  {%- capture st_popup_md %}{% include {{ st_template }} packed=st_packed all=st_all_packed cols=st_cols tags=st_tags_csv %}{% endcapture -%}
   {%- capture st_detail_html -%}
   <div data-for="{{ st_entry_slug }}">{% include text.html text=st_popup_md block=true table=include.data %}</div>
   {%- endcapture -%}
