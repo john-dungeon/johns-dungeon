@@ -3,7 +3,10 @@
 {%- assign jw_count = jw_items | size -%}
 {%- for jw_item in jw_items -%}
   {%- if include.plural -%}
-    {%- capture jw_word %}{% include table/plural.html text=jw_item %}{% endcapture -%}
+    {%- assign jw_base = jw_item | split: "(" | first | strip -%}
+    {%- assign jw_rest = jw_item | remove_first: jw_base -%}
+    {%- capture jw_plural %}{% include table/plural.html text=jw_base %}{% endcapture -%}
+    {%- assign jw_word = jw_plural | append: jw_rest -%}
   {%- else -%}
     {%- assign jw_word = jw_item -%}
   {%- endif -%}
