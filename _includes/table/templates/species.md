@@ -26,7 +26,15 @@
   {%- endif -%}
 {%- endfor -%}
 {%- if sps_subs != "" -%}
-  {%- assign sps_description = "This species has multiple subspecies, as listed below:" | append: sps_nl | append: sps_nl | append: sps_subs -%}
+  {%- assign sps_subs_text = "This species has multiple subspecies, as listed below:" | append: sps_nl | append: sps_nl | append: sps_subs -%}
+  {%- if sps_description == "" -%}
+    {%- assign sps_description = sps_subs_text -%}
+  {%- else -%}
+    {%- assign sps_heading = sps_nl | append: "### " -%}
+    {%- assign sps_lead = sps_description | split: sps_heading | first -%}
+    {%- assign sps_rest = sps_description | remove_first: sps_lead -%}
+    {%- assign sps_description = sps_lead | append: sps_nl | append: sps_nl | append: sps_subs_text | append: sps_rest -%}
+  {%- endif -%}
 {%- endif -%}
 
 {%- assign sps_tagline = "" -%}
