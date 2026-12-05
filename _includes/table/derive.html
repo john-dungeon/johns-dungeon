@@ -1,0 +1,18 @@
+{%- comment -%}
+  Derived Column Value
+  Params: packed (required), col (required; its "derive" setting is read)
+  Settings (under the column's "derive"):
+    rules (a list of rules, as in rule-match.html, each with a "value" to give when it is met)
+    fallback (the value to give when no rule is met; optional)
+  Exactly one met rule gives that rule's value. Two or more give nothing (a missing value), since they contradict each other.
+{%- endcomment -%}
+
+{%- assign dv_values = "" | split: "" -%}
+{%- for dv_rule in include.col.derive.rules -%}
+  {%- capture dv_met %}{% include table/rule-match.html packed=include.packed rule=dv_rule %}{% endcapture -%}
+  {%- if dv_met == "true" -%}{%- assign dv_values = dv_values | push: dv_rule.value -%}{%- endif -%}
+{%- endfor -%}
+{%- case dv_values.size -%}
+  {%- when 0 -%}{{- include.col.derive.fallback -}}
+  {%- when 1 -%}{{- dv_values.first -}}
+{%- endcase -%}
