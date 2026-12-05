@@ -7,25 +7,21 @@
   {%- assign tg_new = "" -%}
 
   {%- if tg_rule.prefix -%}
+    {%- assign tg_pool = "|" -%}
+    {%- for tg_list in tg_rule.values -%}
+      {%- assign tg_joined = site.data.lists[tg_list] | join: "|" | downcase -%}
+      {%- assign tg_pool = tg_pool | append: tg_joined | append: "|" -%}
+    {%- endfor -%}
     {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_rule.field %}{% endcapture -%}
-    {%- if tg_rule.values -%}
-      {%- assign tg_pool = "|" -%}
-      {%- for tg_list in tg_rule.values -%}
-        {%- assign tg_joined = site.data.lists[tg_list] | join: "|" | downcase -%}
-        {%- assign tg_pool = tg_pool | append: tg_joined | append: "|" -%}
-      {%- endfor -%}
-      {%- assign tg_tokens = tg_value | replace: ";", "," | split: "," -%}
-      {%- for tg_token in tg_tokens -%}
-        {%- assign tg_word = tg_token | strip | split: " " | first | downcase -%}
-        {%- assign tg_probe = "|" | append: tg_word | append: "|" -%}
-        {%- if tg_word != "" and tg_pool contains tg_probe -%}
-          {%- assign tg_name = tg_word | capitalize -%}
-          {%- assign tg_new = tg_new | append: tg_rule.prefix | append: "[" | append: tg_name | append: "]" | append: "," -%}
-        {%- endif -%}
-      {%- endfor -%}
-    {%- elsif tg_value != "" -%}
-      {%- assign tg_new = tg_rule.prefix | append: "[" | append: tg_value | append: "]" -%}
-    {%- endif -%}
+    {%- assign tg_tokens = tg_value | replace: ";", "," | split: "," -%}
+    {%- for tg_token in tg_tokens -%}
+      {%- assign tg_word = tg_token | strip | split: " " | first | downcase -%}
+      {%- assign tg_probe = "|" | append: tg_word | append: "|" -%}
+      {%- if tg_word != "" and tg_pool contains tg_probe -%}
+        {%- assign tg_name = tg_word | capitalize -%}
+        {%- assign tg_new = tg_new | append: tg_rule.prefix | append: "[" | append: tg_name | append: "]" | append: "," -%}
+      {%- endif -%}
+    {%- endfor -%}
 
   {%- elsif tg_rule.copy -%}
     {%- capture tg_value %}{% include table/field.html packed=include.packed key=tg_rule.field %}{% endcapture -%}
