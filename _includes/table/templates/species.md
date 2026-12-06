@@ -1,5 +1,6 @@
 {%- capture sps_nl %}
 {% endcapture -%}
+{%- capture sps_id %}{% include table/field.html packed=include.packed key="id" %}{% endcapture -%}
 {%- capture sps_name %}{% include table/field.html packed=include.packed key="name" %}{% endcapture -%}
 {%- capture sps_article %}{% include table/field.html packed=include.packed key="article" %}{% endcapture -%}
 {%- capture sps_description %}{% include table/field.html packed=include.packed key="description" %}{% endcapture -%}
@@ -18,13 +19,16 @@
 {%- endif -%}
 
 {%- assign sps_subs = "" -%}
-{%- for sps_other in include.all -%}
-  {%- capture sps_other_parent %}{% include table/field.html packed=sps_other key="parent" %}{% endcapture -%}
-  {%- if sps_other_parent == sps_name -%}
-    {%- capture sps_other_name %}{% include table/field.html packed=sps_other key="name" %}{% endcapture -%}
-    {%- assign sps_subs = sps_subs | append: "- [[" | append: sps_other_name | append: "]]" | append: sps_nl -%}
-  {%- endif -%}
-{%- endfor -%}
+{%- if sps_id != "" -%}
+  {%- for sps_other in include.all -%}
+    {%- capture sps_other_parent %}{% include table/field.html packed=sps_other key="parent" %}{% endcapture -%}
+    {%- if sps_other_parent == sps_id -%}
+      {%- capture sps_other_name %}{% include table/field.html packed=sps_other key="name" %}{% endcapture -%}
+      {%- capture sps_other_anchor %}{% include table/anchor.html packed=sps_other name=sps_other_name %}{% endcapture -%}
+      {%- assign sps_subs = sps_subs | append: "- [[" | append: sps_other_anchor | append: "|" | append: sps_other_name | append: "]]" | append: sps_nl -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
 {%- if sps_subs != "" -%}
   {%- assign sps_subs_text = "This species has multiple subspecies, as listed below:" | append: sps_nl | append: sps_nl | append: sps_subs -%}
   {%- if sps_description == "" -%}
