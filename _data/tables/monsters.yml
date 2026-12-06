@@ -3,6 +3,8 @@ template: monster
 noun: monsters
 dialog: statblock
 tags: [universal, Boss, Lair, Legendary, Shape-Shifter, Skith, Slime, Spellcaster, Stone Lion, Swarm, Telepathy, Welterbeast]
+value_lists:
+  parent_type: type
 auto_tags:
   - { tag: Boss, field: charged_actions }
   - { tag: Lair, field: regional_effects }
@@ -15,7 +17,6 @@ auto_tags:
   - { prefix: Vulnerability, field: vulnerabilities, values: [damage_types] }
   - { prefix: Special Sense, field: senses, values: [special_senses] }
   - { prefix: Special Speed, field: speed, values: [special_speeds] }
-  - { copy: true, field: type, parens: true } # Creature Sub-Type
 markers:
   - symbol: "𖤓"
     tag: Legendary
@@ -38,6 +39,7 @@ columns:
     type: list
     plain: true
     order: creature_types
+    subs: { Subtype: parent_type }
   - key: size
     label: Size
     type: list
