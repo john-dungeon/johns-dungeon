@@ -1,0 +1,17 @@
+{%- comment -%}
+  Subchoice Converter
+  Params: csv (required; a comma-separated field value)
+  Turns each "Parent (Child)" piece into "Parent[Child]" (the same form as a tag with subtags), separated by ", ".
+  Pieces without parentheses are skipped.
+{%- endcomment -%}
+
+{%- assign sc_out = "" -%}
+{%- assign sc_pieces = include.csv | split: "," -%}
+{%- for sc_piece in sc_pieces -%}
+  {%- unless sc_piece contains "(" -%}{%- continue -%}{%- endunless -%}
+  {%- assign sc_base = sc_piece | split: "(" | first | strip -%}
+  {%- assign sc_inner = sc_piece | split: "(" | last | split: ")" | first | strip -%}
+  {%- if sc_out != "" -%}{%- assign sc_out = sc_out | append: ", " -%}{%- endif -%}
+  {%- assign sc_out = sc_out | append: sc_base | append: "[" | append: sc_inner | append: "]" -%}
+{%- endfor -%}
+{{- sc_out -}}
