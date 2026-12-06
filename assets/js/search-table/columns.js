@@ -49,12 +49,17 @@ function buildTree(col) {
 }
 
 function withSubs(items, col, lists) {
+  const lookup = name => {
+    if (!lists[name]) console.warn(`Unknown list "${name}" in column "${col.key}"`);
+    return lists[name] || [];
+  };
   const subs = col.subs || {};
+  const paired = col.subs_from ? lookup(col.subs_from) : [];
+
   return items.flatMap(item => {
-    const source = subs[item];
-    if (!source) return [item];
-    if (!lists[source]) console.warn(`Unknown list "${source}" in column "${col.key}"`);
-    return [item, ...(lists[source] || []).map(sub => joinTag(item, sub))];
+    const own = subs[item] ? lookup(subs[item]).map(sub => joinTag(item, sub)) : [];
+    const matching = paired.filter(pair => splitTag(pair)[0].toLowerCase() === item.toLowerCase());
+    return [item, ...own, ...matching];
   });
 }
 
@@ -63,7 +68,7 @@ function prepareColumn(col, index, lists) {
   col.index = index;
   Object.assign(col, TYPES[col.type]);
   if (col.match) col.exact = col.match === 'exact';
-  if (col.subs) col.nested = true;
+  if (col.subs || col.subs_from) col.nested = true;
 
   const shared = typeof col.order === 'string';
   const source = shared ? lists[col.order] : col.order;
