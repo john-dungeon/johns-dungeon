@@ -1,4 +1,5 @@
 name: Acoustic Sensor
+id: acoustic-sensor
 category: Wondrous Item
 rarity: Uncommon
 attunement: false
@@ -10,6 +11,7 @@ description: While wearing this helmet, you have Blindsight with a range of 5 fe
 ---
 
 name: Adamantine Ammunition
+id: adamantine-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Legendary
@@ -33,6 +35,7 @@ description: This piece of magic ammunition is made of adamantine, an alloy made
 ---
 
 name: Adamantine Armor
+id: adamantine-armor
 category: Armor
 note_category: Half-Plate Armor or Plate Armor
 rarity: Legendary
@@ -60,6 +63,7 @@ As a Magic action, you can expend all of the armor's charges to expel a wave of 
 ---
 
 name: Adamantine Shield
+id: adamantine-shield
 category: Armor
 note_category: Shield
 rarity: Legendary
@@ -81,6 +85,7 @@ As a Magic action, you can expend all of the Shield's charges to expel a burst o
 ---
 
 name: Adamantine Weapon
+id: adamantine-weapon
 category: Weapon
 note_category: Any Melee Weapon
 rarity: Legendary
@@ -104,6 +109,7 @@ description: This magic weapon is made of adamantine, an alloy made of iron and 
 ---
 
 name: Adrenaline Mask
+id: adrenaline-mask
 category: Wondrous Item
 rarity: Rare
 attunement: true
@@ -115,6 +121,7 @@ description: If you wear this helmet while Bloodied, your Speed increases by 15 
 ---
 
 name: Alarcon's Arc of Swift Annihilation
+id: alarcons-arc-of-swift-annihilation
 category: Weapon
 note_category: Longbow
 rarity: Legendary
@@ -129,6 +136,7 @@ When you use this weapon to make a ranged attack against a creature that hasn't 
 ---
 
 name: Amulet of Experience
+id: amulet-of-experience
 category: Wondrous Item
 rarity: Artifact
 attunement: true
@@ -156,6 +164,7 @@ The amulet closes all wounds, neutralizes any poison, cures all magical contagio
 ---
 
 name: Antimagic Beacon
+id: antimagic-beacon
 category: Wondrous Item
 rarity: Legendary
 attunement: false
@@ -169,6 +178,7 @@ While the beacon is deployed, the beacon emits an aura of antimagic in a 60-foot
 ---
 
 name: Antimagic Bomb
+id: antimagic-bomb
 category: Wondrous Item
 rarity: Very Rare
 attunement: false
@@ -188,6 +198,7 @@ The Antimagic Bomb can't affect Artifacts or spells cast by an Artifact or a dei
 ---
 
 name: Antimagic Manacles
+id: antimagic-manacles
 category: Wondrous Item
 rarity: Very Rare
 attunement: false
@@ -203,6 +214,7 @@ The creature remains bound until another creature within 5 feet of it takes 1 mi
 ---
 
 name: Ardentine Blade
+id: ardentine-blade
 category: Weapon
 note_category: Greatsword
 rarity: Artifact
@@ -244,6 +256,7 @@ The *Ardentine Blade* has its own sense of good and justice, which may clash wit
 ---
 
 name: Arm Cannon
+id: arm-cannon
 category: Implant
 note_category: Replacement
 rarity: Varies
@@ -275,6 +288,7 @@ The arm's save DC, Fire damage, and purchase cost are determined by its potency,
 ---
 
 name: Arm Gun
+id: arm-gun
 category: Implant
 note_category: Replacement
 rarity: Varies
@@ -306,6 +320,7 @@ The arm's Piercing damage and purchase cost are determined by its potency, as sh
 ---
 
 name: Arm-Mounted Taser
+id: arm-mounted-taser
 prefix_category: Martial Ranged
 category: Weapon
 cost: 800
@@ -315,7 +330,7 @@ description: Proficiency with an Arm-Mounted Taser allows you to add your profic
 
 This weapon has the following special properties.
 
-***Electrocution.*** When you hit a creature with a ranged attack using an Electrocution weapon, that creature takes extra Lightning damage from the attack and must succeed on a Constitution saving throw or have the Paralyzed condition until the start of your next turn. The extra Lightning damage and save DC are determined by the potency of the [[Taser Charge]] used as ammunition.
+***Electrocution.*** When you hit a creature with a ranged attack using an Electrocution weapon, that creature takes extra Lightning damage from the attack and must succeed on a Constitution saving throw or have the Paralyzed condition until the start of your next turn. The extra Lightning damage and save DC are determined by the potency of the [[taser-charge|Taser Charge]] used as ammunition.
 
 ***Free-Handed.*** You can wield a Free-Handed weapon in your hand while keeping that hand free.
 
@@ -325,12 +340,13 @@ This weapon has the following mastery property. To use this property, you must h
 
 | Name | Cost | Damage | Weight | Properties |
 | :---: | :---: | :---: | :---: | :---: |
-| Arm-Mounted Taser | 800 GP | 1 Piercing | 2 lb. | Ammunition (Range 30/90; [[Taser Charge]]), Free-Handed, Light, Loading, Vex |
+| Arm-Mounted Taser | 800 GP | 1 Piercing | 2 lb. | Ammunition (Range 30/90; [[taser-charge|Taser Charge]]), Free-Handed, Light, Loading, Vex |
 {: .catalog }
 
 ---
 
 name: Autonomous Mech Core
+id: autonomous-mech-core
 category: Augment
 rarity: Very Rare
 note_rarity: Requires Attaching to a Mech
@@ -338,9 +354,9 @@ attunement: false
 cost: 60000
 weight: 300
 tags: Forced Movement, Summon
-description: This magic item is a module that can transform a mech (see [[items:Mech Frame]]) into an autonomous war machine. While the module is attached, the augmented armor (mech) gains the following magical properties:
+description: This magic item is a module that can transform a mech (see [[items:mech-frame|Mech Frame]]) into an autonomous war machine. While the module is attached, the augmented armor (mech) gains the following magical properties:
 
-**Autonomous.** While doffed, the mech enters an autonomous state, becoming a Construct that uses the **[[monsters:Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the mech also has the Incapacitated condition and its Speed becomes 0 and can't increase.
+**Autonomous.** While doffed, the mech enters an autonomous state, becoming a Construct that uses the **[[monsters:autonomous-mech|Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the mech also has the Incapacitated condition and its Speed becomes 0 and can't increase.
 
 While donned, the mech becomes armor and can't be targeted as a creature, but it retains its current Hit Points. If the mech is reduced to 0 Hit Points, it is broken, and you can no longer don it. If the mech is reduced to 0 Hit Points while you're wearing it, you are ejected from the mech; you are forced to doff the mech and are moved to an unoccupied space within 10 feet of it.
 
@@ -351,6 +367,7 @@ You can spend 2 hours, which can occur during a Long Rest, to repair a broken me
 ---
 
 name: Bagpipes of Invisibility
+id: bagpipes-of-invisibility
 category: Wondrous Item
 note_category: Bagpipes
 rarity: Uncommon
@@ -363,6 +380,7 @@ description: While playing this Musical Instrument, you have the Invisible condi
 ---
 
 name: Banner of Determination
+id: banner-of-determination
 category: Wondrous Item
 rarity: Uncommon
 attunement: true
@@ -376,6 +394,7 @@ Once the banner is raised, the banner can't be used in that way again until the 
 ---
 
 name: Bare Suit
+id: bare-suit
 category: Wondrous Item
 rarity: Uncommon
 attunement: false
@@ -387,6 +406,7 @@ description: While wearing this suit, you gain a +1 bonus to AC and your Speed i
 ---
 
 name: Black Lotus
+id: black-lotus
 category: Wondrous Item
 rarity: Rare
 attunement: false
@@ -400,6 +420,7 @@ Alternatively, you can take a Utilize action to grind the lotus into a paste and
 ---
 
 name: Bladed Gauntlet
+id: bladed-gauntlet
 prefix_category: Simple Melee
 category: Weapon
 cost: 0.5
@@ -425,6 +446,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Blast Ammunition
+id: blast-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Common
@@ -440,6 +462,7 @@ description: When you hit or miss with an attack roll using this piece of magic 
 ---
 
 name: Blue Rose
+id: blue-rose
 category: Wondrous Item
 rarity: Common
 attunement: false
@@ -453,6 +476,7 @@ If you steep the rose's petals in hot water for at least 10 minutes, you can cre
 ---
 
 name: Bola
+id: bola
 category: Adventuring Gear
 cost: 0.05
 weight: 2
@@ -466,6 +490,7 @@ To escape, the target or a creature within 5 feet of it must take an action to m
 ---
 
 name: Boomerang
+id: boomerang
 prefix_category: Martial Melee
 category: Weapon
 cost: 0.1
@@ -489,6 +514,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Buckler
+id: buckler
 category: Armor
 note_category: Shield
 cost: 8
@@ -505,6 +531,7 @@ You can hold this Shield in your hand while keeping that hand free.
 ---
 
 name: Cestus
+id: cestus
 prefix_category: Simple Melee
 category: Weapon
 cost: 0.5
@@ -530,14 +557,16 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Charge Pack
+id: charge-pack
 category: Adventuring Gear
 cost: 1
 weight: 1
-description: A Charge Pack holds up to 10 [[Taser Charge|Taser Charges]].
+description: A Charge Pack holds up to 10 [[taser-charge|Taser Charges]].
 
 ---
 
 name: Cold Iron Ammunition
+id: cold-iron-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Rare
@@ -557,6 +586,7 @@ description: This piece of magic ammunition is made of cold iron, a special type
 ---
 
 name: Cold Iron Armor
+id: cold-iron-armor
 category: Armor
 note_category: Half-Plate Armor or Plate Armor
 rarity: Rare
@@ -576,6 +606,7 @@ description: This magic suit of armor is made of cold iron, a special type of ir
 ---
 
 name: Cold Iron Shield
+id: cold-iron-shield
 category: Armor
 note_category: Shield
 rarity: Rare
@@ -595,6 +626,7 @@ description: This magic Shield is made of cold iron, a special type of iron that
 ---
 
 name: Cold Iron Weapon
+id: cold-iron-weapon
 category: Weapon
 note_category: Any Melee Weapon
 rarity: Rare
@@ -614,6 +646,7 @@ description: This magic weapon is made of cold iron, a special type of iron that
 ---
 
 name: Companion Whistle
+id: companion-whistle
 category: Wondrous Item
 rarity: Uncommon
 attunement: true
@@ -627,6 +660,7 @@ If a familiar gained using this whistle is reduced to 0 Hit Points, the whistle'
 ---
 
 name: Cracked Spirit Jar
+id: cracked-spirit-jar
 category: Wondrous Item
 rarity: Very Rare
 attunement: true
@@ -640,6 +674,7 @@ When you die, one soul is expended and your body crumbles to dust. After 1 hour,
 ---
 
 name: Cunningham
+id: cunningham
 category: Weapon
 note_category: Automatic Rifle
 rarity: Very Rare
@@ -658,6 +693,7 @@ description: This magic Tommy gun has strange multiversal origins, having crosse
 ---
 
 name: Dead Man's Marches
+id: dead-mans-marches
 category: Wondrous Item
 rarity: Uncommon
 attunement: true
@@ -669,6 +705,7 @@ description: Immediately after you are reduced to 0 Hit Points, these boots pupp
 ---
 
 name: Devil's Leech
+id: devils-leech
 category: Wondrous Item
 rarity: Very Rare
 attunement: true
@@ -686,6 +723,7 @@ A *Remove Curse* or *Greater Restoration* spell cast on the infested creature de
 ---
 
 name: Dimension Key
+id: dimension-key
 category: Wondrous Item
 rarity: Very Rare
 attunement: false
@@ -699,6 +737,7 @@ You can turn the key in the air, as if unlocking a door, and cast the *Dimension
 ---
 
 name: Dirt Wyrm
+id: dirt-wyrm
 category: Wondrous Item
 rarity: Artifact
 attunement: true
@@ -737,6 +776,7 @@ The ship is an airborne vehicle with the statistics shown in the table below. In
 ---
 
 name: Elemental Ammunition
+id: elemental-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Uncommon
@@ -761,6 +801,7 @@ description: A creature hit by this magic ammunition suffers an effect correspon
 ---
 
 name: Enchanted Whetstone
+id: enchanted-whetstone
 category: Wondrous Item
 rarity: Varies
 options_rarity: Uncommon, Rare, Very Rare
@@ -785,6 +826,7 @@ If the weapon was nonmagical, it becomes magical after being sharpened with the 
 ---
 
 name: Fortune's Foot
+id: fortunes-foot
 category: Wondrous Item
 rarity: Rare
 attunement: false
@@ -796,6 +838,7 @@ description: When you make a D20 Test, you can call upon the magic of this rabbi
 ---
 
 name: Fu's Pulse Shotgun
+id: fus-pulse-shotgun
 category: Weapon
 note_category: Shotgun
 rarity: Uncommon
@@ -810,6 +853,7 @@ description: You gain a +1 bonus to attack rolls and damage rolls made with this
 ---
 
 name: Garhan's Fez of Noble Etiquette
+id: garhans-fez-of-noble-etiquette
 category: Wondrous Item
 rarity: Rare
 attunement: true
@@ -821,6 +865,7 @@ description: This crimson felt fez with a black silk tassel looks very suave on 
 ---
 
 name: Gauntlet
+id: gauntlet
 prefix_category: Simple Melee
 category: Weapon
 cost: 0.5
@@ -846,6 +891,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Glass Vorpal Sword
+id: glass-vorpal-sword
 category: Weapon
 note_category: Glaive, Greatsword, Longsword, or Scimitar
 rarity: Legendary
@@ -864,6 +910,7 @@ description: You have Advantage on attack rolls made with this magic weapon. In 
 ---
 
 name: Glass Weapon
+id: glass-weapon
 category: Weapon
 note_category: Any Melee Weapon That Deals Piercing or Slashing Damage
 rarity: Very Rare
@@ -880,6 +927,7 @@ description: You have Advantage on attack rolls made with this magic weapon. In 
 ---
 
 name: Goblin Pebble
+id: goblin-pebble
 category: Wondrous Item
 rarity: Common
 attunement: false
@@ -891,6 +939,7 @@ description: This pebble has a green luster and a strange smell that faintly exu
 ---
 
 name: Harpoon of the Angler
+id: harpoon-of-the-angler
 category: Weapon
 note_category: Javelin, Spear, or Trident
 rarity: Very Rare
@@ -923,6 +972,7 @@ As a Bonus Action, you can pull the rope, causing the weapon to fly back into yo
 ---
 
 name: Hook Sword
+id: hook-sword
 prefix_category: Martial Melee
 category: Weapon
 cost: 30
@@ -942,6 +992,7 @@ This weapon has the following special mastery property. To use this property, yo
 ---
 
 name: Lightning in a Bottle
+id: lightning-in-a-bottle
 category: Wondrous Item
 rarity: Uncommon
 attunement: false
@@ -953,6 +1004,7 @@ description: When you take the Attack action, you can replace one of your attack
 ---
 
 name: Lily's Mechanical Wings
+id: lilys-mechanical-wings
 category: Wondrous Item
 rarity: Rare
 attunement: true
@@ -964,6 +1016,7 @@ description: This suit has mechanical, insect-like wings attached to its back. Y
 ---
 
 name: Liuren's Shortsword of Bad Decisions
+id: liurens-shortsword-of-bad-decisions
 category: Weapon
 note_category: Shortsword
 rarity: Rare
@@ -980,6 +1033,7 @@ While attuned to this weapon, your Wisdom score changes to 6, and your Hit Point
 ---
 
 name: Lucky Dagger
+id: lucky-dagger
 category: Weapon
 note_category: Dagger
 rarity: Uncommon
@@ -992,6 +1046,7 @@ description: When you roll a 1 on the d20 for the attack roll with this magic we
 ---
 
 name: Mantlet
+id: mantlet
 category: Adventuring Gear
 cost: 4
 weight: 30
@@ -1003,6 +1058,7 @@ You can pick up a deployed Mantlet as a Utilize action. Carrying a Mantlet provi
 ---
 
 name: Mech Frame
+id: mech-frame
 category: Augment
 rarity: Uncommon
 note_rarity: Requires Attaching to Any Medium or Heavy Armor, Except Hide Armor
@@ -1025,6 +1081,7 @@ description: This magic item is a module that can transform armor into a combat 
 ---
 
 name: Meteor Hammer
+id: meteor-hammer
 prefix_category: Martial Melee
 category: Weapon
 cost: 25
@@ -1048,6 +1105,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Mithril Ammunition
+id: mithril-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Uncommon
@@ -1064,11 +1122,12 @@ description: This piece of magic ammunition is made of mithril, a light, silvery
 
 When you hit a target with the ammunition, you can cause the ammunition to become embedded in the target. A creature can take the Utilize action to make a DC 10 Strength (Athletics) or Dexterity (Sleight of Hand) check, dislodging the ammunition on a success.
 
-In addition, you can always recover the ammunition at the end of a battle, unless it was destroyed or taken—picked up by an enemy that fled, for example. If the ammunition is linked to a [[Mithril Compass]], the compass can determine the ammunition's direction, possibly tracking a target if the ammunition is embedded in it.
+In addition, you can always recover the ammunition at the end of a battle, unless it was destroyed or taken—picked up by an enemy that fled, for example. If the ammunition is linked to a [[mithril-compass|Mithril Compass]], the compass can determine the ammunition's direction, possibly tracking a target if the ammunition is embedded in it.
 
 ---
 
 name: Mithril Armor
+id: mithril-armor
 category: Armor
 note_category: Any Light, Medium, or Heavy Armor
 rarity: Uncommon
@@ -1090,6 +1149,7 @@ In addition, the armor can be worn under normal clothes, and you can doff it as 
 ---
 
 name: Mithril Compass
+id: mithril-compass
 category: Wondrous Item
 rarity: Uncommon
 attunement: false
@@ -1103,6 +1163,7 @@ As a Magic action, you can release the needle from the compass, allowing the nee
 ---
 
 name: Mithril Shield
+id: mithril-shield
 category: Armor
 note_category: Shield
 rarity: Uncommon
@@ -1122,6 +1183,7 @@ In addition, when you're holding the Shield and an attack roll hits you, you can
 ---
 
 name: Mithril Weapon
+id: mithril-weapon
 category: Weapon
 note_category: Any Melee Weapon
 rarity: Uncommon
@@ -1140,6 +1202,7 @@ In addition, if the weapon normally has the Heavy property, the mithril version 
 ---
 
 name: Nunchaku
+id: nunchaku
 prefix_category: Martial Melee
 category: Weapon
 cost: 0.05
@@ -1163,6 +1226,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Orichalcum Ammunition
+id: orichalcum-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Very Rare
@@ -1188,6 +1252,7 @@ You can make attacks against spells with the ammunition, potentially ending them
 ---
 
 name: Orichalcum Armor
+id: orichalcum-armor
 category: Armor
 note_category: Half-Plate Armor or Plate Armor
 rarity: Very Rare
@@ -1205,6 +1270,7 @@ description: This magic suit of armor is made of orichalcum, a bronze-like metal
 ---
 
 name: Orichalcum Shield
+id: orichalcum-shield
 category: Armor
 note_category: Shield
 rarity: Very Rare
@@ -1224,6 +1290,7 @@ The Shield has 3 charges. When a creature you can see targets you with a spell o
 ---
 
 name: Orichalcum Weapon
+id: orichalcum-weapon
 category: Weapon
 note_category: Any Melee Weapon
 rarity: Very Rare
@@ -1247,6 +1314,7 @@ You can make attacks against spells with the weapon, potentially ending them. Wh
 ---
 
 name: Pixie Dust
+id: pixie-dust
 category: Wondrous Item
 rarity: Rare
 attunement: false
@@ -1258,6 +1326,7 @@ description: This powder resembles gold dust. There is enough of it for one use.
 ---
 
 name: Potion of Health
+id: potion-of-health
 category: Potion
 rarity: Varies
 options_rarity: Common, Uncommon, Rare, Very Rare, Legendary
@@ -1288,6 +1357,7 @@ The potion's rarity and purchase cost, and the number of Hit Points it restores 
 ---
 
 name: Potion of Inebriation
+id: potion-of-inebriation
 category: Potion
 rarity: Common
 attunement: false
@@ -1305,6 +1375,7 @@ If you drink 20 or more Potions of Inebriation in a day, you gain 1 Exhaustion l
 ---
 
 name: Potion of Mana
+id: potion-of-mana
 category: Potion
 rarity: Varies
 options_rarity: Common, Uncommon, Rare, Very Rare, Legendary
@@ -1337,6 +1408,7 @@ The potion's rarity and purchase cost, and level of the spell slot it grants are
 ---
 
 name: Potion of Regeneration
+id: potion-of-regeneration
 category: Potion
 rarity: Varies
 options_rarity: Common, Uncommon, Rare, Very Rare, Legendary
@@ -1367,6 +1439,7 @@ The potion's rarity and purchase cost, the number of Hit Points it restores, and
 ---
 
 name: Pulse Shotgun
+id: pulse-shotgun
 category: Weapon
 note_category: Shotgun
 rarity: Uncommon
@@ -1379,6 +1452,7 @@ description: You gain a +1 bonus to attack rolls and damage rolls made with this
 ---
 
 name: Reinforced Instrument
+id: reinforced-instrument
 category: Weapon
 note_category: Club
 cost: Varies
@@ -1392,6 +1466,7 @@ description: A Reinforced Instrument is reinforced with metal. It can be used as
 ---
 
 name: Scutum
+id: scutum
 category: Armor
 note_category: Shield
 cost: 50
@@ -1409,6 +1484,7 @@ While carrying this Shield, you have Disadvantage on Dexterity checks. In additi
 ---
 
 name: Scythe
+id: scythe
 prefix_category: Simple Melee
 category: Weapon
 cost: 0.5
@@ -1432,6 +1508,7 @@ This weapon has the following mastery property. To use this property, you must h
 ---
 
 name: Ship in a Bottle
+id: ship-in-a-bottle
 category: Wondrous Item
 rarity: Very Rare
 attunement: false
@@ -1451,6 +1528,7 @@ Statistics for the Sailing Ship appear in the Player's Handbook. If the Sailing 
 ---
 
 name: Steglas's Bizarre Suit
+id: steglass-bizarre-suit
 category: Wondrous Item
 rarity: Uncommon
 attunement: false
@@ -1462,6 +1540,7 @@ description: This suit is a brightly colored jester's outfit, with a yellow base
 ---
 
 name: Stick of Stabbing
+id: stick-of-stabbing
 category: Weapon
 note_category: Dagger
 rarity: Common
@@ -1474,6 +1553,7 @@ description: This stick can be wielded as a magic Dagger that ignores Resistance
 ---
 
 name: Surgeon's Tools
+id: surgeons-tools
 category: Tool
 cost: 100
 weight: 3
@@ -1485,6 +1565,7 @@ If you have proficiency with a tool, add your Proficiency Bonus to any ability c
 ---
 
 name: Taser Charge
+id: taser-charge
 category: Weapon
 note_category: Ammunition
 cost: Varies
@@ -1494,7 +1575,7 @@ weight: 0.15
 tags: Consumable
 description: Taser Charges are used with a weapon that has the ammunition property to make a ranged attack. Each time you attack with the weapon, you expend one piece of ammunition. Drawing the ammunition from a quiver, case, or other container is part of the attack (you need a free hand to load a one-handed weapon). Taser Charges can't be recovered at the end of a battle.
 
-Taser Charges are typically stored in a [[Charge Pack]] (bought separately).
+Taser Charges are typically stored in a [[charge-pack|Charge Pack]] (bought separately).
 
 Each Taser Charge has a potency, shown in the table below, which determines the extra Lightning damage and save DC when it is used as ammunition for an Electrocution weapon.
 
@@ -1508,6 +1589,7 @@ Each Taser Charge has a potency, shown in the table below, which determines the 
 ---
 
 name: Tear Scroll
+id: tear-scroll
 category: Scroll
 rarity: Varies
 options_rarity: Common, Uncommon, Rare, Very Rare, Legendary
@@ -1547,6 +1629,7 @@ The scroll's rarity and purchase cost, the level of the spell on it, and the spe
 ---
 
 name: The EN-4CER
+id: the-en-4cer
 category: Weapon
 note_category: Revolver
 rarity: Rare
@@ -1567,6 +1650,7 @@ Once per turn when you hit a target with a ranged attack using the weapon, you c
 ---
 
 name: Tracking Ammunition
+id: tracking-ammunition
 category: Weapon
 note_category: Any Ammunition
 rarity: Uncommon
@@ -1582,6 +1666,7 @@ description: A creature hit by this magic ammunition is marked for 1 hour. For t
 ---
 
 name: Tutorial Scroll
+id: tutorial-scroll
 category: Scroll
 rarity: Varies
 options_rarity: Common, Uncommon, Rare, Very Rare, Legendary
@@ -1618,6 +1703,7 @@ Any spell that you prepare from a Tutorial Scroll is no longer prepared when you
 ---
 
 name: Ulpian's Bag of Magic Bullets
+id: ulpians-bag-of-magic-bullets
 category: Wondrous Item
 rarity: Very Rare
 attunement: true
@@ -1641,6 +1727,7 @@ The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. Yo
 ---
 
 name: Warbow
+id: warbow
 prefix_category: Martial Ranged
 category: Weapon
 cost: 75

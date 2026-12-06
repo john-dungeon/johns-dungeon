@@ -1,4 +1,5 @@
 name: Abbasi's Handful of Ice
+id: abbasis-handful-of-ice
 level: 5
 school: Evocation
 esoteric: true
@@ -31,6 +32,7 @@ A Restrained target or a creature that can reach it can take an action to make a
 ---
 
 name: Ancient Counterspell
+id: ancient-counterspell
 level: 4
 school: Abjuration
 esoteric: true
@@ -50,6 +52,7 @@ description: You attempt to interrupt a creature in the process of casting a spe
 ---
 
 name: Argo's Subspace Box
+id: argos-subspace-box
 level: 3
 school: Conjuration
 esoteric: true
@@ -73,6 +76,7 @@ When the spell ends, the creature exits the extradimensional box, appearing in a
 ---
 
 name: Arinbjorn's Frigid Impact
+id: arinbjorns-frigid-impact
 level: 3
 school: Evocation
 esoteric: true
@@ -92,6 +96,7 @@ You take no damage from falling when you land from this jump if the fall is 30 f
 ---
 
 name: Arland's Psychic Veil
+id: arlands-psychic-veil
 level: 5
 school: Enchantment
 esoteric: true
@@ -109,6 +114,7 @@ You and any other creature you designate when you cast the spell can still see t
 ---
 
 name: Arryn's Tale of the Runaway
+id: arryns-tale-of-the-runaway
 level: 5
 school: Conjuration
 esoteric: true
@@ -126,6 +132,7 @@ You can cast this spell during a Short or Long Rest without interrupting the res
 ---
 
 name: Arwen's Spiritual Mark
+id: arwens-spiritual-mark
 level: 2
 school: Evocation
 esoteric: true
@@ -146,6 +153,7 @@ When the spell ends, the target takes 1d8 Acid, Cold, Fire, Lightning, Poison, o
 ---
 
 name: Athelmon's Shadow Blade
+id: athelmons-shadow-blade
 level: 3
 school: Evocation
 esoteric: true
@@ -167,6 +175,7 @@ Immediately after you hit or miss with an attack using the blade on your turn, y
 ---
 
 name: Baizhen's Dragon Mantle
+id: baizhens-dragon-mantle
 level: 2
 school: Abjuration
 esoteric: true
@@ -188,6 +197,7 @@ description: A radiant, serpentine, spectral dragon wraps around your body for t
 ---
 
 name: Barrel's Bizarre Zoo
+id: barrels-bizarre-zoo
 level: 5
 school: Conjuration
 esoteric: true
@@ -208,6 +218,7 @@ description: A Gargantuan spectral snake, named Rope, and a Large spectral fish,
 ---
 
 name: Bibo's Smoke Shift
+id: bibos-smoke-shift
 level: 2
 school: Transmutation
 esoteric: true
@@ -227,6 +238,7 @@ When the spell ends, you revert to your true form. If you revert to your true fo
 ---
 
 name: Big Boulder
+id: big-boulder
 level: 5
 school: Conjuration
 esoteric: true
@@ -246,6 +258,7 @@ After the boulder is conjured or falls, it remains and occupies its space for th
 ---
 
 name: Blood Money
+id: blood-money
 level: 1
 school: Transmutation
 esoteric: true
@@ -265,6 +278,7 @@ If the target is already cursed by this spell, the previous curse isn't replaced
 ---
 
 name: Bloodletting
+id: bloodletting
 level: 1
 school: Evocation
 esoteric: true
@@ -285,6 +299,7 @@ The spell ends if the target regains Hit Points from a spell, magic item, or oth
 ---
 
 name: Bofur's Silver Hook
+id: bofurs-silver-hook
 level: 2
 school: Conjuration
 esoteric: true
@@ -303,6 +318,7 @@ description: You brandish a giant silver hook, which is attached to you by a spe
 ---
 
 name: Cacophonic Burst
+id: cacophonic-burst
 level: 1
 school: Evocation
 esoteric: true
@@ -320,6 +336,7 @@ description: A thunderous crash erupts from a point of your choice within range.
 ---
 
 name: Charge Orb
+id: charge-orb
 level: 2
 school: Evocation
 esoteric: true
@@ -342,6 +359,7 @@ If the spell ends because you gained the Incapacitated condition, you are unable
 ---
 
 name: Conjure Instrument
+id: conjure-instrument
 level: Cantrip
 school: Conjuration
 esoteric: true
@@ -362,6 +380,7 @@ The spectral instrument vanishes at the end of the duration, when you cast this 
 ---
 
 name: Conjure Weapon
+id: conjure-weapon
 level: Cantrip
 school: Conjuration
 esoteric: true
@@ -380,6 +399,7 @@ The spectral weapon vanishes at the end of the duration, when you cast this spel
 ---
 
 name: Corrosive Slime
+id: corrosive-slime
 level: 3
 school: Transmutation
 esoteric: true
@@ -406,6 +426,7 @@ In 1 minute, the slime can eat through 2 feet of nonmagical wood (or any other o
 ---
 
 name: Cross Impact
+id: cross-impact
 level: 5
 school: Evocation
 esoteric: true
@@ -421,6 +442,7 @@ description: You slam down the weapon used in the spell's casting, causing the e
 ---
 
 name: Cut
+id: cut
 level: 1
 school: Evocation
 esoteric: true
@@ -436,6 +458,7 @@ description: A creature you touch takes 4d6 Slashing or Force damage (your choic
 ---
 
 name: Daiyu's Devouring Darkness
+id: daiyus-devouring-darkness
 level: 3
 school: Evocation
 esoteric: true
@@ -458,6 +481,7 @@ While the spell persists, you can take a Bonus Action to move the Sphere up to 3
 ---
 
 name: Dante's Smoldering Rat
+id: dantes-smoldering-rat
 level: 4
 school: Conjuration
 esoteric: true
@@ -469,7 +493,7 @@ material: a cooked rat
 duration: Concentration
 concentration_max: 10 minutes
 tags: Requires Sight, Summon, Tribute, Upcast
-description: You summon a humongous rat burning with frostfire, hellfire, or soulfire (chosen when you cast the spell). It manifests in an unoccupied space you can see within range and uses the **[[monsters:Giant Smoldering Rat]]** stat block. The type of fire you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.
+description: You summon a humongous rat burning with frostfire, hellfire, or soulfire (chosen when you cast the spell). It manifests in an unoccupied space you can see within range and uses the **[[monsters:giant-smoldering-rat|Giant Smoldering Rat]]** stat block. The type of fire you choose determines certain details in its stat block. The creature disappears when it drops to 0 Hit Points or when the spell ends.
 
 The creature is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.
 
@@ -478,6 +502,7 @@ The creature is an ally to you and your allies. In combat, the creature shares y
 ---
 
 name: Death Strike
+id: death-strike
 level: 4
 school: Conjuration
 esoteric: true
@@ -498,6 +523,7 @@ If the attack roll misses, you have the Incapacitated condition and your Speed i
 ---
 
 name: Declan's Illusory Fireball
+id: declans-illusory-fireball
 level: 3
 school: Illusion
 esoteric: true
@@ -515,6 +541,7 @@ description: A bright streak flashes from you to a point you choose within range
 ---
 
 name: Detect Mimic
+id: detect-mimic
 level: 1
 school: Divination
 esoteric: true
@@ -533,6 +560,7 @@ The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a th
 ---
 
 name: Dramatic Wind
+id: dramatic-wind
 level: Cantrip
 school: Evocation
 esoteric: true
@@ -549,6 +577,7 @@ description: A dramatic wind subtly enhances your natural charm, even while indo
 ---
 
 name: Ecladion's Compelled Duel
+id: ecladions-compelled-duel
 level: 3
 school: Enchantment
 esoteric: true
@@ -586,6 +615,7 @@ A duelist automatically loses the duel if it is reduced to 0 Hit Points. Alterna
 ---
 
 name: Elemental Blast
+id: elemental-blast
 level: Cantrip
 school: Evocation
 esoteric: true
@@ -622,6 +652,7 @@ description: You fire off an element at a creature or an object within range. Ma
 ---
 
 name: Enslave Dead
+id: enslave-dead
 level: 7
 school: Necromancy
 esoteric: true
@@ -644,6 +675,7 @@ The Undead crumbles to dust 1 minute after you cast this spell or when it dies. 
 ---
 
 name: Erect
+id: erect
 level: Cantrip
 school: Transmutation
 esoteric: true
@@ -661,6 +693,7 @@ description: You touch a willing creature. The creature loses the Prone conditio
 ---
 
 name: Esfandiyar's Enthralling Soliloquy
+id: esfandiyars-enthralling-soliloquy
 level: 3
 school: Enchantment
 esoteric: true
@@ -678,6 +711,7 @@ A Charmed creature can't focus on anything but you; its Passive Perception is 0 
 ---
 
 name: Ethos's Replicate Identity
+id: ethoss-replicate-identity
 level: 2
 school: Transmutation
 esoteric: true
@@ -697,6 +731,7 @@ Until the spell ends, you have Advantage on Charisma (Deception) checks.
 ---
 
 name: Exchange Time
+id: exchange-time
 level: 2
 school: Transmutation
 esoteric: true
@@ -712,6 +747,7 @@ description: You swap your Initiative with the Initiative of one other creature 
 ---
 
 name: Filibuster
+id: filibuster
 level: 7
 school: Transmutation
 esoteric: true
@@ -732,6 +768,7 @@ You are allowed to take either (A) up to one action (except the Ready action) or
 ---
 
 name: Freeze
+id: freeze
 level: 3
 school: Evocation
 esoteric: true
@@ -752,6 +789,7 @@ While Restrained, a target takes 1d8 Cold damage at the start of each of its tur
 ---
 
 name: Frost Blade
+id: frost-blade
 level: 2
 school: Evocation
 esoteric: true
@@ -772,6 +810,7 @@ As a Magic action, you can make a melee spell attack with the frigid blade. On a
 ---
 
 name: Garuda's Phoenix Fall
+id: garudas-phoenix-fall
 level: 3
 school: Evocation
 esoteric: true
@@ -791,6 +830,7 @@ Flammable objects in the area that aren't being worn or carried start burning.
 ---
 
 name: Ghost Bolt
+id: ghost-bolt
 level: Cantrip
 school: Necromancy
 esoteric: true
@@ -807,6 +847,7 @@ description: Describe or name a creature that has dealt damage to you within 1 h
 ---
 
 name: Glass Shield
+id: glass-shield
 level: 1
 school: Abjuration
 esoteric: true
@@ -824,6 +865,7 @@ description: A barrier of magical glass protects you and shatters from the incom
 ---
 
 name: Heavensplitter Slash
+id: heavensplitter-slash
 level: 9
 school: Evocation
 esoteric: true
@@ -841,6 +883,7 @@ Any object that isn't being worn or carried is immediately destroyed if it's in 
 ---
 
 name: Hector's Moonfall Smash
+id: hectors-moonfall-smash
 level: 5
 school: Conjuration
 esoteric: true
@@ -856,6 +899,7 @@ description: You jump up to 40 feet straight into the air without spending any m
 ---
 
 name: Hydro Blast
+id: hydro-blast
 level: 2
 school: Evocation
 esoteric: true
@@ -875,6 +919,7 @@ The water quenches magical and nonmagical flames in the area, unless the flame i
 ---
 
 name: Innarth's Echo Warrior
+id: innarths-echo-warrior
 level: 3
 school: Conjuration
 esoteric: true
@@ -902,6 +947,7 @@ When you cast the spell and as a Bonus Action on your later turns before the spe
 ---
 
 name: Iseul's Gust of Wind
+id: iseuls-gust-of-wind
 level: 3
 school: Evocation
 esoteric: true
@@ -926,6 +972,7 @@ The tunnel disperses gas or vapor, and it extinguishes candles and similar unpro
 ---
 
 name: Isidore's Vitriolic Mockery
+id: isidores-vitriolic-mockery
 level: 1
 school: Enchantment
 esoteric: true
@@ -947,6 +994,7 @@ At the end of each of the target's turns and each time it hits with an attack ro
 ---
 
 name: Isten's Stormcaller Smite
+id: istens-stormcaller-smite
 level: 5
 school: Evocation
 esoteric: true
@@ -962,6 +1010,7 @@ description: Your strike rings with thunder that is audible within 500 feet of y
 ---
 
 name: Kaz's Tiny Turret
+id: kazs-tiny-turret
 level: 2
 school: Conjuration
 esoteric: true
@@ -979,6 +1028,7 @@ The turret has ten charges. Whenever an enemy moves to a space within 30 feet of
 ---
 
 name: Leaping Bolt
+id: leaping-bolt
 level: Cantrip
 school: Evocation
 esoteric: true
@@ -996,6 +1046,7 @@ description: You unleash a bolt of electricity at a creature or an object within
 ---
 
 name: Liel's Aura Shell
+id: liels-aura-shell
 level: 3
 school: Abjuration
 esoteric: true
@@ -1016,6 +1067,7 @@ Whenever a creature enters the Emanation or starts its turn there, you can force
 ---
 
 name: Life Exchange
+id: life-exchange
 level: 7
 school: Necromancy
 esoteric: true
@@ -1036,6 +1088,7 @@ Coming back from the dead is an ordeal. The target takes a -4 penalty to D20 Tes
 ---
 
 name: Ling's Cycle of Vitality
+id: lings-cycle-of-vitality
 level: 4
 school: Necromancy
 esoteric: true
@@ -1054,6 +1107,7 @@ description: An aura radiates from you in a 30-foot Emanation for the duration. 
 ---
 
 name: Logos's Pinpoint Chronostasis
+id: logoss-pinpoint-chronostasis
 level: 7
 school: Transmutation
 esoteric: true
@@ -1072,6 +1126,7 @@ When the spell ends, the target's attack or spell that was frozen in time immedi
 ---
 
 name: Magic Barrier
+id: magic-barrier
 level: 2
 school: Evocation
 esoteric: true
@@ -1094,6 +1149,7 @@ The wall is an object made of magical force that can be damaged and thus breache
 ---
 
 name: Magic Clock
+id: magic-clock
 level: Cantrip
 school: Divination
 esoteric: true
@@ -1107,6 +1163,7 @@ description: You create a Tiny, intangible clock within range that shows the pre
 ---
 
 name: Magic Fists
+id: magic-fists
 level: 1
 school: Evocation
 esoteric: true
@@ -1123,6 +1180,7 @@ description: You create three floating fists of magical force. Each fist strikes
 ---
 
 name: Mana Marble
+id: mana-marble
 level: 1
 school: Conjuration
 esoteric: true
@@ -1144,6 +1202,7 @@ Any infused marbles you create with the spell crumble to dust with no effect at 
 ---
 
 name: Mana Transfer
+id: mana-transfer
 level: 1
 school: Conjuration
 esoteric: true
@@ -1162,6 +1221,7 @@ After a creature regains a spell slot from this spell, it gains 1 Exhaustion lev
 ---
 
 name: Manipulate Earth
+id: manipulate-earth
 level: 3
 school: Transmutation
 esoteric: true
@@ -1194,6 +1254,7 @@ If you affect earth with this spell in a way that traps or binds a creature, tha
 ---
 
 name: Manipulate Fire
+id: manipulate-fire
 level: 3
 school: Transmutation
 esoteric: true
@@ -1222,6 +1283,7 @@ If any fire you affect with this spell enters a creature's space or a creature s
 ---
 
 name: Manipulate Water
+id: manipulate-water
 level: 3
 school: Transmutation
 esoteric: true
@@ -1256,6 +1318,7 @@ If you create ice that is Difficult Terrain or turn existing ice into Difficult 
 ---
 
 name: Manipulate Wind
+id: manipulate-wind
 level: 3
 school: Transmutation
 esoteric: true
@@ -1282,6 +1345,7 @@ description: When you cast the spell and as a Magic action on your later turns b
 ---
 
 name: Martyrdom
+id: martyrdom
 level: 3
 school: Necromancy
 esoteric: true
@@ -1305,6 +1369,7 @@ For the unwilling toil without harvest, but the willing therein unearth design."
 ---
 
 name: Money Blood
+id: money-blood
 level: 1
 school: Transmutation
 esoteric: true
@@ -1322,6 +1387,7 @@ description: A creature you touch regains 1d8 Hit Points for every 10 GP consume
 ---
 
 name: Orphan-Blasting Beam
+id: orphan-blasting-beam
 level: 6
 school: Transmutation
 esoteric: true
@@ -1343,6 +1409,7 @@ An orphan, for the purpose of this spell, is a creature that once had one or mor
 ---
 
 name: Rahardian's Lost Equipment
+id: rahardians-lost-equipment
 level: 1
 school: Conjuration
 esoteric: true
@@ -1358,6 +1425,7 @@ description: You conjure a suit of Light or Medium Armor of your choice, a Shiel
 ---
 
 name: Ravi's Hunter's Mark
+id: ravis-hunters-mark
 level: 1
 school: Divination
 esoteric: true
@@ -1378,6 +1446,7 @@ If the target drops to 0 Hit Points before this spell ends, you can take a Bonus
 ---
 
 name: Raycrest's Silver Tongue
+id: raycrests-silver-tongue
 level: 3
 school: Enchantment
 esoteric: true
@@ -1392,6 +1461,7 @@ description: Until the spell ends, when you make a Charisma check, you can treat
 ---
 
 name: Rayhan's Expert Instruction
+id: rayhans-expert-instruction
 level: 3
 school: Divination
 esoteric: true
@@ -1407,6 +1477,7 @@ description: Choose one creature other than yourself that can hear and understan
 ---
 
 name: Sanguine Smite
+id: sanguine-smite
 level: 1
 school: Necromancy
 esoteric: true
@@ -1429,6 +1500,7 @@ With crimson covenant to none but thyself, hast thou the will to toil?"*
 ---
 
 name: Secret Counsel
+id: secret-counsel
 level: Cantrip
 school: Divination
 esoteric: true
@@ -1447,6 +1519,7 @@ description: You silently guide the actions of the creature making the ability c
 ---
 
 name: Sevenfold Sword Dance
+id: sevenfold-sword-dance
 level: 7
 school: Evocation
 esoteric: true
@@ -1462,6 +1535,7 @@ description: You flourish the weapon used in the spell's casting and lunge forth
 ---
 
 name: Shadow Bind
+id: shadow-bind
 level: 1
 school: Evocation
 esoteric: true
@@ -1483,6 +1557,7 @@ A target has Disadvantage on the initial save and any checks made to escape the 
 ---
 
 name: Shi Hou's Mirror Image
+id: shi-hous-mirror-image
 level: 4
 school: Illusion
 esoteric: true
@@ -1511,6 +1586,7 @@ When you cast the spell and as a Bonus Action on your later turns before the spe
 ---
 
 name: Slingshot
+id: slingshot
 level: 1
 school: Conjuration
 esoteric: true
@@ -1530,6 +1606,7 @@ When the spell ends, the object is launched in a straight line in a direction yo
 ---
 
 name: Sneeze
+id: sneeze
 level: Cantrip
 school: Enchantment
 esoteric: true
@@ -1545,6 +1622,7 @@ description: You compel one creature you can see within range to sneeze. The tar
 ---
 
 name: Speak with Blades
+id: speak-with-blades
 level: 2
 school: Divination
 esoteric: true
@@ -1561,6 +1639,7 @@ description: You touch a weapon and read its memories. If the weapon is sentient
 ---
 
 name: Spell Pact
+id: spell-pact
 level: 5
 school: Enchantment
 esoteric: true
@@ -1592,6 +1671,7 @@ A level 5+ *Remove Curse* spell or a *Greater Restoration* or *Wish* spell ends 
 ---
 
 name: Spinning Boulders
+id: spinning-boulders
 level: 3
 school: Evocation
 esoteric: true
@@ -1614,6 +1694,7 @@ The spell ends early if no more boulders remain. If the spell ends and one or mo
 ---
 
 name: Steel Fist Strike
+id: steel-fist-strike
 level: 5
 school: Conjuration
 esoteric: true
@@ -1628,6 +1709,7 @@ description: You charge up your fist and propel yourself forward to strike. Move
 ---
 
 name: Summon Cash
+id: summon-cash
 level: 1
 school: Conjuration
 esoteric: true
@@ -1669,6 +1751,7 @@ When you cast the spell with a level 4+ spell slot, every **Metal Dragon** withi
 ---
 
 name: Summon Greater Lemon
+id: summon-greater-lemon
 level: 2
 school: Conjuration
 esoteric: true
@@ -1689,6 +1772,7 @@ description: You create an enormous lemon that can fit in a 10-foot Cube on the 
 ---
 
 name: Targhul's Fiery Bravado
+id: targhuls-fiery-bravado
 level: 2
 school: Enchantment
 esoteric: true
@@ -1707,6 +1791,7 @@ In addition, when you move within 5 feet of a creature or an object that isn't b
 ---
 
 name: Teleport Bread
+id: teleport-bread
 level: Cantrip
 school: Conjuration
 esoteric: true
@@ -1724,6 +1809,7 @@ description: You teleport the bread used in the spell's casting up to 120 feet t
 ---
 
 name: Testicular Torsion
+id: testicular-torsion
 level: 6
 school: Transmutation
 esoteric: true
@@ -1751,6 +1837,7 @@ At the end of each of its turns, the target can make a Constitution saving throw
 ---
 
 name: Thundering Skyfall
+id: thundering-skyfall
 level: 5
 school: Evocation
 esoteric: true
@@ -1768,6 +1855,7 @@ description: You strike down with the weapon used in the spell's casting, bringi
 ---
 
 name: Tomasz's Echo Warrior
+id: tomaszs-echo-warrior
 level: 3
 school: Conjuration
 esoteric: true
@@ -1795,6 +1883,7 @@ When you cast the spell and as a Bonus Action on your later turns before the spe
 ---
 
 name: Viddi's Find Traps
+id: viddis-find-traps
 level: 2
 school: Divination
 esoteric: true
@@ -1815,6 +1904,7 @@ The spell is blocked by 15 feet of stone, dirt, or wood; 5 feet of metal; or a t
 ---
 
 name: Vorpal Warp
+id: vorpal-warp
 level: 9
 school: Conjuration
 esoteric: true
@@ -1829,6 +1919,7 @@ description: You point to one creature you can see within range. The target must
 ---
 
 name: Vortex
+id: vortex
 level: 4
 school: Evocation
 esoteric: true
@@ -1860,6 +1951,7 @@ When you cast this spell, you can designate any number of creatures to be unaffe
 ---
 
 name: Vytautus's Guiding Bolts
+id: vytautuss-guiding-bolts
 level: 1
 school: Evocation
 esoteric: true
@@ -1878,6 +1970,7 @@ If the attacks hit the same target, the Advantage granted by this spell applies 
 ---
 
 name: Wind Cutter
+id: wind-cutter
 level: Cantrip
 school: Evocation
 esoteric: true

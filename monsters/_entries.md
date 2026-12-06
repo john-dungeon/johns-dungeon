@@ -1,4 +1,5 @@
 name: Agony
+id: agony
 size: Large
 type: Monstrosity (Welterbeast)
 alignment: Chaotic Evil
@@ -61,6 +62,7 @@ legendary_actions:
 ---
 
 name: Anxiety
+id: anxiety
 size: Large
 type: Monstrosity (Welterbeast)
 alignment: Chaotic Evil
@@ -98,6 +100,7 @@ actions:
 ---
 
 name: Atar the Elder Skith
+id: atar-the-elder-skith
 size: Gargantuan
 type: Monstrosity (Skith)
 alignment: Unaligned
@@ -167,9 +170,9 @@ legendary_actions:
 - legendary_action_2: Skith Skyfall (Awakened only)
   description: Atar uses Deadly Leap without spending movement. Atar can't take this action again until the start of her next turn.
 - legendary_action_3: Summon Hatchling (Awakened only)
-  description: Atar launches an egg to an unoccupied space within 30 feet of her, causing one **[[monsters:Hellfire Skith]]** to appear in that space. Atar can't take this action again until the start of her next turn.
+  description: Atar launches an egg to an unoccupied space within 30 feet of her, causing one **[[monsters:hellfire-skith|Hellfire Skith]]** to appear in that space. Atar can't take this action again until the start of her next turn.
 
-  A maximum of three **[[monsters:Hellfire Skith|Hellfire Skiths]]** summoned in this way can be active at a time; Atar can't take this action again until one of the three dies. When Atar dies, any skith summoned in this way also dies.
+  A maximum of three **[[monsters:hellfire-skith|Hellfire Skiths]]** summoned in this way can be active at a time; Atar can't take this action again until one of the three dies. When Atar dies, any skith summoned in this way also dies.
 
 intro_regional_effects: The region containing Atar's lair is warped by her presence, creating the following effects:
 regional_effects:
@@ -182,6 +185,7 @@ outro_regional_effects: If Atar dies or moves her lair elsewhere, these effects 
 ---
 
 name: Autonomous Mech
+id: autonomous-mech
 size: Medium
 type: Construct
 alignment: Unaligned
@@ -202,7 +206,7 @@ tags: Condition[Prone], Damage[Force]
 
 traits:
 - trait_1: Bound
-  description: The mech is magically bound to the [[items:Autonomous Mech Core]] that created it, as well as the creature attuned to the augmented armor; that creature is considered the mech’s pilot. While the mech and pilot are on the same plane of existence, the pilot can telepathically call the mech to travel to it, and the mech knows the distance and direction to the pilot.
+  description: The mech is magically bound to the [[items:autonomous-mech-core|Autonomous Mech Core]] that created it, as well as the creature attuned to the augmented armor; that creature is considered the mech’s pilot. While the mech and pilot are on the same plane of existence, the pilot can telepathically call the mech to travel to it, and the mech knows the distance and direction to the pilot.
 - trait_2: Magic Resistance
   description: The mech has Advantage on saving throws against spells and other magical effects.
 - trait_3: Spell Immunity
@@ -221,6 +225,7 @@ reactions:
 ---
 
 name: Bird of Disaster
+id: bird-of-disaster
 size: Gargantuan
 type: Fiend (Yaoguai)
 alignment: Chaotic Evil
@@ -288,6 +293,7 @@ legendary_actions:
 ---
 
 name: Blue Slime
+id: blue-slime
 size: Small
 type: Ooze
 alignment: Unaligned
@@ -329,6 +335,7 @@ actions:
 ---
 
 name: Giant Smoldering Rat
+id: giant-smoldering-rat
 size: Huge
 type: Beast
 alignment: Unaligned
@@ -369,6 +376,7 @@ actions:
 ---
 
 name: Hellfire Skith
+id: hellfire-skith
 size: Medium
 type: Monstrosity (Skith)
 alignment: Unaligned
@@ -407,6 +415,7 @@ actions:
 ---
 
 name: Stone Sentinel
+id: stone-sentinel
 size: Large
 type: Construct (Stone Lion)
 alignment: Lawful Neutral
@@ -422,7 +431,7 @@ cha: 6
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
 senses: Tremorsense 40 ft.; always Blinded
-languages: Common; telepathy 300 ft. (only with **[[Stone Warden|Stone Wardens]]** and other **Stone Sentinels**)
+languages: Common; telepathy 300 ft. (only with **[[stone-warden|Stone Wardens]]** and other **Stone Sentinels**)
 cr: 6
 settings: Jingyu City
 tags: Condition[Prone], Damage[Bludgeoning], Forced Movement, Saving Throw[Dexterity]
@@ -447,6 +456,7 @@ actions:
 ---
 
 name: Stone Warden
+id: stone-warden
 size: Large
 type: Construct (Stone Lion)
 alignment: Lawful Neutral
@@ -463,7 +473,7 @@ skills: Perception +8
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
 senses: Tremorsense 120 ft.; always Blinded
-languages: Common; telepathy 300 ft. (only with **[[Stone Sentinel|Stone Sentinels]]** and other **Stone Wardens**)
+languages: Common; telepathy 300 ft. (only with **[[stone-sentinel|Stone Sentinels]]** and other **Stone Wardens**)
 cr: 8
 settings: Jingyu City
 tags: Damage[Bludgeoning, Force], Debuff
