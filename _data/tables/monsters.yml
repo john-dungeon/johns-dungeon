@@ -2,7 +2,7 @@ search_fields: [flavor, traits, actions, bonus_actions, reactions, charged_actio
 template: monster
 noun: monsters
 dialog: statblock
-tags: [universal, Boss, Lair, Legendary, Shape-Shifter, Skith, Slime, Spellcaster, Stone Lion, Swarm, Telepathy, Welterbeast]
+tags: [universal, Boss, Lair, Legendary, Shape-Shifter, Spellcaster, Swarm, Telepathy]
 value_lists:
   parent_type: type
 auto_tags:
@@ -39,7 +39,7 @@ columns:
     type: list
     plain: true
     order: creature_types
-    subs: { Subtype: parent_type }
+    subs: { Aberration: parent_type, Beast: parent_type, Celestial: parent_type, Construct: parent_type, Dragon: parent_type, Elemental: parent_type, Fey: parent_type, Fiend: parent_type, Giant: parent_type, Humanoid: parent_type, Monstrosity: parent_type, Ooze: parent_type, Plant: parent_type, Undead: parent_type }
   - key: size
     label: Size
     type: list
