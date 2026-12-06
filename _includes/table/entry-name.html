@@ -1,0 +1,15 @@
+{%- comment -%}
+  Entry Name Lookup
+  Params: all (required; every entry, packed), id (required), name_key (required; the key of the name field)
+  Prints the name of the entry whose "id" field equals the given id. If no entry has that id, prints the id itself so a typo stays visible.
+{%- endcomment -%}
+
+{%- assign en_name = include.id -%}
+{%- for en_other in include.all -%}
+  {%- capture en_other_id %}{% include table/field.html packed=en_other key="id" %}{% endcapture -%}
+  {%- if en_other_id == include.id -%}
+    {%- capture en_name %}{% include table/field.html packed=en_other key=include.name_key %}{% endcapture -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- en_name -}}
