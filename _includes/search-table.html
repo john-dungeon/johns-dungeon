@@ -26,11 +26,20 @@
 
 {%- assign st_list_items = "" | split: "" -%}
 {%- for st_list in st_cfg.value_lists -%}
-  {%- assign st_list_field = st_list[1] -%}
+  {%- assign st_list_field = st_list[1].field | default: st_list[1] -%}
+  {%- assign st_list_parens = st_list[1].parens -%}
   {%- assign st_values = "" | split: "" -%}
   {%- for st_other in st_all_packed -%}
     {%- capture st_value %}{% include table/field.html packed=st_other key=st_list_field %}{% endcapture -%}
-    {%- if st_value != "" -%}{%- assign st_values = st_values | push: st_value -%}{%- endif -%}
+    {%- if st_list_parens -%}
+      {%- capture st_converted %}{% include table/subchoices.html csv=st_value %}{% endcapture -%}
+      {%- assign st_converted_items = st_converted | split: ", " -%}
+      {%- for st_converted_item in st_converted_items -%}
+        {%- assign st_values = st_values | push: st_converted_item -%}
+      {%- endfor -%}
+    {%- elsif st_value != "" -%}
+      {%- assign st_values = st_values | push: st_value -%}
+    {%- endif -%}
   {%- endfor -%}
   {%- assign st_values_json = st_values | uniq | sort_natural | jsonify -%}
   {%- assign st_list_item = '"' | append: st_list[0] | append: '":' | append: st_values_json -%}
@@ -58,6 +67,10 @@
     {%- if st_col.derive -%}
       {%- capture st_derived %}{% include table/derive.html packed=st_packed col=st_col %}{% endcapture -%}
       {%- if st_derived contains "[" -%}{%- assign st_opts_raw = st_derived -%}{%- endif -%}
+    {%- elsif st_col.subs_from -%}
+      {%- capture st_raw_value %}{% include table/field.html packed=st_packed key=st_col.key %}{% endcapture -%}
+      {%- capture st_subchoices %}{% include table/subchoices.html csv=st_raw_value %}{% endcapture -%}
+      {%- if st_subchoices != "" -%}{%- assign st_opts_raw = st_subchoices -%}{%- endif -%}
     {%- endif -%}
     {%- capture st_opts_text %}{% include table/list.html csv=st_opts_raw sep=", " %}{% endcapture -%}
     {%- capture st_note_raw %}{% if st_col.note %}{% include table/field.html packed=st_packed key=st_col.note.field %}{% endif %}{% endcapture -%}
