@@ -1804,7 +1804,7 @@ duration: Instantaneous
 tags: Teleportation
 description: You teleport the bread used in the spell's casting up to 120 feet to an unoccupied space.
 
-> *A young mage once did nothing but teleport bread for three days, deeply confusing his peers. As it turned out, in an act of revenge, he had been teleporting bread to his superior's pet slime, which readily absorbed the bread and grew to an enormous, uncontrollable size. That superior's house was later found obliterated, and the Adventurer's Guild had to issue a raid-type quest to subjugate a **[[monsters:Titanic Blue Slime]]**.*
+> *A young mage once did nothing but teleport bread for three days, deeply confusing his peers. As it turned out, in an act of revenge, he had been teleporting bread to his superior's pet slime, which readily absorbed the bread and grew to an enormous, uncontrollable size. That superior's house was later found obliterated, and the Adventurer's Guild had to issue a raid-type quest to subjugate a **[[monsters:titanic-blue-slime|Titanic Blue Slime]]**.*
 
 ---
 
