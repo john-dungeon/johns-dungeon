@@ -100,7 +100,7 @@ actions:
 ---
 
 name: Atar the Elder Skith
-id: atar-the-elder-skith
+id: atar
 size: Gargantuan
 type: Monstrosity (Skith)
 alignment: Unaligned
