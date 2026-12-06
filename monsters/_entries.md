@@ -49,7 +49,7 @@ charged_actions:
 - charged_action_1: Graveyard of Blades
   description: Agony summons a rain of crimson swords at three different points it can see within 120 feet. *Dexterity Saving Throw (start of Agony's next turn):* DC 16, each creature in a 15-foot-radius, 60-foot-high Cylinder centered on each point. *Failure:* 42 (12d6) Necrotic damage. *Success:* Half damage. A creature in the area of more than one Cylinder is affected only once.
 - charged_action_2: Penance
-  description: Agony stabs its own sword through its chest to unleash a wave of pure agony from its body. Immediately after this action takes effect, Agony dies. *Constitution Saving Throw (start of Agony's next turn):* DC 16, each creature in a 120-foot Emanation originating from Agony. *Failure:* 78 (12d12) Necrotic damage. *Success:* Half damage.
+  description: Agony stabs its own sword through its chest to unleash a wave of pure agony from its body. *Constitution Saving Throw (start of Agony's next turn):* DC 16, each creature in a 150-foot Emanation originating from Agony. *Failure:* 78 (12d12) Necrotic damage. *Success:* Half damage. *Failure or Success:* Agony dies.
 
 intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature’s turn, Agony can expend a use to take one of the following actions. Agony regains all expended uses at the start of each of its turns.*
 legendary_actions:
@@ -169,7 +169,7 @@ legendary_actions:
 - legendary_action_3: Summon Hatchling (Awakened only)
   description: Atar launches an egg to an unoccupied space within 30 feet of her, causing one **[[monsters:Hellfire Skith]]** to appear in that space. Atar can't take this action again until the start of her next turn.
 
-  A maximum of 3 **[[monsters:Hellfire Skith|Hellfire Skiths]]** summoned in this way can be active at a time; attempting to summon a fourth fails, with the egg being a dud. When Atar dies, any skith summoned in this way also dies.
+  A maximum of three **[[monsters:Hellfire Skith|Hellfire Skiths]]** summoned in this way can be active at a time; Atar can't take this action again until one of the three dies. When Atar dies, any skith summoned in this way also dies.
 
 intro_regional_effects: The region containing Atar's lair is warped by her presence, creating the following effects:
 regional_effects:
@@ -218,6 +218,73 @@ reactions:
 - reaction_1: Bodily Interception
   description: *Trigger:* A creature the mech can see within 15 feet of itself is targeted by an attack roll. *Response:* The mech moves up to half its Speed without provoking Opportunity Attacks toward the triggering attack’s target. If it ends its movement within 5 feet of the target and within the reach or range of the attack, the mech can become the target of the attack roll instead.
 
+---
+
+name: Bird of Disaster
+size: Gargantuan
+type: Fiend (Yaoguai)
+alignment: Chaotic Evil
+ac: 16
+hp: 262 (15d20 + 105)
+speed: 40 ft., Climb 40 ft., Fly 80 ft.
+str: 26
+dex: 14
+con: 24
+int: 6
+wis: 22
+cha: 15
+saves: Con, Int, Wis
+skills: Medicine +14, Perception +10
+immunities: Fire, Necrotic, Poison; Charmed, Exhaustion, Frightened, Poisoned
+senses: Blindsight 120 ft., Darkvision 300 ft.
+languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[Greedy Bird|Greedy Birds]]**, **[[Hungry Bird|Hungry Birds]]**, and **[[Violent Bird|Violent Birds]]**)
+cr: 12
+settings: Jingyu City
+tags: Area[Cone, Cylinder, Emanation, Line], Condition[Blinded, Prone, Restrained, Stunned], Damage[Bludgeoning, Fire, Necrotic, Piercing, Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
+flavor: The "Bird of Disaster", also known as the "Beast that Defiles the Heavens", is an eldritch monstrosity created by Kamsa the Hermit. It was born when Kamsa fused a mutant blood-gu parasite with a greedy man named Feng, compelling him to devour others until his biomass and demonic energy reached critical mass, triggering an agonizing transformation from a Humanoid to a King-class Yaoguai.
+
+traits:
+- trait_1: Demonic Servant
+  description: The bird is in servitude to **[[Kamsa the Hermit]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from **[[Kamsa the Hermit]]**, ignoring the bird's Immunity to the Charmed condition.
+- trait_2: Legendary Resistance (3/Day)
+  description: If the bird fails a saving throw, it can choose to succeed instead.
+- trait_3: Magic Resistance
+  description: The bird has Advantage on saving throws against spells and other magical effects.
+
+actions:
+- action_1: Multiattack
+  description: The bird makes three Eldritch Rend attacks. It can replace one attack with a use of (A) Abyssal Maw or (B) Hellfire Breath.
+- action_2: Eldritch Rend
+  description: *Melee Attack Roll:* +12, reach 30 ft. *Hit:* 21 (3d8 + 8) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target regains only half as many Hit Points whenever an effect restores Hit Points to it.
+- action_3: Abyssal Maw
+  description: *Dexterity Saving Throw:* DC 20, one Large or smaller creature within 10 feet of the bird. *Failure:* The target is swallowed. A swallowed creature has the Blinded and Restrained conditions and can't teleport, it has Total Cover against attacks and other effects outside the bird, and it takes 28 (8d6) Necrotic damage at the start of each of the bird's turns. The bird can have up to three creatures swallowed at a time.
+
+  If the bird takes 20 damage or more on a single turn from a creature inside it, the bird must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the bird and has the Prone condition. If the bird dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 20 feet of movement, exiting Prone.
+- action_4: Hellfire Breath (Recharge 5–6)
+  description: *Dexterity Saving Throw:* DC 19, each creature in a 60-foot Cone. *Failure:* 24 (7d6) Fire damage plus 24 (7d6) Necrotic damage. *Success:* Half damage.
+
+intro_charged_actions: *At the end of each of its turns, the bird can take one of the following actions.*
+charged_actions:
+- charged_action_1: Hurricane Demon Rush
+  description: The bird prepares to rush at three different points it can see within 120 feet. *Dexterity Saving Throw (start of the bird's next turn):* DC 20, each creature in a 200-foot-long, 25-foot-wide Line originating from each point in directions the bird chooses. *Failure:* 21 (6d6) Slashing damage and 21 (6d6) Thunder damage. *Success:* Half damage. *Failure or Success:* The bird teleports to the originating point of a Line and moves to the other end of the Line; the bird repeats this sequence for each Line. A creature in the area of more than one Line is affected only once.
+- charged_action_2: Heaven-Defiling Descent
+  description: The bird chooses a point on the ground it can see within 160 feet, and it flies up to 1,000 feet straight up without provoking Opportunity Attacks. At the start of the bird's next turn, it immediately descends to the point. *Dexterity Saving Throw (start of bird's next turn after it lands):* DC 20, each creature in a 60-foot Emanation originating from the bird. *Failure:* 78 (12d12) Bludgeoning damage and the target has the Stunned condition until the end of its next turn. *Success:* Half damage only. *Failure or Success:* The target has the Prone condition.
+- charged_action_3: Swordfeather Storm
+  description: The bird unleashes a rain of its sword-like feathers at three different points it can see within 120 feet. *Dexterity Saving Throw (start of the bird's next turn):* DC 20, each creature in a 15-foot-radius, 60-foot-high Cylinder centered on each point. *Failure:* 56 (16d6) Piercing damage. *Success:* Half damage. A creature in the area of more than one Cylinder is affected only once.
+
+intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature’s turn, the bird can expend a use to take one of the following actions. The bird regains all expended uses at the start of each of its turns.*
+legendary_actions:
+- legendary_action_1: Pounce
+  description: The bird moves up to half its Speed, and it makes one Eldritch Rend attack.
+- legendary_action_2: Step of the Wind
+  description: The bird teleports to an unoccupied space it can see within 80 feet. *Strength Saving Throw:* DC 20, each creature within 30 feet of the space the bird left. *Failure:* 16 (3d10) Thunder damage, and the target is pulled straight toward the space the bird left, ending in an unoccupied space as close to the bird's former space as possible. *Success:* Half damage only. *Failure or Success:* The bird can't take this action again until the start of its next turn.
+- legendary_action_3: Summon Fledgling
+  description: The bird launches a Medium egg to an unoccupied space within 30 feet of it. The bird can't take this action again until the start of its next turn.
+
+  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created, it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[Greedy Bird]]**, 2: **[[Hungry Bird]]**, 3-4: **[[Violent Bird]]**.
+
+  A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the bird can't take this action again until one of the three dies. When the bird dies, any creature summoned in this way also dies.
+  
 ---
 
 name: Blue Slime
