@@ -1,0 +1,8 @@
+{%- comment -%}
+  Entry Anchor
+  Params: packed (required), name (required; the entry's name)
+  Prints the entry's link target (the "#slug" part of its URL). It comes from the entry's "id" field if it has one, otherwise from its name. Give entries an "id" when two of them share a name; links to them then use that id, i.e., [[erisia-dwarf|Dwarf]].
+{%- endcomment -%}
+
+{%- capture an_id %}{% include table/field.html packed=include.packed key="id" %}{% endcapture -%}
+{{- an_id | default: include.name | strip | slugify -}}
