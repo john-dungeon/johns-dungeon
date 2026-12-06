@@ -1,4 +1,5 @@
 name: Dwarf
+id: dwarf-erisia
 description: Dwarves are the denizens of the earth, born and raised in the deep, dark underground. They are perfectly adapted to subterranean life, with superb night vision and the ability to sense things by the vibrations they make in the ground. Due to the wealth of resources found underground, dwarves have also developed a robust artisan culture and are known all across Erisia for their craftsmanship.
 
 Dwarves are short and stout, built for navigating small subterranean crevices. Among men and women alike, dwarves are muscular and often sport robust beards. They use their small size and great strength to bore tunnels through the earth by hand, mining it for its precious minerals and magical materials.
@@ -29,6 +30,7 @@ You can use this Bonus Action a number of times equal to your Proficiency Bonus,
 ---
 
 name: Troll
+id: troll-erisia
 description: Trolls are tribal folk who possess robust physiques and extreme regenerative abilities. Being more resilient than almost any other species, trolls have established homes in nearly every biome in Erisia, except for extremely hot environments like the Sea of Fire. In the past, hartens and trolls had a strained relationship, as hartens would indiscriminately attack trolls, mistaking them for monsters due to their immense stature, imposing appearances, and monstrous regeneration. However, since trolls are resilient and relatively patient, tensions eventually smoothed over. Nowadays, trolls are generally known for their work as wandering shamans in harten societies, using bizarre blood rites to tell and shift fortunes.
 
 Trolls are tall individuals, typically with lean builds rather than muscular ones. They typically have green skin tones, but also other cool colors such as blue or purple. At a glance, they might resemble orcs. However, their most distinguishing features are their giant tusks, which curve far out of their lower jaws like an elephant’s tusks. To trolls, the longer one’s tusks, the more noble the individual. Special care is given to these tusks, which are often also adorned with jewelry and painted designs.
@@ -53,24 +55,5 @@ traits:
   description: You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.
 - trait_5: Vital Surge
   description: As a Bonus Action, you can roll a number of d4s equal to two times your Proficiency Bonus. You regain a number of Hit Points equal to the roll’s total. Once you use this trait, you can't do so again until you finish a Long Rest, and your Regeneration trait doesn't function until you finish a Short or Long Rest.
-
----
-
-name: TESTSPECIES
-description: TEST
-settings: Erisia
-
----
-
-name: TEST
-description: TEST
-type: Humanoid (Goblinoid), Monstrosity
-size: Medium
-speed: 30 feet
-parent: TESTSPECIES
-settings: Erisia
-traits:
-- trait_1: TEST
-  description: TEST
 
 ---
