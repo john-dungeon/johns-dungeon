@@ -4,6 +4,7 @@
   Prints the text that goes after a value (e.g., " (Beastfolk)"), or nothing.
   Settings (under the column's "note"):
     field (the entry field the note comes from)
+    ref (optional; true means the field holds another entry's id, and the note shows that entry's name instead; resolved in search-table.html before it gets here)
     format (optional; " (%s)" by default, where %s becomes the note)
     show_if (optional; the note is only shown when it equals this; by default it shows whenever it isn't blank)
 {%- endcomment -%}
