@@ -7,7 +7,7 @@ value_lists:
 columns:
   - key: name
     label: Name
-    note: { field: parent }
+    note: { field: parent, ref: true }
   - key: category
     label: Category
     type: rank
