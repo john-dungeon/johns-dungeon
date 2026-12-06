@@ -1,5 +1,5 @@
 name: Boon of the Azure Dragon
-id: ebf-azure-dragon
+id: boon-of-the-azure-dragon
 category: Epic Boon
 prerequisite: Azure Dragon's Favor
 tags: Ability Score Increase, Bonus[Speed], Healing, Immunity[Necrotic]
