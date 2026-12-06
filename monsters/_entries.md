@@ -242,7 +242,7 @@ saves: Con, Int, Wis
 skills: Medicine +14, Perception +10
 immunities: Fire, Necrotic, Poison; Charmed, Exhaustion, Frightened, Poisoned
 senses: Blindsight 120 ft., Darkvision 300 ft.
-languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[Greedy Bird|Greedy Birds]]**, **[[Hungry Bird|Hungry Birds]]**, and **[[Violent Bird|Violent Birds]]**)
+languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[monsters:greedy-bird|Greedy Birds]]**, **[[monsters:hungry-bird|Hungry Birds]]**, and **[[monsters:violent-bird|Violent Birds]]**)
 cr: 12
 settings: Jingyu City
 tags: Area[Cone, Cylinder, Emanation, Line], Condition[Blinded, Prone, Restrained, Stunned], Damage[Bludgeoning, Fire, Necrotic, Piercing, Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
@@ -250,7 +250,7 @@ flavor: The "Bird of Disaster", also known as the "Beast that Defiles the Heaven
 
 traits:
 - trait_1: Demonic Servant
-  description: The bird is in servitude to **[[Kamsa the Hermit]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from **[[Kamsa the Hermit]]**, ignoring the bird's Immunity to the Charmed condition.
+  description: The bird is in servitude to **[[monsters:kamsa|Kamsa the Hermit]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from **[[monsters:kamsa|Kamsa the Hermit]]**, ignoring the bird's Immunity to the Charmed condition.
 - trait_2: Legendary Resistance (3/Day)
   description: If the bird fails a saving throw, it can choose to succeed instead.
 - trait_3: Magic Resistance
@@ -286,7 +286,7 @@ legendary_actions:
 - legendary_action_3: Summon Fledgling
   description: The bird launches a Medium egg to an unoccupied space within 30 feet of it. The bird can't take this action again until the start of its next turn.
 
-  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created, it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[Greedy Bird]]**, 2: **[[Hungry Bird]]**, 3-4: **[[Violent Bird]]**.
+  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created, it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
 
   A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the bird can't take this action again until one of the three dies. When the bird dies, any creature summoned in this way also dies.
   
@@ -431,7 +431,7 @@ cha: 6
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
 senses: Tremorsense 40 ft.; always Blinded
-languages: Common; telepathy 300 ft. (only with **[[stone-warden|Stone Wardens]]** and other **Stone Sentinels**)
+languages: Common; telepathy 300 ft. (only with **[[monsters:stone-warden|Stone Wardens]]** and other **Stone Sentinels**)
 cr: 6
 settings: Jingyu City
 tags: Condition[Prone], Damage[Bludgeoning], Forced Movement, Saving Throw[Dexterity]
@@ -473,7 +473,7 @@ skills: Perception +8
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
 senses: Tremorsense 120 ft.; always Blinded
-languages: Common; telepathy 300 ft. (only with **[[stone-sentinel|Stone Sentinels]]** and other **Stone Wardens**)
+languages: Common; telepathy 300 ft. (only with **[[monsters:stone-sentinel|Stone Sentinels]]** and other **Stone Wardens**)
 cr: 8
 settings: Jingyu City
 tags: Damage[Bludgeoning, Force], Debuff
