@@ -1623,7 +1623,7 @@ rarity: Very Rare
 attunement: true
 cost: 45000
 weight: 5
-tags: Bonus[Attack, Damage], Charge, Condition[Stunned], Consumable, Damage[Force, Lightning, Thunder], Debuff, Saving Throw[Constitution, Wisdom, Charisma], Spell, Tribute
+tags: Bonus[Attack, Damage], Charge, Condition[Incapacitated, Stunned], Consumable, Damage[Force, Lightning, Thunder], Debuff, Saving Throw[Constitution, Wisdom, Charisma], Teleportation, Tribute
 description: This blue-rimmed cloth bag appears empty, but jingles metallically when shaken, like a sack of coins. Reaching inside, however, reveals the loose bullets haphazardly rolling around within.
 
 The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. You can pull your choice of a Firearm Bullet or Sling Bullet from the bag (no action required), which vanishes at the end of the current turn or immediately after it hits or misses a target. You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. In addition, when you pull the ammunition from the bag, you can expend 1 charge to imbue it with a random effect. Roll on the Magic Bullet table to determine the ammunition's effect. If you imbued a piece of ammunition with an effect but didn't use it to make a ranged attack, the bag regains 1 expended charge when the ammunition vanishes.
@@ -1632,7 +1632,7 @@ The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. Yo
 
 | d4 | Effect |
 | :---: | :--- |
-| 1 | On a hit, the target must succeed on a DC 15 Charisma saving throw or be banished as though affected by the *Banishment* spell without requiring Concentration. |
+| 1 | On a hit, the target must succeed on a DC 15 Charisma saving throw or be transported to a harmless demiplane for 1 minute. While there, the target has the Incapacitated condition. At the end of the duration, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. |
 | 2 | On a hit, the target takes an extra 2d8 Lightning damage, and each other creature within 10 feet of the target must succeed on a DC 15 Constitution saving throw or take 1d8 Thunder damage. |
 | 3 | On a hit, the target takes an extra 1d10 Force damage and must succeed on a DC 15 Wisdom saving throw or have the Stunned condition until the end of its next turn. |
 | 4 | On a hit, the target is marked for 24 hours. You always know the marked target's location, but only while the two of you are on the same plane of existence. While you have this knowledge, the target can't become hidden from you, and if it has the Invisible condition, it gains no benefit from that condition against you. |
