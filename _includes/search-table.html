@@ -74,6 +74,9 @@
     {%- endif -%}
     {%- capture st_opts_text %}{% include table/list.html csv=st_opts_raw sep=", " %}{% endcapture -%}
     {%- capture st_note_raw %}{% if st_col.note %}{% include table/field.html packed=st_packed key=st_col.note.field %}{% endif %}{% endcapture -%}
+    {%- if st_col.note.ref and st_note_raw != "" -%}
+      {%- capture st_note_raw %}{% include table/entry-name.html all=st_all_packed id=st_note_raw name_key=st_cols.first.key %}{% endcapture -%}
+    {%- endif -%}
 
     {%- assign st_shown = st_cell -%}
     {%- if forloop.first -%}
@@ -90,7 +93,7 @@
     {%- assign st_row_cells = st_row_cells | append: st_td_html -%}
   {%- endfor -%}
 
-  {%- assign st_entry_slug = st_entry_name | slugify -%}
+  {%- capture st_entry_slug %}{% include table/anchor.html packed=st_packed name=st_entry_name %}{% endcapture -%}
   {%- capture st_row_html -%}
   <tr class="st-row" id="{{ st_entry_slug }}" tabindex="0" data-tag-names="{{ st_tags_csv | escape }}"{{ st_row_attrs }}>
     <td><span class="st-name">{{ st_entry_label | escape }}</span>{{ st_marker_html }}</td>
