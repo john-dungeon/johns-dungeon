@@ -46,7 +46,7 @@ In addition, whenever you cast that spell, you can choose one of the following a
 
 ***Bolt.*** Creatures within 5 feet of the space you left or the space you appear in (your choice) take damage equal to one roll of your Martial Arts die. The damage type is your choice of Lightning or Thunder.
 
-***Squall.*** Immediately before you teleport, you can touch a willing creature or choose a creature Grappled by you. When you teleport, the creature teleports to an unoccupied space of your choice within 5 feet of your destination space. If the creature was Grappled by you, the teleport doesn’t end your grapple with it.
+***Squall.*** Immediately before you teleport, you can touch a willing creature or choose a creature Grappled by you. When you teleport, the creature teleports to an unoccupied space of your choice within 5 feet of your destination space. If the creature was Grappled by you, the teleport doesn't end your grapple with it.
 
 ## Level 11: Tempest Soul
 You embody the storm, gaining the following benefits.
