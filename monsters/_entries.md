@@ -52,7 +52,7 @@ charged_actions:
 - charged_action_2: Penance
   description: Agony stabs its own sword through its chest to unleash a wave of pure agony from its body. *Constitution Saving Throw (start of Agony's next turn):* DC 16, each creature in a 150-foot Emanation originating from Agony. *Failure:* 78 (12d12) Necrotic damage. *Success:* Half damage. *Failure or Success:* Agony dies.
 
-intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature’s turn, Agony can expend a use to take one of the following actions. Agony regains all expended uses at the start of each of its turns.*
+intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature's turn, Agony can expend a use to take one of the following actions. Agony regains all expended uses at the start of each of its turns.*
 legendary_actions:
 - legendary_action_1: Chains of Punishment
   description: *Strength Saving Throw:* DC 16, up to three creatures within 30 feet. *Failure:* 10 (3d6) Necrotic damage, and the target is pulled straight toward Agony to the nearest unoccupied space within 5 feet of it. *Success:* Half damage, and the target is pulled only up to 15 feet.
@@ -148,7 +148,7 @@ actions:
 - action_4: Inferno Stinger
   description: *Melee Attack Roll:* +11 (with Advantage if the target is Grappled by Atar), reach 15 ft. *Hit:* 20 (2d12 + 7) Piercing damage plus 11 (2d10) Fire damage.
 - action_5: Deadly Leap (Awakened only)
-  description: Atar spends 10 feet of movement to jump to a space within 30 feet that contains one or more Gargantuan or smaller creatures. *Dexterity Saving Throw:* DC 19, each creature in Atar’s destination space. *Failure:* 19 (3d12) Bludgeoning damage plus 19 (3d12) Fire damage, and the target has the Prone condition. *Success:* Half damage, and the target is pushed to the nearest unoccupied space outside of Atar's space.
+  description: Atar spends 10 feet of movement to jump to a space within 30 feet that contains one or more Gargantuan or smaller creatures. *Dexterity Saving Throw:* DC 19, each creature in Atar's destination space. *Failure:* 19 (3d12) Bludgeoning damage plus 19 (3d12) Fire damage, and the target has the Prone condition. *Success:* Half damage, and the target is pushed to the nearest unoccupied space outside of Atar's space.
 
 bonus_actions:
 - bonus_action_1: Leap
@@ -163,7 +163,7 @@ charged_actions:
 
   *Dexterity Saving Throw (start of Atar's next turn):* DC 16, each creature in a 120-foot Cone (one edge must line up with the Line). *Failure:* 28 (8d6) Fire damage. *Success:* Half damage.
 
-intro_legendary_actions: *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature’s turn, Atar can expend a use to take one of the following actions. Atar regains all expended uses at the start of each of her turns.*
+intro_legendary_actions: *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, Atar can expend a use to take one of the following actions. Atar regains all expended uses at the start of each of her turns.*
 legendary_actions:
 - legendary_action_1: Ember Strike
   description: Atar makes one Hellfire Pincer or Flaming Ray attack.
@@ -206,7 +206,7 @@ tags: Condition[Prone], Damage[Force]
 
 traits:
 - trait_1: Bound
-  description: The mech is magically bound to the [[items:autonomous-mech-core|Autonomous Mech Core]] that created it, as well as the creature attuned to the augmented armor; that creature is considered the mech’s pilot. While the mech and pilot are on the same plane of existence, the pilot can telepathically call the mech to travel to it, and the mech knows the distance and direction to the pilot.
+  description: The mech is magically bound to the [[items:autonomous-mech-core|Autonomous Mech Core]] that created it, as well as the creature attuned to the augmented armor; that creature is considered the mech's pilot. While the mech and pilot are on the same plane of existence, the pilot can telepathically call the mech to travel to it, and the mech knows the distance and direction to the pilot.
 - trait_2: Magic Resistance
   description: The mech has Advantage on saving throws against spells and other magical effects.
 - trait_3: Spell Immunity
@@ -220,7 +220,7 @@ actions:
 
 reactions:
 - reaction_1: Bodily Interception
-  description: *Trigger:* A creature the mech can see within 15 feet of itself is targeted by an attack roll. *Response:* The mech moves up to half its Speed without provoking Opportunity Attacks toward the triggering attack’s target. If it ends its movement within 5 feet of the target and within the reach or range of the attack, the mech can become the target of the attack roll instead.
+  description: *Trigger:* A creature the mech can see within 15 feet of itself is targeted by an attack roll. *Response:* The mech moves up to half its Speed without provoking Opportunity Attacks toward the triggering attack's target. If it ends its movement within 5 feet of the target and within the reach or range of the attack, the mech can become the target of the attack roll instead.
 
 ---
 
@@ -277,7 +277,7 @@ charged_actions:
 - charged_action_3: Swordfeather Storm
   description: The bird unleashes a rain of its sword-like feathers at three different points it can see within 120 feet. *Dexterity Saving Throw (start of the bird's next turn):* DC 20, each creature in a 15-foot-radius, 60-foot-high Cylinder centered on each point. *Failure:* 56 (16d6) Piercing damage. *Success:* Half damage. A creature in the area of more than one Cylinder is affected only once.
 
-intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature’s turn, the bird can expend a use to take one of the following actions. The bird regains all expended uses at the start of each of its turns.*
+intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature's turn, the bird can expend a use to take one of the following actions. The bird regains all expended uses at the start of each of its turns.*
 legendary_actions:
 - legendary_action_1: Pounce
   description: The bird moves up to half its Speed, and it makes one Eldritch Rend attack.
@@ -324,7 +324,7 @@ traits:
 
   When an attacker hits the slime with a melee attack roll, the slime is pushed 10 feet away from the attacker.
 - trait_3: Pack Tactics
-  description: The slime has Advantage on an attack roll against a creature if at least one of the slime’s allies is within 5 feet of the creature and the ally doesn’t have the Incapacitated condition.
+  description: The slime has Advantage on an attack roll against a creature if at least one of the slime's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.
 - trait_4: Standing Leap
   description: The slime's Long Jump is up to 20 feet and its High Jump is up to 10 feet with or without a running start.
 
@@ -451,7 +451,7 @@ actions:
 - action_3: Stone Cudgel
   description: *Melee or Ranged Attack Roll:* +8, reach 5 ft. or range 30/90 ft. *Hit:* 18 (3d8 + 5) Bludgeoning damage, and the target has the Prone condition. If the target already has the Prone condition, the attack deals an extra 9 (2d8) Bludgeoning damage. *Hit or Miss:* The cudgel magically returns to the stone lion's mouth immediately after a ranged attack.
 - action_4: Deadly Leap
-  description: The stone lion spends 5 feet of movement to jump to a space within 15 feet that contains one or more Large or smaller creatures. *Dexterity Saving Throw:* DC 16, each creature in the stone lion’s destination space. *Failure:* 19 (3d12) Bludgeoning damage, and the target has the Prone condition. *Success:* Half damage, and the target is pushed 5 feet straight away from the stone lion.
+  description: The stone lion spends 5 feet of movement to jump to a space within 15 feet that contains one or more Large or smaller creatures. *Dexterity Saving Throw:* DC 16, each creature in the stone lion's destination space. *Failure:* 19 (3d12) Bludgeoning damage, and the target has the Prone condition. *Success:* Half damage, and the target is pushed 5 feet straight away from the stone lion.
 
 ---
 
