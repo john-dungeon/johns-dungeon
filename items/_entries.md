@@ -353,16 +353,16 @@ note_rarity: Requires Attaching to a Mech
 attunement: false
 cost: 60000
 weight: 300
-tags: Forced Movement, Summon
-description: This magic item is a module that can transform a mech (see [[items:mech-frame|Mech Frame]]) into an autonomous war machine. While the module is attached, the augmented armor (mech) gains the following magical properties:
+tags: Forced Movement, Healing, Summon
+description: This magic item is a module that can transform a mech (see [[items:mech-frame|Mech Frame]]) into an autonomous war machine. While the module is attached, the augmented armor gains the following magical properties:
 
-**Autonomous.** While doffed, the mech enters an autonomous state, becoming a Construct that uses the **[[monsters:autonomous-mech|Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the mech also has the Incapacitated condition and its Speed becomes 0 and can't increase.
+**Autonomous.** While doffed, the armor enters an autonomous state, becoming a Construct that uses the **[[monsters:autonomous-mech|Autonomous Mech]]** stat block. In combat, it acts during your turn. It can move on its own, but the only action it takes is the Dodge action unless you take a Bonus Action to telepathically command it to take an action. You can also take a Reaction to command it to take a Reaction. If you have the Incapacitated condition, the Construct also has the Incapacitated condition and its Speed becomes 0 and can't increase.
 
-While donned, the mech becomes armor and can't be targeted as a creature, but it retains its current Hit Points. If the mech is reduced to 0 Hit Points, it is broken, and you can no longer don it. If the mech is reduced to 0 Hit Points while you're wearing it, you are ejected from the mech; you are forced to doff the mech and are moved to an unoccupied space within 10 feet of it.
+While you're within 5 feet of the Construct, you can take a Utilize action to enter its space and don it. While donned, the Construct becomes armor and can't be targeted as a creature, but it retains its current Hit Points. If the Construct is reduced to 0 Hit Points, it is broken, and you can't don it. If the Construct is reduced to 0 Hit Points while you're wearing it as armor, you are ejected from it; you are forced to doff the armor and are moved to an unoccupied space within 10 feet of it.
 
-You can spend 2 hours, which can occur during a Long Rest, to repair a broken mech, returning it to life with all its Hit Points restored. In addition, the mech returns to life, if it is dead, and regains all of its Hit Points daily at dawn.
+You can repair a damaged or broken Construct by spending 2 hours to do so, which can occur during a Long Rest. At the end of the repair, the Construct returns to life if it was dead, and it regains all of its Hit Points. If the *Mending* spell is cast on the armor or Construct, the Construct regains 2d6 Hit Points.
 
-**Protective Frame.** If you are targeted by an attack roll or a spell while wearing the mech, you can take a Reaction to cause the mech to become the target of the attack roll or spell instead; the mech suffers the effects of the attack roll or spell as if it were in its autonomous state (see stat block).
+**Protective Frame.** If you are targeted by an attack roll or a spell while wearing the armor, you can take a Reaction to cause the Construct to become the target of the attack roll or spell instead; the armor suffers the effects of the attack roll or spell as if it were in its autonomous state (see stat block).
 
 ---
 
@@ -1074,7 +1074,7 @@ description: This magic item is a module that can transform armor into a combat 
 
 **No Strength Requirement.** If the armor normally has a Strength requirement, the armor lacks this requirement. In addition, the armor and any augments attached to it are weightless for its wearer.
 
-**Quick Don and Doff.** You can don or doff the armor as a Utilize action, exiting into an unoccupied space within 5 feet of it. While doffed, the armor remains standing and occupies its own space.
+**Quick Don and Doff.** As a Utilize action, you can doff the armor as a Utilize action, exiting into an unoccupied space within 5 feet of it. While doffed, the armor remains standing and occupies its own space. While within 5 feet of the armor, you can take a Utilize action to enter its space and don it.
 
 **Powerful Build.** While wearing the armor, you have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
 
