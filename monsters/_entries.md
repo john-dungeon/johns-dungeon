@@ -161,7 +161,7 @@ charged_actions:
 - charged_action_2: Sweeping Inferno (Awakened only)
   description: Atar fires a concentrated beam of fire from her eyes, maintaining it until the start of her next turn, then sweeps it across a large area. Until the start of her next turn, Atar can't make Flaming Ray attacks. *Dexterity Saving Throw (immediately):* DC 16, each creature in a 120-foot-long, 5-foot-wide Line. *Failure:* 35 (10d6) Fire damage. *Success:* Half damage.
 
-  *Dexterity Saving Throw (start of Atar's next turn):* DC 16, each creature in a 120-foot Cone (one edge must line up with the Line). *Failure:* 28 (8d6) Fire damage. *Success:* Half damage.
+  *Dexterity Saving Throw (start of Atar's next turn):* DC 16, each creature in a 120-foot Cone (one edge must overlap the initial Line). *Failure:* 28 (8d6) Fire damage. *Success:* Half damage.
 
 intro_legendary_actions: *Legendary Action Uses: 3 (4 in Lair). Immediately after another creature's turn, Atar can expend a use to take one of the following actions. Atar regains all expended uses at the start of each of her turns.*
 legendary_actions:
@@ -246,7 +246,7 @@ languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[
 cr: 12
 settings: Jingyu City
 tags: Area[Cone, Cylinder, Emanation, Line], Condition[Blinded, Prone, Restrained, Stunned], Damage[Bludgeoning, Fire, Necrotic, Piercing, Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
-flavor: The "Bird of Disaster", also known as the "Beast that Defiles the Heavens", is an eldritch monstrosity created by Kamsa the Hermit. It was born when Kamsa fused a mutant blood-gu parasite with a greedy man named Feng, compelling him to devour others until his biomass and demonic energy reached critical mass, triggering an agonizing transformation from a Humanoid to a King-class Yaoguai.
+flavor: The "Bird of Disaster", also known as the "Beast that Defiles the Heavens", is an eldritch monstrosity created by **[[monsters:kamsa|Kamsa the Hermit]]**. It was born when Kamsa fused a mutant blood-gu parasite with a greedy man named Feng, compelling him to devour others until his biomass and demonic energy reached critical mass, triggering an agonizing transformation from a Humanoid to a King-class Yaoguai.
 
 traits:
 - trait_1: Demonic Servant
@@ -260,7 +260,7 @@ actions:
 - action_1: Multiattack
   description: The bird makes three Eldritch Rend attacks. It can replace one attack with a use of (A) Abyssal Maw or (B) Hellfire Breath.
 - action_2: Eldritch Rend
-  description: *Melee Attack Roll:* +12, reach 30 ft. *Hit:* 21 (3d8 + 8) Necrotic damage. If the target is a creature, it is cursed. While cursed, the target regains only half as many Hit Points whenever an effect restores Hit Points to it.
+  description: *Melee Attack Roll:* +12, reach 30 ft. *Hit:* 21 (3d8 + 8) Necrotic damage. If the target is a creature, it is cursed for 1 minute. While cursed, the target regains only half as many Hit Points whenever an effect restores Hit Points to it. A cursed target can make a DC 15 Wisdom saving throw at the end of each of its turns, ending the curse on itself on a success.
 - action_3: Abyssal Maw
   description: *Dexterity Saving Throw:* DC 20, one Large or smaller creature within 10 feet of the bird. *Failure:* The target is swallowed. A swallowed creature has the Blinded and Restrained conditions and can't teleport, it has Total Cover against attacks and other effects outside the bird, and it takes 28 (8d6) Necrotic damage at the start of each of the bird's turns. The bird can have up to three creatures swallowed at a time.
 
