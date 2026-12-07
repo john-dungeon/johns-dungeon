@@ -207,9 +207,11 @@ tags: Condition[Prone], Damage[Force]
 traits:
 - trait_1: Bound
   description: The mech is magically bound to the [[items:autonomous-mech-core|Autonomous Mech Core]] that created it, as well as the creature attuned to the augmented armor; that creature is considered the mech's pilot. While the mech and pilot are on the same plane of existence, the pilot can telepathically call the mech to travel to it, and the mech knows the distance and direction to the pilot.
-- trait_2: Magic Resistance
+- trait_2: Integrated Protection
+  description: The mech is considered to be wearing the augmented armor, which can't be removed from it.
+- trait_3: Magic Resistance
   description: The mech has Advantage on saving throws against spells and other magical effects.
-- trait_3: Spell Immunity
+- trait_4: Spell Immunity
   description: The mech is immune to the *Heat Metal* spell.
 
 actions:
