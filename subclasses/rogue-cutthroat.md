@@ -27,7 +27,7 @@ Your life experiences have taught you tenacity and tempered your will to survive
 ## Level 3: Cutthroat Style
 To survive for as long as you have, you've learned to fight ruthlessly, granting you these benefits.
 
-***Close Quarters.*** You gain an additional way to use your Sneak Attack: you don't need Advantage on the attack roll to use your Sneak Attack against a creature if it is Grappled by you and you don’t have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
+***Close Quarters.*** You gain an additional way to use your Sneak Attack: you don't need Advantage on the attack roll to use your Sneak Attack against a creature if it is Grappled by you and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
 
 ***Dogfight.*** Immediately before or after you make an attack roll against a creature on your turn, you can take a Bonus Action to use the Grapple or Shove option of your Unarmed Strike on that creature. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save and escape DCs.
 
