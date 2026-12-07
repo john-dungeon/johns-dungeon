@@ -19,7 +19,7 @@ An item in the Augment category, such as a rune, a magic gemstone, or a mechanic
 
 **Magic Item.** An augmented object is a magic item that requires Attunement; augments can still be attached to an augmented object, ignoring this rule. Attuning to an augmented object allows you to use the magical properties of any augment attached to it. You can attune to an augmented object during the same Short Rest used to attach an augment to it. Your Attunement with an augmented object immediately ends if its last augment has been removed, causing it to revert to a nonmagical object.
 
-**No More Than Three Augments.** No more than three augments can be attached to an augmented object at a time. Any attempt to attach a fourth augment fails; you must detach an augment first. Additionally, you can’t benefit from more than one copy of an augment attached to an augmented object you are attuned to at a time.
+**No More Than Three Augments.** No more than three augments can be attached to an augmented object at a time. Any attempt to attach a fourth augment fails; you must detach an augment first. Additionally, you can't benefit from more than one copy of an augment attached to an augmented object you are attuned to at a time.
 
 </details>
 
@@ -28,6 +28,6 @@ An item in the Augment category, such as a rune, a magic gemstone, or a mechanic
 
 An item in the Implant category, such as a mechanical limb, a cosmetic alteration, or an artificial organ, must be attached to a creature to use its properties.
 
-***Body Replacements.*** Some implants replace a body part. To remove the necessary body part and attach such an implant, you can have the surgery performed on you by a creature that has proficiency in the Medicine skill and access to [[items:surgeons-tools|Surgeon’s Tools]] with which it is proficient. The surgery takes 2 hours of uninterrupted work and can be done during a Long Rest. The surgery doesn’t deal damage to you, and it doesn’t interrupt your Long Rest. At the end of the surgery, you gain 1 Exhaustion level (applied after the Long Rest reduces your Exhaustion level) and the implant is attached to you—the relevant body part is removed from you as part of attaching the implant. If the surgery is interrupted, you gain the Exhaustion level only.
+***Body Replacements.*** Some implants replace a body part. To remove the necessary body part and attach such an implant, you can have the surgery performed on you by a creature that has proficiency in the Medicine skill and access to [[items:surgeons-tools|Surgeon's Tools]] with which it is proficient. The surgery takes 2 hours of uninterrupted work and can be done during a Long Rest. The surgery doesn't deal damage to you, and it doesn't interrupt your Long Rest. At the end of the surgery, you gain 1 Exhaustion level (applied after the Long Rest reduces your Exhaustion level) and the implant is attached to you—the relevant body part is removed from you as part of attaching the implant. If the surgery is interrupted, you gain the Exhaustion level only.
 
 </details>
