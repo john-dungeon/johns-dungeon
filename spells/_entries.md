@@ -619,6 +619,23 @@ The spell is blocked by 1 foot of stone, dirt, or wood; 1 inch of metal; or a th
 
 ---
 
+name: Dinkle's Misty Step
+id: dinkles-misty-step
+level: 3
+school: Conjuration
+esoteric: true
+classes: Sorcerer, Warlock, Wizard
+casting_time: Bonus Action
+range: 10 feet
+components: V
+duration: Instantaneous
+tags: Requires Sight, Teleportation, Tribute, Upcast
+description: Choose up to two willing creatures within range. You teleport up to 90 feet to an unoccupied space you can see, and the creatures also teleport to unoccupied spaces of your choice that you can see within 10 feet of your destination space.
+
+***Using a Higher-Level Spell Slot.*** You can choose one additional creature for each spell slot level above 3.
+
+---
+
 name: Dramatic Wind
 id: dramatic-wind
 level: Cantrip
