@@ -24,7 +24,7 @@ At your option, roll on or choose a result from the Quirks of the Storm table to
 
 |  |  |
 | :---: | :--- |
-| **d6** | **Quirk** |
+| **1d6** | **Quirk** |
 | 1 | Your natural voice is loud and thunderous. |
 | 2 | Your body tingles with static electricity, causing your hair to stand up. |
 | 3 | Your eyes emit a small amount of flickering light. |
