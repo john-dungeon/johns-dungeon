@@ -1716,7 +1716,7 @@ The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. Yo
 
 ### Magic Bullet
 
-| d4 | Effect |
+| 1d4 | Effect |
 | :---: | :--- |
 | 1 | On a hit, the target must succeed on a DC 15 Charisma saving throw or be transported to a harmless demiplane for 1 minute. While there, the target has the Incapacitated condition. At the end of the duration, the target reappears in the space it left or in the nearest unoccupied space if that space is occupied. |
 | 2 | On a hit, the target takes an extra 2d8 Lightning damage, and each other creature within 10 feet of the target must succeed on a DC 15 Constitution saving throw or take 1d8 Thunder damage. |
