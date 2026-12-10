@@ -217,6 +217,26 @@ description: A Gargantuan spectral snake, named Rope, and a Large spectral fish,
 
 ---
 
+name: Beric's Bulwark
+id: berics-bulwark
+level: 5
+school: Abjuration
+esoteric: true
+classes: Paladin
+casting_time: Action
+range: Self
+components: V, M
+material: a sum of coins worth 200+ GP, which the spell consumes
+duration: 1 minute
+tags: Bonus[Hit Points], Healing, Immunity[Poison, Poisoned], Tribute
+description: You are invigorated with immense vitality. For the duration, your Hit Point maximum and current Hit Points increase by ten times your spellcasting ability modifier (minimum of 20), and you gain the following benefits.
+
+***Regeneration.*** You regain Hit Points equal to your spellcasting ability modifier (minimum of 1) at the start of each of your turns. This benefit doesn't function if you have 0 Hit Points and aren't Stable.
+
+***Resilience.*** You have Immunity to Poison damage and the Poisoned condition.
+
+---
+
 name: Bibo's Smoke Shift
 id: bibos-smoke-shift
 level: 2
