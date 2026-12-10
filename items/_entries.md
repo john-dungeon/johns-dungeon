@@ -1709,7 +1709,7 @@ rarity: Very Rare
 attunement: true
 cost: 45000
 weight: 5
-tags: Bonus[Attack, Damage], Charge, Condition[Incapacitated, Stunned], Consumable, Damage[Force, Lightning, Thunder], Debuff, Saving Throw[Constitution, Wisdom, Charisma], Teleportation, Tribute
+tags: Bonus[Attack, Damage], Charge, Condition[Incapacitated, Stunned], Consumable, Damage[Force, Lightning, Thunder], Debuff, Forced Movement, Saving Throw[Constitution, Wisdom, Charisma], Teleportation, Tribute
 description: This blue-rimmed cloth bag appears empty, but jingles metallically when shaken, like a sack of coins. Reaching inside, however, reveals the loose bullets haphazardly rolling around within.
 
 The bag has 8 charges, and it regains 1d4 + 4 expended charges daily at dawn. You can pull your choice of a Firearm Bullet or Sling Bullet from the bag (no action required), which vanishes at the end of the current turn or immediately after it hits or misses a target. You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. In addition, when you pull the ammunition from the bag, you can expend 1 charge to imbue it with a random effect. Roll on the Magic Bullet table to determine the ammunition's effect. If you imbued a piece of ammunition with an effect but didn't use it to make a ranged attack, the bag regains 1 expended charge when the ammunition vanishes.
