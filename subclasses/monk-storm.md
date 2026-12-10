@@ -22,16 +22,15 @@ At your option, roll on or choose a result from the Quirks of the Storm table to
 
 ### Quirks of the Storm
 
-|  |  |
-| :---: | :--- |
 | 1d6 | Quirk |
+| :---: | :--- |
 | 1 | Your natural voice is loud and thunderous. |
 | 2 | Your body tingles with static electricity, causing your hair to stand up. |
 | 3 | Your eyes emit a small amount of flickering light. |
 | 4 | Your hair always moves as if blown by the wind, even if there is no wind. |
 | 5 | Small clouds hover around your head and indicate your mood. |
 | 6 | Wind from an unknown source blows dramatically whenever you enter a room. |
-{: .catalog .headless }
+{: .catalog }
 
 ## Level 3: Stormfall Arts
 You have learned to wield thunder and lightning, gaining the following benefits.
