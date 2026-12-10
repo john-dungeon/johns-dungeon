@@ -337,6 +337,46 @@ description: You brandish a giant silver hook, which is attached to you by a spe
 
 ---
 
+name: Buttons's Box of Doom
+id: buttonss-box-of-doom
+level: 2
+school: Conjuration
+esoteric: true
+classes: Bard, Sorcerer
+casting_time: Action
+range: 5 feet
+components: V, S, M
+material: a Horn
+duration: Special
+tags: Area[Cone, Emanation, Sphere], Bonus[Ability Check, Attack, Saving Throw], Buff, Condition[Deafened, Exhaustion, Frightened], Damage[Cold, Fire, Force], Debuff, Forced Movement, Healing, Immunity[Acid, Bludgeoning, Cold, Fire, Lightning, Necrotic, Piercing, Poison, Psychic, Radiant, Slashing, Thunder], Saving Throw[Charisma, Constitution, Wisdom], Summon, Teleportation, Temporary Hit Points, Tribute
+description: You conjure a Tiny jack-in-the-box with a random effect in a free hand or an unoccupied space within range. Roll on the Box of Doom table to determine the effect and its duration, and the appearance of the jack. The jack-in-the-box unwinds, playing a jingling tune, and automatically pops after 1 minute, creating its effect. Alternatively, you can cause the jack-in-the-box to pop early as a Bonus Action. The jack-in-the-box has Immunity to all damage and conditions, and any sound it makes can be heard up to 50 feet away. The jack-in-the-box vanishes at the end of its effect's duration.
+
+A creature can take a Utilize action to throw the jack-in-the-box to a point up to 20 feet away.
+
+You can have only one jack-in-the-box created by this spell at a time. If you cast this spell again while another jack-in-the-box of yours exists, the old one vanishes early.
+
+### Box of Doom
+
+| 1d100 | Duration | Effect |
+| :---: | :---: | :--- |
+| 01–02 | Instantaneous | The jack is a clown that tosses a handful of confetti into the air. |
+| 03–10 | 1 hour | The jack is an eldritch being that seeks out and devours spellcasters for the duration. At the end of each of your turns, the jack-in-the-box moves up to 20 feet toward the creature that last cast a spell while within 300 feet of it. If the jack-in-the-box ends its movement in a space within 5 feet of that creature, the creature must succeed on a Constitution saving throw or it takes 4d8 Force damage and is unable to cast spells until the end of its next turn. |
+| 11–18 | Instantaneous | The jack is an evil wizard who casts a baleful enchantment on creatures in a 10-foot Emanation around it. Each creature in the Emanation must succeed on a Charisma saving throw or be under the Reduce effect of the *Enlarge/Reduce* spell for 8 hours. |
+| 19–26 | 1 minute | The jack is a geriatric professor who gives a droning lecture that affects a 10-foot Emanation around it for the duration. Whenever the Emanation enters a creature's space and whenever a creature enters the Emanation or ends its turn there, the creature must succeed on a Wisdom saving throw or it gains 1 Exhaustion level. A creature makes this save only once per turn. This effect can't increase a creature's Exhaustion level above 5, and Exhaustion levels gained in this way are removed at the end of the duration. |
+| 27–34 | Instantaneous | The jack is an ice dragon that breathes frost in a 30-foot Cone in a direction of your choice. Each creature in the Cone makes a Constitution saving throw, taking 5d8 Cold damage on a failed save or half as much damage on a successful one. A creature killed by this effect becomes a frozen statue until it thaws. |
+| 35–42 | 1 minute | The jack is a bard who gives personalized encouragement with motivational limericks for the duration. The creature carrying the jack-in-the-box adds 1d6 to each D20 Test it makes. |
+| 43–50 | 1 hour | The jack is a librarian who silences everything in a 20-foot Emanation around it for the duration. The Emanation is under the effects of the *Silence* spell. |
+| 51–58 | 1 minute | The jack is a demon that hops out of the box to wreak havoc. A **Shadow Demon** manifests in an unoccupied space of your choice within 30 feet of the jack-in-the-box and vanishes when it dies or at the end of the duration. The demon is Hostile to all other creatures. |
+| 59–66 | 1 minute | The jack is a mermaid that sings a beautiful melody that affects a 20-foot Emanation around it for the duration. Whenever a creature ends its turn in the Emanation, you can grant it Temporary Hit Points equal to 1d4 plus your spellcasting ability modifier (minimum of 1). |
+| 67–74 | Instantaneous | The jack is an indistinct creature that makes a weird little warping noise. Choose a point within 60 feet of the jack-in-the-box. Each creature in a 10-foot-radius Sphere centered on the jack-in-the-box must succeed on a Charisma saving throw or it teleports to the same relative space, or the nearest unoccupied space, in a 10-foot-radius Sphere centered on the point. |
+| 75–82 | 1 minute | The jack is a specter that echoes a haunting sound that affects a 15-foot Emanation around it for the duration. Whenever the Emanation enters a creature's space and whenever a creature enters the Emanation or ends its turn there, the creature must succeed on a Wisdom saving throw or have the Frightened condition until the end of its next turn. A creature makes this save only once per turn. The specter is the source of the creature's fear. |
+| 83–90 | Instantaneous | The jack is a priest who grants a blessing that restores a total of 50 Hit Points to creatures in a 20-foot Emanation around it. Choose creatures in the Emanation, and divide 50 Hit Points among them. |
+| 91–98 | Instantaneous | The jack is a fire spirit that explodes with sparkles. You cast the *Fireball* spell centered on the jack-in-the-box. |
+| 99–00 | 1 minute | The jack is a paladin who sings a battle hymn that affects a 5-foot Emanation originating from it for the duration. Each creature in the Emanation has Immunity to all damage except Force damage. |
+{: .catalog }
+
+---
+
 name: Cacophonic Burst
 id: cacophonic-burst
 level: 1
