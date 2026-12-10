@@ -288,7 +288,7 @@ legendary_actions:
 - legendary_action_3: Summon Fledgling
   description: The bird launches a Medium egg to an unoccupied space within 30 feet of it. The bird can't take this action again until the start of its next turn.
 
-  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created, it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
+  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created (or 6 seconds), it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
 
   A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the bird can't take this action again until one of the three dies. When the bird dies, any creature summoned in this way also dies.
   
