@@ -288,7 +288,7 @@ legendary_actions:
 - legendary_action_3: Summon Fledgling
   description: The bird launches a Medium egg to an unoccupied space within 30 feet of it. The bird can't take this action again until the start of its next turn.
 
-  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created (or 6 seconds), it hatches, causing a creature to appear in its space. To determine the creature that appears, roll a d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
+  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created (or 6 seconds), it hatches, causing a creature to appear in its space. To determine the creature that appears, roll 1d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
 
   A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the bird can't take this action again until one of the three dies. When the bird dies, any creature summoned in this way also dies.
   
@@ -414,6 +414,46 @@ actions:
   **Hellfire.** The target takes an extra 1d4 Fire damage, and the attack ignores Resistance to Fire damage.
 
   **Soulfire.** The target can't regain Hit Points until the start of the rat's next turn.
+
+---
+
+name: Greedy Bird
+id: greedy-bird
+size: Large
+type: Fiend (Yaoguai)
+alignment: Chaotic Evil
+ac: 17
+hp: 95 (10d10 + 40)
+speed: 30 ft., Fly 50 ft.
+str: 21
+dex: 14
+con: 19
+int: 8
+wis: 12
+cha: 5
+skills: Athletics +8
+resistances: Fire, Necrotic, Poison
+immunities: Poisoned
+senses: Darkvision 120 ft.
+languages: Understands Common but can't speak
+cr: 5
+settings: Jingyu City
+tags: Condition[Grappled], Damage[Acid, Necrotic], Saving Throw[Strength]
+flavor: The **[[monsters:bird-of-disaster|Bird of Disaster]]** is accompanied by a flock of its own brood, hatched out of grotesque eggs formed from chunks of its own flesh. Inheriting their father's worst traits, the flock ravages the land and people without restraint alongside the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+
+traits:
+- trait_1: Abduct
+  description: The bird needn't spend extra movement to move a creature it is grappling.
+- trait_2: Demonic Servant
+  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+
+actions:
+- action_1: Multiattack
+  description: The bird makes two attacks, using Tentacle Maw or Chew in any combination.
+- action_2: Tentacle Maw
+  description: *Melee Attack Roll:* +8, reach 5 ft. *Hit:* 14 (2d8 + 5) Necrotic damage, and the target has the Grappled condition (escape DC 18) from one of three tentacles.
+- action_3: Chew
+  description: *Strength Saving Throw:* DC 16, one creature Grappled by the bird. *Failure:* 10 (3d6) Acid damage and 10 (3d6) Necrotic damage. *Success:* Half damage.
 
 ---
 
