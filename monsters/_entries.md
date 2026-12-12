@@ -336,6 +336,46 @@ actions:
 
 ---
 
+name: Brown Streak
+id: brown-streak
+size: Huge
+type: Beast
+alignment: Unaligned
+ac: 14
+hp: 76 (9d12 + 18)
+speed: 5 ft., Swim 80 ft.
+str: 19
+dex: 16
+con: 15
+int: 2
+wis: 17
+cha: 7
+skills: Perception +5
+senses: Blindsight 30 ft., Darkvision 60 ft.
+languages: None
+cr: 4
+settings: Big Blue
+tags: Condition[Stunned], Damage[Bludgeoning, Piercing, Poison], Light[Bright Light, Dim Light], Saving Throw[Constitution], Tribute
+flavor: The Brown Streak is a legendary **[[monsters:lumaray|Lumaray]]**, known mainly for its distinctly dull brown color, unlike the vibrant blues and greens of other lumarays. As if to compensate for its unfortunate moniker and sorry appearance, it boasts impressive size and frightening speed, which have earned it a place in the harrowing tales of sailors.
+
+traits:
+- trait_1: Agile Movement
+  description: Opportunity Attacks have Disadvantage against the ray.
+- trait_2: Illumination
+  description: The ray sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.
+- trait_3: Water Breathing
+  description: The ray can breathe only underwater.
+
+actions:
+- action_1: Multiattack
+  description: The ray makes two Sting attacks.
+- action_2: Sting
+  description: *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 11 (2d6 + 4) Piercing damage plus 5 (1d10) Poison damage.
+- action_3: Ram
+  description: *Melee Attack Roll:* +6, reach 5 ft. *Hit:* 21 (4d8 + 4) Bludgeoning damage, and the ray takes 3 (1d6) Bludgeoning damage. If the ray moved 20+ feet straight toward the target immediately before the hit, the target must succeed on a DC 14 Constitution saving throw or have the Stunned condition until the end of its next turn.
+
+---
+
 name: Giant Smoldering Rat
 id: giant-smoldering-rat
 size: Huge
@@ -413,6 +453,40 @@ actions:
   description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Bludgeoning damage plus 4 (1d8) Fire damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 13) from one of two claws. A Grappled target takes 4 (1d8) Fire damage at the start of each of its turns.
 - action_3: Hellfire Stinger
   description: *Melee Attack Roll:* +5 (with Advantage if the target is Grappled by the skith), reach 10 ft. *Hit:* 9 (1d12 + 3) Piercing damage plus 4 (1d8) Fire damage.
+
+---
+
+name: Lumaray
+id: lumaray
+size: Large
+type: Beast
+alignment: Unaligned
+ac: 12
+hp: 15 (2d10 + 4)
+speed: 5 ft., Swim 40 ft.
+str: 16
+dex: 12
+con: 14
+int: 2
+wis: 16
+cha: 7
+skills: Perception +5
+senses: Blindsight 30 ft., Darkvision 60 ft.
+languages: None
+cr: 0.25
+settings: Big Blue, Erisia
+tags: Damage[Piercing, Poison], Light[Bright Light, Dim Light]
+flavor: Every night, lumarays come out to hunt en masse, lighting up the shallow waters of the oceans with their bodies. They use bioluminescence to attract food, confuse predators, and communicate with other lumarays. When morning comes, they retreat down to benthic waters, where they rest for the day.
+
+traits:
+- trait_1: Illumination
+  description: The ray sheds Bright Light in a 15-foot radius and Dim Light for an additional 15 feet.
+- trait_2: Water Breathing
+  description: The ray can breathe only underwater.
+
+actions:
+- action_1: Sting
+  description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 4 (1d8) Poison damage.
 
 ---
 
