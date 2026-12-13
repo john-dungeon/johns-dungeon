@@ -492,7 +492,7 @@ traits:
 
 actions:
 - action_1: Multiattack
-  description: Haze makes three attacks, using his weapons in any combination. He can replace one attack with a use of (A) Sword Thief's Touch or (B) Spellcasting to cast a spell with a casting time of an action.
+  description: Haze makes three attacks, using his weapons in any combination. He can replace one attack with a use of (A) Sword Thief's Touch or (B) Spellcasting to cast one spell.
 - action_2: +3 Maul
   description: *Melee Attack Roll:* +18, reach 10 ft. *Hit:* 20 (2d6 + 13) Bludgeoning damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. The target must succeed on a DC 23 Constitution saving throw or have the Prone condition.
 - action_3: Enspelled Glaive
