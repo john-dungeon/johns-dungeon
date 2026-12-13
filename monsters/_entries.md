@@ -508,7 +508,7 @@ actions:
 
 **1/Day Each:** *Dimension Door*, *Fireball* (level 4 version), *Lightning Bolt* (level 4 version)
 
-**6/Day:** *Conjure Minor Elementals* (using Enspelled Glaive)
+**6/Day:** *Conjure Minor Elementals* (using the Enspelled Glaive)
 - action_8: Origin Soul-Devouring Art
   description: Haze devours the soul of a creature that has died within the last hour. He regains Hit Points equal to ten times the target's level or Challenge Rating. In addition, if the target has a higher level or Challenge Rating than Haze, he may grow stronger, gaining new abilities and increasing his Challenge Rating at the DM's discretion.
 
