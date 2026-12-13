@@ -485,7 +485,7 @@ flavor: Haze, the Divine Sword Thief of Ganglin, is Jingyu City's greediest man,
 traits:
 - trait_1: Action Surge (1/Day)
   description: On his turn, Haze can take one additional action; he can't use Spellcasting more than once in a turn. Immediately before or after taking this action, Haze can teleport up to 30 feet to an unoccupied space he can see.
-- trait_2: Legendary Resistance (3/Day)
+- trait_2: Legendary Resistance (2/Day)
   description: If Haze fails a saving throw, he can choose to succeed instead.
 - trait_3: Magic Resistance
   description: Haze has Advantage on saving throws against spells and other magical effects.
