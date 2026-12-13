@@ -500,7 +500,7 @@ actions:
 - action_4: Flame Tongue Shortsword
   description: *Melee Attack Roll:* +15, reach 10 ft. *Hit:* 13 (1d6 + 10) Piercing damage, 12 (2d6 + 1d10) Fire damage, and 3 (1d6) Cold damage. Haze has Advantage on his next attack roll against the target before the end of the current turn.
 - action_5: Scimitar of Speed
-  description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn.
+  description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn on his turn.
 - action_6: Sword Thief
   description: *Strength or Dexterity Saving Throw (target's choice):* DC 23, one creature Haze can see within 10 feet. *Failure:* Haze takes one weapon carried by the target and can immediately put it in his Bag of Holding.
 - action_7: Spellcasting
@@ -527,6 +527,13 @@ reactions:
   description: Haze casts *Counterspell* in response to the spell's trigger, using the same spellcasting ability as Spellcasting.
 - reaction_3: Polearm Sentinel
   description: *Trigger:* A creature Haze can see moves into a space within 15 feet of him while he is holding the Enspelled Glaive. *Response:* Haze makes one Enspelled Glaive attack against the triggering creature. On a hit, the creature's Speed becomes 0 until the end of the current turn.
+
+intro_legendary_actions: *Legendary Action Uses: 3. Immediately after another creature's turn, Haze can expend a use to take one of the following actions. Haze regains all expended uses at the start of each of his turns.*
+legendary_actions:
+- legendary_action_1: Strike
+  description: Haze makes one attack using one of his weapons.
+- legendary_action_2: Tactical Retreat
+  description: Haze teleports to an unoccupied space he can see within 30 feet.
 
 ---
 
