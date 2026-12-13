@@ -516,7 +516,7 @@ bonus_actions:
 - bonus_action_1: Quick Attack
   description: Haze makes one Scimitar of Speed attack.
 - bonus_action_2: Second Wind (2/Day)
-  description: Haze regains 21 (1d10 + 16) Hit Points. In addition, he can move up to his Speed without provoking Opportunity Attacks.
+  description: Haze regains 21 (1d10 + 16) Hit Points and can move up to his Speed without provoking Opportunity Attacks.
 
 reactions:
 - reaction_1: Enspelled Protection (6/Day)
