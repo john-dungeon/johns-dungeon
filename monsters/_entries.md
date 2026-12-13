@@ -315,7 +315,7 @@ senses: Blindsight 60 ft.
 languages: None
 cr: 0.125
 settings: Erisia
-tags: Damage[Bludgeoning], Forced Movement
+tags: Buff, Damage[Bludgeoning], Forced Movement
 flavor: Unlike other slimes, blue slimes bounce instead of crawl, making them significantly faster. Many find this bouncy nature cute, but for the slimes themselves, it is a means of survival. They typically live on mountains and hills where they can leap off cliffs and roll down inclines at breakneck speeds, fleeing from threats in pathetic but effective fashion.
 
 traits:
@@ -496,6 +496,51 @@ actions:
 
 ---
 
+name: Hungry Bird
+id: hungry-bird
+size: Huge
+type: Fiend (Yaoguai)
+alignment: Chaotic Evil
+ac: 13
+hp: 121 (9d12 + 63)
+speed: 30 ft., Fly 10 ft.
+str: 21
+dex: 6
+con: 24
+int: 8
+wis: 12
+cha: 5
+resistances: Fire, Necrotic
+immunities: Poison; Poisoned
+senses: Darkvision 120 ft.
+languages: Understands Common but can't speak
+cr: 6
+settings: Jingyu City
+tags: Area[Cone], Condition[Blinded, Grappled, Prone, Restrained], Damage[Bludgeoning, Necrotic, Poison], Debuff, Healing, Saving Throw[Strength, Constitution]
+flavor: The **[[monsters:bird-of-disaster|Bird of Disaster]]** is accompanied by a flock of its own brood, hatched out of grotesque eggs formed from chunks of its own flesh. Inheriting their father's worst traits, the flock ravages the land and people without restraint alongside the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+
+traits:
+- trait_1: Demonic Servant
+  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+- trait_2: Magic Resistance
+  description: The bird has Advantage on saving throws against spells and other magical effects.
+- trait_3: Regeneration
+  description: The bird regains 10 Hit Points at the start of each of its turns if it has at least 1 Hit Point. If the bird takes Radiant damage or damage from a [[items:cold-iron-weapon|Cold Iron Weapon]] or piece of [[items:cold-iron-ammunition|Cold Iron Ammunition]], this trait doesn't function on the bird's next turn. This trait also doesn't function if the bird has 0 Hit Points.
+
+actions:
+- action_1: Multiattack
+  description: The bird makes one Bite attack and uses Belch. It can replace the Bite attack with a use of Swallow.
+- action_2: Bite
+  description: *Melee Attack Roll:* +8, reach 5 ft. *Hit:* 16 (2d10 + 5) Bludgeoning damage and 11 (2d10) Necrotic damage, and the target has the Grappled condition (escape DC 16).
+- action_3: Belch
+  description: *Constitution Saving Throw:* DC 18, each creature in a 15-foot Cone. *Failure:* 14 (4d6) Poison damage, and the target can't take Reactions until the end of its next turn. In addition, on its next turn, the target can either move, take an action, or take a Bonus Action; it gets only one of the three. *Success:* Half damage only.
+- action_4: Swallow
+  description: *Strength Saving Throw:* DC 18, one Large or smaller creature Grappled by the bird. *Failure:* The target is swallowed. A swallowed creature has the Blinded and Restrained conditions and can't teleport, it has Total Cover against attacks and other effects outside the bird. At the start of each of the bird's turns, the swallowed creature takes 21 (6d6) Necrotic damage and the bird regains 10 Hit Points. The bird can have only one creature swallowed at a time.
+
+  If the bird takes 15 damage or more on a single turn from a creature inside it, the bird must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate the swallowed creature, which falls in a space within 10 feet of the bird and has the Prone condition. If the bird dies, the swallowed creature no longer has the Restrained condition and can escape from the corpse using 20 feet of movement, exiting Prone.
+
+---
+
 name: Lumaray
 id: lumaray
 size: Large
@@ -550,7 +595,7 @@ senses: Tremorsense 40 ft.; always Blinded
 languages: Common; telepathy 300 ft. (only with **[[monsters:stone-warden|Stone Wardens]]** and other **Stone Sentinels**)
 cr: 6
 settings: Jingyu City
-tags: Condition[Prone], Damage[Bludgeoning], Forced Movement, Saving Throw[Dexterity]
+tags: Buff, Condition[Prone], Damage[Bludgeoning], Forced Movement, Saving Throw[Dexterity]
 flavor: Stone lions guard the gates of ancient temples with unwavering vigilance. However, due to the primitive magic that animates them, there are many ways to circumvent their watch. The simplest method is simply to stay out of their range of Tremorsense, since they are completely blind beyond that.
 
 traits:
@@ -592,7 +637,7 @@ senses: Tremorsense 120 ft.; always Blinded
 languages: Common; telepathy 300 ft. (only with **[[monsters:stone-sentinel|Stone Sentinels]]** and other **Stone Wardens**)
 cr: 8
 settings: Jingyu City
-tags: Damage[Bludgeoning, Force], Debuff
+tags: Buff, Damage[Bludgeoning, Force], Debuff
 flavor: Stone lions guard the gates of ancient temples with unwavering vigilance. However, due to the primitive magic that animates them, there are many ways to circumvent their watch. The simplest method is simply to stay out of their range of Tremorsense, since they are completely blind beyond that.
 
 traits:
@@ -616,5 +661,44 @@ actions:
 **At Will:** *Elementalism*, *Mage Hand*, *Mending*
 
 **1/Day Each:** *Disintegrate* (no sight required; the stone lion only needs to detect the target with its senses), *Move Earth*, *Stone Shape*
+
+---
+
+name: Violent Bird
+id: violent-bird
+size: Medium
+type: Fiend (Yaoguai)
+alignment: Chaotic Evil
+ac: 13
+hp: 55 (10d8 + 10)
+speed: 50 ft., Fly 50 ft.
+str: 17
+dex: 15
+con: 12
+int: 8
+wis: 12
+cha: 5
+resistances: Fire, Necrotic, Poison
+immunities: Poisoned
+senses: Darkvision 120 ft.
+languages: Understands Common but can't speak
+cr: 3
+settings: Jingyu City
+tags: Buff, Damage[Piercing, Slashing], Debuff
+flavor: The **[[monsters:bird-of-disaster|Bird of Disaster]]** is accompanied by a flock of its own brood, hatched out of grotesque eggs formed from chunks of its own flesh. Inheriting their father's worst traits, the flock ravages the land and people without restraint alongside the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+
+traits:
+- trait_1: Demonic Servant
+  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+- trait_2: Pack Tactics
+  description: The bird has Advantage on an attack roll against a creature if at least one of the bird's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.
+
+actions:
+- action_1: Multiattack
+  description: The bird makes three attacks, using Beak or Talons in any combination.
+- action_2: Beak
+  description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage, or 8 (1d10 + 3) Piercing damage if the target is Bloodied.
+- action_3: Talons
+  description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Slashing damage, and the target can't regain Hit Points until the start of the bird's next turn.
 
 ---
