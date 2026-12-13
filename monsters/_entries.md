@@ -170,7 +170,7 @@ legendary_actions:
 - legendary_action_2: Skith Skyfall (Awakened only)
   description: Atar uses Deadly Leap without spending movement. Atar can't take this action again until the start of her next turn.
 - legendary_action_3: Summon Hatchling (Awakened only)
-  description: Atar launches an egg to an unoccupied space within 30 feet of her, causing one **[[monsters:hellfire-skith|Hellfire Skith]]** to appear in that space. Atar can't take this action again until the start of her next turn.
+  description: Atar launches an egg to an unoccupied space within 30 feet of her, causing one **[[monsters:hellfire-skith|Hellfire Skith]]** to appear in that space. The skith rolls its own Initiative, but it doesn't act until the next round. Atar can't take this action again until the start of her next turn.
 
   A maximum of three **[[monsters:hellfire-skith|Hellfire Skiths]]** summoned in this way can be active at a time; Atar can't take this action again until one of the three dies. When Atar dies, any skith summoned in this way also dies.
 
@@ -275,7 +275,7 @@ charged_actions:
 - charged_action_1: Hurricane Demon Rush
   description: The bird prepares to rush at three different points it can see within 120 feet. *Dexterity Saving Throw (start of the bird's next turn):* DC 20, each creature in a 200-foot-long, 25-foot-wide Line originating from each point in directions the bird chooses. *Failure:* 21 (6d6) Slashing damage and 21 (6d6) Thunder damage. *Success:* Half damage. *Failure or Success:* The bird teleports to the originating point of a Line and moves to the other end of the Line; the bird repeats this sequence for each Line. A creature in the area of more than one Line is affected only once.
 - charged_action_2: Heaven-Defiling Descent
-  description: The bird chooses a point on the ground it can see within 160 feet, and it flies up to 1,000 feet straight up without provoking Opportunity Attacks. At the start of the bird's next turn, it immediately descends to the point. *Dexterity Saving Throw (start of bird's next turn after it lands):* DC 20, each creature in a 60-foot Emanation originating from the bird. *Failure:* 78 (12d12) Bludgeoning damage and the target has the Stunned condition until the end of its next turn. *Success:* Half damage only. *Failure or Success:* The target has the Prone condition.
+  description: The bird chooses a point on the ground it can see within 160 feet, and it flies up to 1,000 feet straight up without provoking Opportunity Attacks. At the start of the bird's next turn, it immediately descends to the point. *Dexterity Saving Throw (start of bird's next turn when it lands):* DC 20, each creature in a 60-foot Emanation originating from the bird. *Failure:* 78 (12d12) Bludgeoning damage and the target has the Stunned condition until the end of its next turn. *Success:* Half damage only. *Failure or Success:* The target has the Prone condition.
 - charged_action_3: Swordfeather Storm
   description: The bird unleashes a rain of its sword-like feathers at three different points it can see within 120 feet. *Dexterity Saving Throw (start of the bird's next turn):* DC 20, each creature in a 15-foot-radius, 60-foot-high Cylinder centered on each point. *Failure:* 56 (16d6) Piercing damage. *Success:* Half damage. A creature in the area of more than one Cylinder is affected only once.
 
@@ -288,7 +288,7 @@ legendary_actions:
 - legendary_action_3: Summon Fledgling
   description: The bird launches a Medium egg to an unoccupied space within 30 feet of it. The bird can't take this action again until the start of its next turn.
 
-  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created (or 6 seconds), it hatches, causing a creature to appear in its space. To determine the creature that appears, roll 1d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**.
+  The egg occupies its space and has AC 15, HP 20, Immunity to Fire, Necrotic, Poison, and Psychic damage, and Vulnerability to Thunder damage. Reducing the egg to 0 Hit Points destroys it. If the egg isn't destroyed at the start of turn 1 round from when it was created (or 6 seconds), it hatches, causing a creature to appear in its space. To determine the creature that appears, roll 1d4. 1: **[[monsters:greedy-bird|Greedy Bird]]**, 2: **[[monsters:hungry-bird|Hungry Bird]]**, 3-4: **[[monsters:violent-bird|Violent Bird]]**. The creature rolls its own Initiative, but it doesn't act until the next round.
 
   A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the bird can't take this action again until one of the three dies. When the bird dies, any creature summoned in this way also dies.
   
