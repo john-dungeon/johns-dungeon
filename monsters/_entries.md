@@ -457,6 +457,77 @@ actions:
 
 ---
 
+name: Haze
+id: haze
+size: Large
+type: Fiend (Demon), Giant
+alignment: "Lawful Good"
+ac: 18
+hp: 172 (15d10 + 90)
+speed: 40 ft.
+str: 31
+dex: 14
+con: 23
+int: 21
+wis: 8
+cha: 18
+saves: Str, Con, Wis
+skills: Athletics +15, Intimidation +9, Investigation +10, Sleight of Hand +12, Survival +4
+immunities: Cold, Fire, Poison; Poisoned
+gear: Bag of Holding, +3 Maul, Enspelled Glaive (*Conjure Minor Elementals*), Flame Tongue Shortsword, Enspelled Plate Armor (*Shield*), Scimitar of Speed
+senses: Blindsight 30 ft.
+languages: Common
+cr: 16
+settings: Jingyu City
+tags: Buff, Condition[Prone], Damage[Bludgeoning, Cold, Fire, Piercing, Slashing], Debuff, Healing, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
+flavor: Haze, the Divine Sword Thief of Ganglin, is Jingyu City's greediest man, lusting after both wealth and power. He will dive headlong into life-threatening situations for a few coins or the mere prospect of obtaining loot, and he will spend every waking moment of his life theorizing how to perform the most optimal set of moves in a battle. After being arrested following an attempt to sell drugs to high schoolers, a fateful encounter led him down a demonic Dao, and he embraced it wholeheartedly.
+
+traits:
+- trait_1: Action Surge (1/Day)
+  description: On his turn, Haze can take one additional action; he can't use Spellcasting more than once in a turn. Immediately before or after taking this action, Haze can teleport up to 30 feet to an unoccupied space he can see.
+- trait_2: Magic Resistance
+  description: Haze has Advantage on saving throws against spells and other magical effects.
+
+actions:
+- action_1: Multiattack
+  description: Haze makes three attacks, using his weapons in any combination. He can replace one attack with a use of (A) Sword Thief or (B) Spellcasting to cast a spell with a casting time of an action.
+- action_2: +3 Maul
+  description: *Melee Attack Roll:* +18, reach 10 ft. *Hit:* 20 (2d6 + 13) Bludgeoning damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. The target must succeed on a DC 23 Constitution saving throw or have the Prone condition.
+- action_3: Enspelled Glaive
+  description: *Melee Attack Roll:* +15, reach 15 ft. *Hit:* 15 (1d10 + 10) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. *Miss:* The target takes 10 Slashing damage.
+- action_4: Flame Tongue Shortsword
+  description: *Melee Attack Roll:* +15, reach 10 ft. *Hit:* 13 (1d6 + 10) Piercing damage, 12 (2d6 + 1d10) Fire damage, and 3 (1d6) Cold damage. Haze has Advantage on his next attack roll against the target before the end of the current turn.
+- action_5: Scimitar of Speed
+  description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn.
+- action_6: Sword Thief
+  description: *Strength or Dexterity Saving Throw (target's choice):* DC 23, one creature Haze can see within 10 feet. *Failure:* Haze takes one weapon carried by the target and can immediately put it in his Bag of Holding.
+- action_7: Spellcasting
+  description: Haze casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):
+  
+**At Will:** *Detect Magic*, *Detect Thoughts*, *Dispel Magic*, *Invisibility*, *Prestidigitation*
+
+**1/Day Each:** *Dimension Door*, *Fireball* (level 4 version), *Lightning Bolt* (level 4 version)
+
+**6/Day:** *Conjure Minor Elementals* (using Enspelled Glaive)
+- action_8: Origin Soul-Devouring Art
+  description: Haze devours the soul of a creature that has died within the last hour. He regains Hit Points equal to ten times the target's level or Challenge Rating. In addition, if the target has a higher level or Challenge Rating than Haze, he may grow stronger, gaining new abilities and increasing his Challenge Rating at the DM's discretion.
+
+bonus_actions:
+- bonus_action_1: Quick Attack
+  description: Haze makes one Scimitar of Speed attack.
+- bonus_action_2: Second Wind (2/Day)
+  description: Haze regains 21 (1d10 + 16) Hit Points. In addition, he can move up to his Speed without provoking Opportunity Attacks.
+
+reactions:
+- reaction_1: Enspelled Protection (6/Day)
+  description: Haze casts *Shield* using the Enspelled Plate Armor in response to the spell's trigger, using the same spellcasting ability as Spellcasting.
+- reaction_2: Defensive Sorcery (3/Day)
+  description: Haze casts *Counterspell* in response to the spell's trigger, using the same spellcasting ability as Spellcasting.
+- reaction_3: Polearm Sentinel
+  description: *Trigger:* A creature Haze can see moves into a space within 15 feet of him while he is holding the Enspelled Glaive. *Response:* Haze makes one Enspelled Glaive attack against the triggering creature. On a hit, the creature's Speed becomes 0 until the end of the current turn.
+
+---
+
 name: Hellfire Skith
 id: hellfire-skith
 size: Medium
