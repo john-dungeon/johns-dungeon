@@ -492,7 +492,7 @@ traits:
 
 actions:
 - action_1: Multiattack
-  description: Haze makes three attacks, using his weapons in any combination. He can replace one attack with a use of (A) Sword Thief or (B) Spellcasting to cast a spell with a casting time of an action.
+  description: Haze makes three attacks, using his weapons in any combination. He can replace one attack with a use of (A) Sword Thief's Touch or (B) Spellcasting to cast a spell with a casting time of an action.
 - action_2: +3 Maul
   description: *Melee Attack Roll:* +18, reach 10 ft. *Hit:* 20 (2d6 + 13) Bludgeoning damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. The target must succeed on a DC 23 Constitution saving throw or have the Prone condition.
 - action_3: Enspelled Glaive
@@ -501,7 +501,7 @@ actions:
   description: *Melee Attack Roll:* +15, reach 10 ft. *Hit:* 13 (1d6 + 10) Piercing damage, 12 (2d6 + 1d10) Fire damage, and 3 (1d6) Cold damage. Haze has Advantage on his next attack roll against the target before the end of the current turn.
 - action_5: Scimitar of Speed
   description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn on his turn.
-- action_6: Sword Thief
+- action_6: Sword Thief's Touch
   description: *Strength or Dexterity Saving Throw (target's choice):* DC 23, one creature Haze can see within 10 feet. *Failure:* Haze takes one weapon carried by the target and can immediately put it in his Bag of Holding.
 - action_7: Spellcasting
   description: Haze casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save DC 18):
