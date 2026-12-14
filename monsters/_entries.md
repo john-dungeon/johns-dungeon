@@ -720,7 +720,7 @@ senses: Darkvision 120 ft.
 languages: Common, Orc
 cr: 6
 settings: Erisia
-tags: Bonus[Armor Class], Buff, Damage[Bludgeoning, Force, Piercing, Slashing], Debuff, Forced Movement, Saving Throw[Charisma], Temporary Hit Points, Tribute
+tags: Buff, Damage[Bludgeoning, Force, Piercing, Slashing], Debuff, Forced Movement, Saving Throw[Charisma], Temporary Hit Points, Tribute
 flavor: **[[monsters:khiam|Khiam]]** and **Nahk** are Orc bandit brothers whose primary strategy is to lie in wait along countryside roads and ambush passing wagons. Both brothers are overqualified for their station, with **[[monsters:khiam|Khiam]]** being a talented, self-taught illusionist and **Nahk** being a practiced expert with many weapons. However, neither is very smart, so they don't even realize they could do better with their skills.
 
 traits:
