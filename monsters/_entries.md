@@ -21,7 +21,7 @@ languages: Abyssal; telepathy 300 ft. (only with other welterbeasts)
 cr: 8
 settings: Orobis
 tags: Area[Cylinder, Emanation], Condition[Frightened, Poisoned], Damage[Necrotic, Psychic, Slashing], Debuff, Forced Movement, Saving Throw[Constitution, Dexterity, Strength, Wisdom]
-flavor: Agony is the manifestation of human suffering, born of one man's despair and his ultimate sacrifice in a futile attempt to become something greater than he is. If left to its own devices, it will certainly go on to share, or rather inflict, its suffering upon thousands of others.
+flavor: **Agony** is the manifestation of human suffering, born of one man's despair and his ultimate sacrifice in a futile attempt to become something greater than he is. If left to its own devices, it will certainly go on to share, or rather inflict, its suffering upon thousands of others.
 
 traits:
 - trait_1: Aura of Affliction
@@ -122,7 +122,7 @@ languages: None
 cr: 9
 settings: Big Blue
 tags: Area[Cone, Emanation, Line], Condition[Grappled, Poisoned, Prone], Damage[Bludgeoning, Fire, Piercing], Forced Movement, Light[Bright Light, Dim Light], Revival, Saving Throw[Constitution, Dexterity, Strength], Summon
-flavor: Born in the depths of a submarine volcano, Atar the Elder Skith is an enormous scorpion-like leviathan that can harness the power of primordial fire, shooting flaming beams out of her eyes and wielding a stinger that melts through steel. As a mature leviathan, Atar is also the broodmother of a massive army of skiths. They rip through the oceans like a swarm of locusts, and thus, they must remain itinerant or risk famine.
+flavor: Born in the depths of a submarine volcano, **Atar the Elder Skith** is an enormous scorpion-like leviathan that can harness the power of primordial fire, shooting flaming beams out of her eyes and wielding a stinger that melts through steel. As a mature leviathan, Atar is also the broodmother of a massive army of skiths. They rip through the oceans like a swarm of locusts, and thus, they must remain itinerant or risk famine.
 
 traits:
 - trait_1: Amphibious
@@ -248,7 +248,7 @@ languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[
 cr: 12
 settings: Jingyu City
 tags: Area[Cone, Cylinder, Emanation, Line], Condition[Blinded, Prone, Restrained, Stunned], Damage[Bludgeoning, Fire, Necrotic, Piercing, Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
-flavor: The "Bird of Disaster", also known as the "Beast that Defiles the Heavens", is an eldritch monstrosity created by **[[monsters:kamsa|Kamsa the Hermit]]**. It was born when Kamsa fused a mutant blood-gu parasite with a greedy man named Feng, compelling him to devour others until his biomass and demonic energy reached critical mass, triggering an agonizing transformation from a Humanoid to a King-class Yaoguai.
+flavor: The **Bird of Disaster**, also known as the "Beast that Defiles the Heavens", is an eldritch monstrosity created by **[[monsters:kamsa|Kamsa the Hermit]]**. It was born when Kamsa fused a mutant blood-gu parasite with a greedy man named Feng, compelling him to devour others until his biomass and demonic energy reached critical mass, triggering an agonizing transformation from a Humanoid to a King-class Yaoguai.
 
 traits:
 - trait_1: Demonic Servant
@@ -316,7 +316,7 @@ languages: None
 cr: 0.125
 settings: Erisia
 tags: Buff, Damage[Bludgeoning], Forced Movement
-flavor: Unlike other slimes, blue slimes bounce instead of crawl, making them significantly faster. Many find this bouncy nature cute, but for the slimes themselves, it is a means of survival. They typically live on mountains and hills where they can leap off cliffs and roll down inclines at breakneck speeds, fleeing from threats in pathetic but effective fashion.
+flavor: Unlike other slimes, **Blue Slimes** bounce instead of crawl, making them significantly faster. Many find this bouncy nature cute, but for the slimes themselves, it is a means of survival. They typically live on mountains and hills where they can leap off cliffs and roll down inclines at breakneck speeds, fleeing from threats in pathetic but effective fashion.
 
 traits:
 - trait_1: Amorphous
@@ -356,7 +356,7 @@ languages: None
 cr: 4
 settings: Big Blue
 tags: Condition[Stunned], Damage[Bludgeoning, Piercing, Poison], Light[Bright Light, Dim Light], Saving Throw[Constitution], Tribute
-flavor: The Brown Streak is a legendary **[[monsters:lumaray|Lumaray]]**, known mainly for its distinctly dull brown color, unlike the vibrant blues and greens of other lumarays. As if to compensate for its unfortunate moniker and sorry appearance, it boasts impressive size and frightening speed, which have earned it a place in the harrowing tales of sailors.
+flavor: The **Brown Streak** is a legendary **[[monsters:lumaray|Lumaray]]**, known mainly for its distinctly dull brown color, unlike the vibrant blues and greens of other lumarays. As if to compensate for its unfortunate moniker and sorry appearance, it boasts impressive size and frightening speed, which have earned it a place in the harrowing tales of sailors.
 
 traits:
 - trait_1: Agile Movement
@@ -480,7 +480,7 @@ languages: Common
 cr: 16
 settings: Jingyu City
 tags: Buff, Condition[Prone], Damage[Bludgeoning, Cold, Fire, Piercing, Slashing], Debuff, Healing, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
-flavor: Haze, the Divine Sword Thief of Ganglin, is Jingyu City's greediest man, lusting after both wealth and power. He will dive headlong into life-threatening situations for a few coins or the mere prospect of obtaining loot, and he will spend every waking moment of his life theorizing how to perform the most optimal set of moves in a battle. After being arrested following an attempt to sell drugs to high schoolers, a fateful encounter led him down a demonic Dao, and he embraced it wholeheartedly.
+flavor: **Haze**, the Divine Sword Thief of Ganglin, is Jingyu City's greediest man, lusting after both wealth and power. He will dive headlong into life-threatening situations for a few coins or the mere prospect of obtaining loot, and he will spend every waking moment of his life theorizing how to perform the most optimal set of moves in a battle. After being arrested following an attempt to sell drugs to high schoolers, a fateful encounter led him down a demonic Dao, and he embraced it wholeheartedly.
 
 traits:
 - trait_1: Action Surge (1/Day)
@@ -500,7 +500,7 @@ actions:
 - action_4: Flame Tongue Shortsword
   description: *Melee Attack Roll:* +15, reach 10 ft. *Hit:* 13 (1d6 + 10) Piercing damage, 12 (2d6 + 1d10) Fire damage, and 3 (1d6) Cold damage. Haze has Advantage on his next attack roll against the target before the end of the current turn.
 - action_5: Scimitar of Speed
-  description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn on his turn.
+  description: *Melee Attack Roll:* +17, reach 10 ft. *Hit:* 15 (1d6 + 12) Slashing damage, 5 (1d10) Fire damage, and 3 (1d6) Cold damage. Immediately after the hit, Haze can make one extra Flame Tongue Shortsword attack. Haze can make this extra attack only once per turn on his turn.
 - action_6: Sword Thief's Touch
   description: *Strength or Dexterity Saving Throw (target's choice):* DC 23, one creature Haze can see within 10 feet. *Failure:* Haze takes one weapon carried by the target and can immediately put it in his Bag of Holding.
 - action_7: Spellcasting
@@ -621,6 +621,51 @@ actions:
 
 ---
 
+name: Khiam
+id: khiam
+size: Medium
+type: Humanoid (Orc)
+alignment: Neutral Evil
+ac: 18
+hp: 105 (14d8 + 42)
+speed: 30 ft.
+str: 18
+dex: 14
+con: 17
+int: 7
+wis: 16
+cha: 10
+skills: Athletics +7, Stealth +5
+gear: Greatsword, Plate Armor
+senses: Darkvision 120 ft.
+languages: Common, Orc
+cr: 6
+settings: Erisia
+tags: Buff, Damage[Force, Slashing], Teleportation, Tribute
+flavor: **Khiam** and **[[monsters:nahk|Nahk]]** are Orc bandit brothers whose primary strategy is to lie in wait along countryside roads and ambush passing wagons. Both brothers are overqualified for their station, with **Khiam** being a talented, self-taught illusionist and **[[monsters:nahk|Nahk]]** being a practiced expert with many weapons. However, neither is very smart, so they don't even realize they could do better with their skills.
+
+traits:
+- trait_1: Bloodied Frenzy
+  description: While Bloodied, Khiam has Advantage on attack rolls.
+
+actions:
+- action_1: Multiattack
+  description: Khiam makes three Greatsword attacks. He can replace one attack with a use of Spellcasting to cast *Mirror Image*.
+- action_2: Greatsword
+  description: *Melee Attack Roll:* +7, reach 30 ft. *Hit:* 11 (2d6 + 4) Slashing damage plus 4 (1d8) Force damage. *Miss:* The target takes 4 Slashing damage.
+- action_3: Spellcasting
+  description: Khiam casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save DC 14):
+  
+**At Will:** *Detect Magic*, *Mage Hand*, *Minor Illusion*
+
+**1/Day Each:** *Invisibility*, *Mirror Image*, *Project Image*
+
+bonus_actions:
+- bonus_action_1: Echo Rush (3/Day)
+  description: Khiam teleports to an unoccupied space he can see within 30 feet. Immediately before or after teleporting, Khiam makes one Greatsword attack.
+
+---
+
 name: Lumaray
 id: lumaray
 size: Large
@@ -641,7 +686,7 @@ languages: None
 cr: 0.25
 settings: Big Blue, Erisia
 tags: Damage[Piercing, Poison], Light[Bright Light, Dim Light]
-flavor: Every night, lumarays come out to hunt en masse, lighting up the shallow waters of the oceans with their bodies. They use bioluminescence to attract food, confuse predators, and communicate with other lumarays. When morning comes, they retreat down to benthic waters, where they rest for the day.
+flavor: Every night, **Lumarays** come out to hunt en masse, lighting up the shallow waters of the oceans with their bodies. They use bioluminescence to attract food, confuse predators, and communicate with other lumarays. When morning comes, they retreat down to benthic waters, where they rest for the day.
 
 traits:
 - trait_1: Illumination
@@ -652,6 +697,57 @@ traits:
 actions:
 - action_1: Sting
   description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 5 (1d4 + 3) Piercing damage plus 4 (1d8) Poison damage.
+
+---
+
+name: Nahk
+id: nahk
+size: Medium
+type: Humanoid (Orc)
+alignment: Neutral Evil
+ac: 17
+hp: 110 (17d8 + 34)
+speed: 30 ft.
+str: 18
+dex: 18
+con: 15
+int: 7
+wis: 16
+cha: 10
+skills: Perception +7
+gear: Handaxes (2), Half Plate Armor, Longbow, Scimitar, Warhammer
+senses: Darkvision 120 ft.
+languages: Common, Orc
+cr: 6
+settings: Erisia
+tags: Bonus[Armor Class], Buff, Damage[Bludgeoning, Force, Piercing, Slashing], Debuff, Forced Movement, Saving Throw[Charisma], Temporary Hit Points, Tribute
+flavor: **[[monsters:khiam|Khiam]]** and **Nahk** are Orc bandit brothers whose primary strategy is to lie in wait along countryside roads and ambush passing wagons. Both brothers are overqualified for their station, with **[[monsters:khiam|Khiam]]** being a talented, self-taught illusionist and **Nahk** being a practiced expert with many weapons. However, neither is very smart, so they don't even realize they could do better with their skills.
+
+traits:
+- trait_1: Bloodied Frenzy
+  description: While Bloodied, Nahk has Advantage on attack rolls.
+
+actions:
+- action_1: Multiattack
+  description: Nahk makes three attacks, using his weapons in any combination. He can replace one attack with a use of Discern Weakness.
+- action_2: Handaxe
+  description: *Melee or Ranged Attack Roll:* +7, reach 5 ft. or range 20/60 ft. *Hit:* 7 (1d6 + 4) Slashing damage plus 4 (1d8) Force damage. Nahk has Advantage on his next attack roll against the target before the end of the current turn.
+- action_3: Longbow
+  description: *Ranged Attack Roll:* +7, range 150/600 ft. *Hit:* 8 (1d8 + 4) Piercing damage plus 4 (1d8) Force damage, and the target's Speed decreases by 10 feet until the end of the target's next turn.
+- action_4: Scimitar
+  description: *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 7 (1d6 + 4) Slashing damage plus 4 (1d8) Force damage. Immediately after the hit, Nahk can make one extra Handaxe attack. Nahk can make this extra attack only once per turn on his turn.
+- action_5: Warhammer
+  description: *Melee Attack Roll:* +7, reach 5 ft. *Hit:* 7 (1d6 + 4) Bludgeoning damage plus 4 (1d8) Force damage. If the target is a Large or smaller creature, it is pushed up to 10 feet away from Nahk.
+- action_6: Discern Weakness
+  description: *Charisma Saving Throw:* DC 14, one creature Nahk can see within 30 feet. *Failure:* Nahk knows the target's Immunities, Resistances, or Vulnerabilities, if they have any. For the next minute, the target takes an extra 7 (2d6) Force damage whenever Nahk and his allies hit it with an attack roll.
+
+bonus_actions:
+- bonus_action_1: Adrenaline Rush (3/Day)
+  description: Khiam gains 6 Temporary Hit Points and takes the Dash action.
+
+reactions:
+- reaction_1: Counterattack
+  description: *Trigger:* Nahk is hit by an attack roll. *Response:* Nahk adds 3 to his AC against that attack, possibly causing it to miss. On a miss, Nahk can make one attack using one of his weapons against the attacker.
 
 ---
 
