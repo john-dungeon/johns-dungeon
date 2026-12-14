@@ -465,7 +465,7 @@ alignment: "Lawful Good"
 ac: 18
 hp: 172 (15d10 + 90)
 speed: 40 ft.
-str: 31
+str: 30
 dex: 14
 con: 23
 int: 21
