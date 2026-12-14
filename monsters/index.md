@@ -17,7 +17,7 @@ When a monster takes a Charged Action, it chooses its targets or specifies the a
 
 Before a Charged Action takes effect, it can be interrupted in the following ways, ending it with no effect:
 
-**Inactive or Dead.** The monster dies or an effect causes it to be unable to take actions, such as the Incapacitated condition.
+**Inactive or Dead.** The monster is reduced to 0 Hit Points, dies, or an effect causes it to be unable to take actions, such as the Incapacitated condition.
 
 **Special Conditions.** Some Charged Actions have special ways to interrupt them, such as destroying a certain object or hitting the monster a certain number of times, as noted in its description.
 
