@@ -767,7 +767,7 @@ wis: 10
 cha: 6
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
-senses: Tremorsense 40 ft.; always Blinded
+senses: Tremorsense 40 ft.
 languages: Common; telepathy 300 ft. (only with **[[monsters:stone-warden|Stone Wardens]]** and other **Stone Sentinels**)
 cr: 6
 settings: Jingyu City
@@ -775,9 +775,11 @@ tags: Buff, Condition[Prone], Damage[Bludgeoning], Forced Movement, Saving Throw
 flavor: Stone lions guard the gates of ancient temples with unwavering vigilance. However, due to the primitive magic that animates them, there are many ways to circumvent their watch. The simplest method is simply to stay out of their range of Tremorsense, since they are completely blind beyond that.
 
 traits:
-- trait_1: Immutable Form
+- trait_1: Blind
+  description: The stone lion has the Blinded condition.
+- trait_2: Immutable Form
   description: The stone lion can't shape-shift.
-- trait_2: Pack Tactics
+- trait_3: Pack Tactics
   description: The stone lion has Advantage on an attack roll against a creature if at least one of the stone lion's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.
 
 actions:
@@ -809,7 +811,7 @@ cha: 6
 skills: Perception +8
 resistances: Piercing, Slashing
 immunities: Poison, Psychic; Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Restrained
-senses: Tremorsense 120 ft.; always Blinded
+senses: Tremorsense 120 ft.
 languages: Common; telepathy 300 ft. (only with **[[monsters:stone-sentinel|Stone Sentinels]]** and other **Stone Wardens**)
 cr: 8
 settings: Jingyu City
@@ -817,11 +819,13 @@ tags: Buff, Damage[Bludgeoning, Force], Debuff
 flavor: Stone lions guard the gates of ancient temples with unwavering vigilance. However, due to the primitive magic that animates them, there are many ways to circumvent their watch. The simplest method is simply to stay out of their range of Tremorsense, since they are completely blind beyond that.
 
 traits:
-- trait_1: Immutable Form
+- trait_1: Blind
+  description: The stone lion has the Blinded condition.
+- trait_2: Immutable Form
   description: The stone lion can't shape-shift.
-- trait_2: Magic Resistance
+- trait_3: Magic Resistance
   description: The stone lion has Advantage on saving throws against spells and other magical effects.
-- trait_3: Pack Tactics
+- trait_4: Pack Tactics
   description: The stone lion has Advantage on an attack roll against a creature if at least one of the stone lion's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.
 
 actions:
