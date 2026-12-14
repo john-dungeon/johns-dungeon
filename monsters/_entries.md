@@ -142,7 +142,7 @@ actions:
 - action_1: Multiattack
   description: Atar makes two attacks, using Hellfire Pincer or Flaming Ray in any combination, and one Inferno Stinger attack.
 - action_2: Hellfire Pincer
-  description: *Melee Attack Roll:* +11, reach 10 ft. *Hit:* 11 (1d8 + 7) Bludgeoning damage plus 11 (2d10) Fire damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape DC 19) from one of two claws.
+  description: *Melee Attack Roll:* +11, reach 10 ft. *Hit:* 11 (1d8 + 7) Bludgeoning damage plus 11 (2d10) Fire damage. If the target is a Huge or smaller creature, it has the Grappled condition (escape DC 17) from one of two claws.
 - action_3: Flaming Ray
   description: *Ranged Attack Roll:* +11, range 120 ft. *Hit:* 21 (4d6 + 7) Fire damage.
 - action_4: Inferno Stinger
@@ -880,5 +880,86 @@ actions:
   description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 7 (1d8 + 3) Piercing damage, or 8 (1d10 + 3) Piercing damage if the target is Bloodied.
 - action_3: Talons
   description: *Melee Attack Roll:* +5, reach 5 ft. *Hit:* 6 (1d6 + 3) Slashing damage, and the target can't regain Hit Points until the start of the bird's next turn.
+
+---
+
+name: Wuthering Wight
+id: wuthering-wight
+size: Gargantuan
+type: Elemental (Titan)
+alignment: Chaotic Evil
+ac: 18
+hp: 205 (10d20 + 100)
+speed: 80 ft., Fly 80 ft. (hover), Swim 80 ft.
+str: 30
+dex: 11
+con: 30
+int: 7
+wis: 11
+cha: 8
+saves: Dex, Int, Wis, Cha
+immunities: Acid, Cold, Fire, Lightning, Poison, Thunder; Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Paralyzed, Petrified, Poisoned, Prone, Restrained, Stunned, Unconscious
+senses: Truesight 150 ft.
+languages: Primordial
+cr: 25
+settings: Erisia
+tags: Area[Cone, Cube, Cylinder, Emanation], Buff, Condition[Deafened, Grappled, Paralyzed, Prone, Restrained], Damage[Acid, Bludgeoning, Cold, Lightning, Thunder], Debuff, Forced Movement, Obscured Area[Heavily Obscured], Revival, Saving Throw[Constitution, Dexterity, Strength], Summon, Temporary Hit Points, Tribute
+flavor: Once upon a time, like a sudden storm, the **Wuthering Wight** appeared and laid waste to the land and seas. As it continued to ravage, it grew stronger until it became an unstoppable force of nature. However, a certain young man refused to despair. He journeyed across the world in search of an answer to this cataclysm, desperate to find it before the wight reached his hometown, Squallhaven. He was fortunate enough to find the Shrine of Gluttony, which housed the [[items:chalice-of-abundance|Chalice of Abundance]], a mythical Artifact that could store and dispense an infinite amount of liquid. Then, alongside faithful companions he had made along the journey, the young man returned to Squallhaven in the nick of time. Just as the **Wuthering Wight** towered over the coast, ready to devour the seaside town, the young man vanquished and sealed the wight inside the [[items:chalice-of-abundance|Chalice of Abundance]]. Henceforth, tales of Perseus the Vanquisher would be sung in taverns all across the world. As for the wight, legends say that it still slumbers miles beneath the waters off the coast of Squallhaven, awaiting the day when its chalice prison tips over and spills an ancient apocalypse out into the world again.
+
+traits:
+- trait_1: Apocalypse Manifest
+  description: The region around the wight is warped by its presence, creating the following effects:
+
+  **Living Storm.** The wight can cast the *Control Weather* spell (no action required), requiring no spell components or Concentration and using Constitution as the spellcasting ability. When cast in this way, the spell only affects the weather within 1 mile of the wight.
+
+  **Foul Water.** Water sources within 1 mile of the wight are supernaturally fouled while in that area. Creatures other than the wight and its allies that drink such water must succeed on a DC 20 Constitution saving throw or have the Poisoned condition for 1 hour.
+
+  **Ocean Tyrant.** The wight exerts its dominance over marine wildlife in its domain. All Beasts and Monstrosities with a Swim Speed within 1 mile of the wight have the Charmed condition while in that area.
+- trait_2: Legendary Awakening (2/Day)
+  description: When the wight is reduced to 0 Hit Points or dies, it can regain all its Hit Points and enter an Awakened state that lasts for 8 hours. The state starts at stage 1, and if the wight uses this trait while in the state, the state's duration resets and its stage increases by 1, up to a maximum stage of 2. The Awakened state grants the wight access to new abilities in its stat block depending on the state's current stage.
+- trait_3: Legendary Resistance (4/Day)
+  description: If the wight fails a saving throw, it can choose to succeed instead.
+- trait_4: Siege Monster
+  description: The wight deals double damage to objects and structures.
+- trait_5: Water Form
+  description: The wight can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so.
+
+actions:
+- action_1: Multiattack
+  description: The wight makes two Wrathful Storm attacks, uses Wuthering Vortex, uses Whiteout Hailstorm (Awakened Stage 1+ only), and uses Cataclysmic Bolt (Awakened Stage 2 only).
+- action_2: Wrathful Storm
+  description: *Melee or Ranged Attack Roll:* +18, reach 30 ft. or range 150 ft. *Hit:* 19 (2d8 + 10) Acid damage plus 9 (2d8) Cold damage. If the target is a Huge or smaller creature, it is moved up to 20 feet in any direction. If the target is moved into the air, it is suspended there, unable to descend with its movement unless it has a Fly Speed. It falls at the end of the wight's next turn unless it is hit by this attack again.
+- action_3: Wuthering Vortex
+  description: *Constitution Saving Throw:* DC 26, one Huge or smaller creature within 30 feet. *Failure:* 23 (3d8 + 10) Thunder damage, and the target has the Grappled condition (escape DC 20). Until the grapple ends, the target has the Deafened condition, can't cast spells with a Verbal component, and takes 9 (2d8) Thunder damage at the start of each of the wight's turns. *Success:* Half damage only.
+- action_4: Whiteout Hailstorm (Awakened Stage 1+ only)
+  description: A thick storm of snow and hail fills a 30-foot Cube originating from a point the wight can see within 150 feet. The storm lasts for 1 minute or until the wight uses Whiteout Hailstorm again. The storm is Heavily Obscured and Difficult Terrain, and exposed flames in it are doused. *Constitution Saving Throw:* DC 26, each creature that enters the storm for the first time on a turn or starts its turn there. *Failure:* 13 (3d8) Bludgeoning damage and 13 (3d8) Cold damage, and the target loses Concentration. *Success:* Half damage only.
+- action_5: Cataclysmic Bolt (Awakened Stage 2 only)
+  description: *Dexterity Saving Throw:* DC 26, each creature in a 15-foot-radius, 60-foot-high Cylinder centered on a point the wight can see within 150 feet. *Failure:* 33 (6d10) Lightning damage, and the target has the Paralyzed condition until the end of its next turn or until it is hit by an attack roll. *Success:* Half damage only.
+
+intro_charged_actions: *At the end of each of its turns and at Initiatives 20 and 10, the wight can take one of the following actions.*
+charged_actions:
+- charged_action_1: Tsunami
+  description: *Strength Saving Throw (start of the wight's next turn or Initiative when the action was taken):* DC 26, each creature in a 300-foot Cone. *Failure:* 70 (20d6) Bludgeoning damage and 70 (20d6) Cold damage, and the target is pushed 300 feet in the direction of the Cone. *Success:* Half damage, and the target is pushed 150 feet in the direction of the Cone. *Failure or Success:* The target has the Prone condition.
+- charged_action_2: Waterspouts (Awakened Stage 1+ only)
+  description: The wight conjures spinning waterspouts at three different points it can see within 150 feet, maintaining them until the start of its next turn, then moves each waterspout up to 80 feet in straight lines. *Dexterity Saving Throw (immediately and whenever a creature enters the area or ends its turn there before the start of the wight's next turn or Initiative when the action was taken):* DC 26, each creature in a 30-foot-radius, 120-foot-high Cylinder centered on each point. *Failure:* 42 (12d6) Bludgeoning damage, and the target is pulled straight toward the center of the Cylinder, ending in an unoccupied space as close to the center as possible. *Success:* Half damage only. A creature in the area of more than one Cylinder is affected only once, and a creature makes this save only once per turn.
+
+  *Strength Saving Throw (start of the wight's next turn or Initiative when the action was taken):* DC 26, each creature in a Cylinder's path. *Failure:* 42 (12d6) Bludgeoning damage, and the target is pulled straight toward the center of the Cylinder, ending in an unoccupied space as close to the center as possible. Then, the target is moved along the Cylinder's path, remaining in the same relative space in the Cylinder until the Cylinder stops moving or the target can no longer be moved. *Success:* Half damage only. A creature in the area of more than one Cylinder is affected only once.
+- charged_action_3: Typhoon (1/Day) (Awakened Stage 2 only)
+  description: The wight gains a number of Temporary Hit Points equal to 50 times the number of player characters in the current combat. These Temporary Hit Points last until the start of the wight's next turn or Initiative when the action was taken. If the wight runs out of these Temporary Hit Points, this action is interrupted. *Interrupt:* The wight has the Paralyzed condition until the start of the turn 1 round from when the interruption occurred (or 6 seconds), ignoring the wight's Immunity to the Paralyzed condition.
+
+  *Strength Saving Throw (start of the wight's next turn):* DC 26, each creature in a 1500-foot Emanation originating from the wight. *Failure:* 104 (16d12) Bludgeoning damage, and the target is moved up to 300 feet in any direction. *Success:* Half damage, and the target is moved up to 150 feet in any direction.
+
+intro_legendary_actions: *Legendary Action Uses: 4. Immediately after another creature's turn, the wight can expend a use to take one of the following actions. The wight regains all expended uses at the start of each of its turns.*
+legendary_actions:
+- legendary_action_1: Derecho
+  description: The wight moves up to its Speed, Fly Speed, or Swim Speed without provoking Opportunity Attacks.
+- legendary_action_2: Drown
+  description: *Strength Saving Throw:* DC 26, each creature completely in the wight's space. *Failure:* The target has the Grappled condition (escape DC 20). While Grappled, the target is suffocating, can't cast spells with a Verbal component, and has the Restrained condition.
+- legendary_action_3: Hurricane
+  description: The wight makes one Wrathful Storm attack.
+- legendary_action_4: Summon Condensation (Awakened Stage 1+ only)
+  description: The wight condenses a part of its body, causing a random creature to appear in an unoccupied space within 30 feet of it. To determine the creature that appears, roll 1d6. 1: **[[monsters:wuthering-drake|Wuthering Drake]]**, 2–3: **[[monsters:wuthering-serpent|Wuthering Serpent]]**, 4–6: **[[monsters:wuthering-blob|Wuthering Blob]]**. The creature rolls its own Initiative, but it doesn't act until the next round. The wight can't take this action again until the start of its next turn.
+
+  A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the wight can't take this action again until one of the three dies. When the wight dies, any creature summoned in this way also dies.
 
 ---
