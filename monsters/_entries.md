@@ -1029,7 +1029,7 @@ size: Gargantuan
 type: Elemental (Titan)
 alignment: Chaotic Evil
 ac: 18
-hp: 205 (10d20 + 100)
+hp: 287 (14d20 + 140)
 speed: 80 ft., Fly 80 ft. (hover), Swim 80 ft.
 str: 30
 dex: 11
@@ -1085,9 +1085,9 @@ charged_actions:
 
   *Strength Saving Throw (start of the wight's next turn or Initiative when the action was taken):* DC 26, each creature in a Cylinder's path. *Failure:* 42 (12d6) Bludgeoning damage, and the target is pulled straight toward the center of the Cylinder, ending in an unoccupied space as close to the center as possible. Then, the target is moved along the Cylinder's path, remaining in the same relative space in the Cylinder until the Cylinder stops moving or the target can no longer be moved. *Success:* Half damage only. A creature in the area of more than one Cylinder is affected only once.
 - charged_action_3: Typhoon (1/Day) (Awakened Stage 2 only)
-  description: The wight gains a number of Temporary Hit Points equal to 50 times the number of player characters in the current combat. These Temporary Hit Points last until the start of the wight's next turn or Initiative when the action was taken. If the wight runs out of these Temporary Hit Points, this action is interrupted. *Interrupt:* The wight has the Paralyzed condition until the start of the turn 1 round from when the interruption occurred (or 6 seconds), ignoring the wight's Immunity to the Paralyzed condition.
+  description: The wight gains a number of Temporary Hit Points equal to 60 times the number of player characters in the current combat. These Temporary Hit Points last until the start of the wight's next turn or Initiative when the action was taken. If the wight runs out of these Temporary Hit Points, this action is interrupted. *Interrupt:* The wight has the Paralyzed condition until the start of the turn 1 round from when the interruption occurred (or 6 seconds), ignoring the wight's Immunity to the Paralyzed condition.
 
-  *Strength Saving Throw (start of the wight's next turn):* DC 26, each creature in a 1500-foot Emanation originating from the wight. *Failure:* 104 (16d12) Bludgeoning damage, and the target is moved up to 300 feet in any direction. *Success:* Half damage, and the target is moved up to 150 feet in any direction.
+  *Strength Saving Throw (start of the wight's next turn):* DC 26, each creature in a 1500-foot Emanation originating from the wight. *Failure:* 260 (40d12) Bludgeoning damage, and the target is moved up to 500 feet in any direction. *Success:* Half damage, and the target is moved up to 250 feet in any direction.
 
 intro_legendary_actions: *Legendary Action Uses: 4. Immediately after another creature's turn, the wight can expend a use to take one of the following actions. The wight regains all expended uses at the start of each of its turns.*
 legendary_actions:
@@ -1098,10 +1098,10 @@ legendary_actions:
 - legendary_action_3: Hurricane
   description: The wight makes one Wrathful Storm attack.
 - legendary_action_4: Summon Condensation (Awakened Stage 1+ only)
-  description: The wight condenses a part of its body, causing a random creature to appear in an unoccupied space within 30 feet of it. To determine the creature that appears, roll 1d6. 1: **[[monsters:wuthering-drake|Wuthering Drake]]**, 2–3: **[[monsters:wuthering-serpent|Wuthering Serpent]]**, 4–6: **[[monsters:wuthering-blob|Wuthering Blob]]**. The creature rolls its own Initiative, but it doesn't act until the next round. The wight can't take this action again until the start of its next turn.
+  description: The wight condenses a part of its body, causing a random creature to appear in an unoccupied space within 30 feet of it. To determine the creature that appears, roll 1d6. 1: **[[monsters:wuthering-drake|Wuthering Drake]]**, 2–3: **[[monsters:wuthering-serpent|Wuthering Serpent]]**, 4–6: **[[monsters:wuthering-blob|Wuthering Blob]]**. The creature rolls its own Initiative, but it doesn't act until the next round. The wight can't take this action more than two times before the start of its next turn.
 
   The wight perceives through the creature's senses as well as its own, gaining the benefits of any special senses the creature has.
 
-  A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the wight can't take this action again until one of the three dies. When the wight dies, any creature summoned in this way also dies.
+  A maximum of six creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the wight can't take this action again until one of the three dies. When the wight dies, any creature summoned in this way also dies.
 
 ---
