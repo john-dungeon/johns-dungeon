@@ -883,6 +883,146 @@ actions:
 
 ---
 
+name: Wuthering Blob
+id: wuthering-blob
+size: Large
+type: Elemental (Titan)
+alignment: Chaotic Evil
+ac: 14
+hp: 68 (8d10 + 24)
+speed: 30 ft., Swim 60 ft.
+str: 16
+dex: 9
+con: 16
+int: 7
+wis: 11
+cha: 8
+resistances: Fire, Lightning, Thunder
+immunities: Acid, Poison; Blinded, Charmed, Deafened, Exhaustion, Frightened, Grappled, Paralyzed, Poisoned, Prone, Restrained, Stunned, Unconscious
+senses: Darkvision 60 ft.
+languages: Primordial
+cr: 4
+settings: Erisia
+tags: Area[Emanation], Condition[Invisible], Damage[Acid], Debuff, Saving Throw[Dexterity]
+flavor: Once upon a time, like a sudden storm, the **Wuthering Wight** appeared and laid waste to the land and seas. As it continued to ravage, it grew stronger until it became an unstoppable force of nature. However, a certain young man refused to despair. He journeyed across the world in search of an answer to this cataclysm, desperate to find it before the wight reached his hometown, Squallhaven. He was fortunate enough to find the Shrine of Gluttony, which housed the [[items:chalice-of-abundance|Chalice of Abundance]], a mythical Artifact that could store and dispense an infinite amount of liquid. Then, alongside faithful companions he had made along the journey, the young man returned to Squallhaven in the nick of time. Just as the **Wuthering Wight** towered over the coast, ready to devour the seaside town, the young man vanquished and sealed the wight inside the [[items:chalice-of-abundance|Chalice of Abundance]]. Henceforth, tales of Perseus the Vanquisher would be sung in taverns all across the world. As for the wight, legends say that it still slumbers miles beneath the waters off the coast of Squallhaven, awaiting the day when its chalice prison tips over and spills an ancient apocalypse out into the world again.
+
+traits:
+- trait_1: Death Burst
+  description: The blob explodes when it dies. *Dexterity Saving Throw:* DC 13, each creature in a 10-foot Emanation originating from the blob. *Failure:* 17 (5d6) Acid damage. *Success:* Half damage.
+- trait_2: Freeze
+  description: If the blob takes Cold damage, its Speed decreases by 20 feet until the end of its next turn.
+- trait_3: Water Form
+  description: The blob can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so. In addition, the blob has the Invisible condition while fully immersed in water.
+- trait_4: Wight's Fragment
+  description: The blob is always under the effect of the *Dominate Monster* spell from the **[[monsters:wuthering-wight|Wuthering Wight]]**, ignoring the blob's Immunity to the Charmed condition. In addition, the blob perceives through the **[[monsters:wuthering-wight|Wuthering Wight's]]** senses as well as its own, gaining the benefits of any special senses the wight has.
+
+actions:
+- action_1: Slam
+  description: *Melee Attack Roll:* +5, reach 10 ft. *Hit:* 17 (4d6 + 3) Acid damage.
+- action_2: Spellcasting
+  description: The blob casts one of the following spells, requiring no Material components and using Constitution as the spellcasting ability (spell save DC 13):
+  
+**At Will:** *Acid Splash*, *Enlarge/Reduce* (no Concentration required; self only)
+
+**3/Day:** *Melf's Acid Arrow*
+
+---
+
+name: Wuthering Drake
+id: wuthering-drake
+size: Large
+type: Elemental (Titan)
+alignment: Chaotic Evil
+ac: 19
+hp: 225 (18d10 + 126)
+speed: 40 ft., Climb 40 ft., Swim 80 ft.
+str: 26
+dex: 14
+con: 24
+int: 7
+wis: 11
+cha: 8
+saves: Dex, Wis
+resistances: Fire, Lightning, Thunder
+immunities: Acid, Poison; Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Poisoned, Stunned, Unconscious
+senses: Blindsight 30 ft., Darkvision 120 ft.
+languages: Primordial
+cr: 12
+settings: Erisia
+tags: Area[Cone], Condition[Invisible], Damage[Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength]
+flavor: Once upon a time, like a sudden storm, the **Wuthering Wight** appeared and laid waste to the land and seas. As it continued to ravage, it grew stronger until it became an unstoppable force of nature. However, a certain young man refused to despair. He journeyed across the world in search of an answer to this cataclysm, desperate to find it before the wight reached his hometown, Squallhaven. He was fortunate enough to find the Shrine of Gluttony, which housed the [[items:chalice-of-abundance|Chalice of Abundance]], a mythical Artifact that could store and dispense an infinite amount of liquid. Then, alongside faithful companions he had made along the journey, the young man returned to Squallhaven in the nick of time. Just as the **Wuthering Wight** towered over the coast, ready to devour the seaside town, the young man vanquished and sealed the wight inside the [[items:chalice-of-abundance|Chalice of Abundance]]. Henceforth, tales of Perseus the Vanquisher would be sung in taverns all across the world. As for the wight, legends say that it still slumbers miles beneath the waters off the coast of Squallhaven, awaiting the day when its chalice prison tips over and spills an ancient apocalypse out into the world again.
+
+traits:
+- trait_1: Freeze
+  description: If the drake takes Cold damage, its Speed decreases by 20 feet until the end of its next turn.
+- trait_2: Water Form
+  description: The drake can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so. In addition, the drake has the Invisible condition while fully immersed in water.
+- trait_3: Wight's Fragment
+  description: The drake is always under the effect of the *Dominate Monster* spell from the **[[monsters:wuthering-wight|Wuthering Wight]]**, ignoring the drake's Immunity to the Charmed condition. In addition, the drake perceives through the **[[monsters:wuthering-wight|Wuthering Wight's]]** senses as well as its own, gaining the benefits of any special senses the wight has.
+
+actions:
+- action_1: Multiattack
+  description: The drake makes three Storm Rend attacks. It can replace one attack with a use of Spellcasting to cast *Thunderwave* (level 4 version).
+- action_2: Storm Rend
+  description: *Melee Attack Roll:* +12, reach 10 ft. *Hit:* 18 (3d6 + 8) Slashing damage plus 7 (2d6) Thunder damage.
+- action_3: Squall Breath (Recharge 5–6)
+  description: *Strength Saving Throw:* DC 19, each creature in a 60-foot Cone. *Failure:* 49 (14d6) Thunder damage, and the target is pushed 40 feet away. *Success:* Half damage only.
+- action_4: Spellcasting
+  description: The drake casts one of the following spells, requiring no Material components and using Constitution as the spellcasting ability (spell save DC 19):
+  
+**At Will:** *Enlarge/Reduce* (no Concentration required; self only), *Gust of Wind*, *Thunderwave* (level 4 version)
+
+**1/Day Each:** *Cloudkill*, *Stinking Cloud*
+
+---
+
+name: Wuthering Serpent
+id: wuthering-serpent
+size: Large
+type: Elemental (Titan)
+alignment: Chaotic Evil
+ac: 17
+hp: 133 (14d10 + 56)
+speed: 40 ft., Fly 40 ft. (hover), Swim 80 ft.
+str: 18
+dex: 17
+con: 19
+int: 7
+wis: 11
+cha: 8
+resistances: Fire, Lightning, Thunder
+immunities: Acid, Poison; Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Poisoned, Stunned, Unconscious
+senses: Darkvision 60 ft.
+languages: Primordial
+cr: 8
+settings: Erisia
+tags: Condition[Invisible], Damage[Lightning, Piercing], Debuff
+flavor: Once upon a time, like a sudden storm, the **Wuthering Wight** appeared and laid waste to the land and seas. As it continued to ravage, it grew stronger until it became an unstoppable force of nature. However, a certain young man refused to despair. He journeyed across the world in search of an answer to this cataclysm, desperate to find it before the wight reached his hometown, Squallhaven. He was fortunate enough to find the Shrine of Gluttony, which housed the [[items:chalice-of-abundance|Chalice of Abundance]], a mythical Artifact that could store and dispense an infinite amount of liquid. Then, alongside faithful companions he had made along the journey, the young man returned to Squallhaven in the nick of time. Just as the **Wuthering Wight** towered over the coast, ready to devour the seaside town, the young man vanquished and sealed the wight inside the [[items:chalice-of-abundance|Chalice of Abundance]]. Henceforth, tales of Perseus the Vanquisher would be sung in taverns all across the world. As for the wight, legends say that it still slumbers miles beneath the waters off the coast of Squallhaven, awaiting the day when its chalice prison tips over and spills an ancient apocalypse out into the world again.
+
+traits:
+- trait_1: Freeze
+  description: If the serpent takes Cold damage, its Speed decreases by 20 feet until the end of its next turn.
+- trait_2: Water Form
+  description: The serpent can enter an enemy's space and stop there. It can move through a space as narrow as 1 inch without expending extra movement to do so. In addition, the serpent has the Invisible condition while fully immersed in water.
+- trait_3: Wight's Fragment
+  description: The serpent is always under the effect of the *Dominate Monster* spell from the **[[monsters:wuthering-wight|Wuthering Wight]]**, ignoring the serpent's Immunity to the Charmed condition. In addition, the serpent perceives through the **[[monsters:wuthering-wight|Wuthering Wight's]]** senses as well as its own, gaining the benefits of any special senses the wight has.
+
+actions:
+- action_1: Multiattack
+  description: The serpent makes three attacks, using Bite or Thunderstrike in any combination. It can replace one attack with a use of Spellcasting to cast *Witch Bolt*.
+- action_2: Bite
+  description: *Melee Attack Roll:* +7, reach 10 ft. *Hit:* 7 (1d6 + 4) Piercing damage plus 14 (4d6) Lightning damage.
+- action_3: Thunderstrike
+  description: *Ranged Attack Roll:* +6, range 60 ft. *Hit:* 21 (6d6) Lightning damage.
+- action_4: Spellcasting
+  description: The serpent casts one of the following spells, requiring no Material components and using Constitution as the spellcasting ability (spell save DC 15):
+  
+**At Will:** *Enlarge/Reduce* (no Concentration required; self only), *Lesser Restoration*, *Shocking Grasp*, *Witch Bolt*
+
+**2/Day Each:** *Hold Person* (level 3 version), *Lightning Bolt* (level 4 version)
+
+---
+
 name: Wuthering Wight
 id: wuthering-wight
 size: Gargantuan
@@ -903,7 +1043,7 @@ senses: Truesight 150 ft.
 languages: Primordial
 cr: 25
 settings: Erisia
-tags: Area[Cone, Cube, Cylinder, Emanation], Buff, Condition[Deafened, Grappled, Paralyzed, Prone, Restrained], Damage[Acid, Bludgeoning, Cold, Lightning, Thunder], Debuff, Forced Movement, Obscured Area[Heavily Obscured], Revival, Saving Throw[Constitution, Dexterity, Strength], Summon, Temporary Hit Points, Tribute
+tags: Area[Cone, Cube, Cylinder, Emanation], Buff, Condition[Charmed, Deafened, Grappled, Paralyzed, Poisoned, Prone, Restrained], Damage[Acid, Bludgeoning, Cold, Lightning, Thunder], Debuff, Forced Movement, Obscured Area[Heavily Obscured], Revival, Saving Throw[Constitution, Dexterity, Strength], Summon, Temporary Hit Points, Tribute
 flavor: Once upon a time, like a sudden storm, the **Wuthering Wight** appeared and laid waste to the land and seas. As it continued to ravage, it grew stronger until it became an unstoppable force of nature. However, a certain young man refused to despair. He journeyed across the world in search of an answer to this cataclysm, desperate to find it before the wight reached his hometown, Squallhaven. He was fortunate enough to find the Shrine of Gluttony, which housed the [[items:chalice-of-abundance|Chalice of Abundance]], a mythical Artifact that could store and dispense an infinite amount of liquid. Then, alongside faithful companions he had made along the journey, the young man returned to Squallhaven in the nick of time. Just as the **Wuthering Wight** towered over the coast, ready to devour the seaside town, the young man vanquished and sealed the wight inside the [[items:chalice-of-abundance|Chalice of Abundance]]. Henceforth, tales of Perseus the Vanquisher would be sung in taverns all across the world. As for the wight, legends say that it still slumbers miles beneath the waters off the coast of Squallhaven, awaiting the day when its chalice prison tips over and spills an ancient apocalypse out into the world again.
 
 traits:
@@ -959,6 +1099,8 @@ legendary_actions:
   description: The wight makes one Wrathful Storm attack.
 - legendary_action_4: Summon Condensation (Awakened Stage 1+ only)
   description: The wight condenses a part of its body, causing a random creature to appear in an unoccupied space within 30 feet of it. To determine the creature that appears, roll 1d6. 1: **[[monsters:wuthering-drake|Wuthering Drake]]**, 2–3: **[[monsters:wuthering-serpent|Wuthering Serpent]]**, 4–6: **[[monsters:wuthering-blob|Wuthering Blob]]**. The creature rolls its own Initiative, but it doesn't act until the next round. The wight can't take this action again until the start of its next turn.
+
+  The wight perceives through the creature's senses as well as its own, gaining the benefits of any special senses the creature has.
 
   A maximum of three creatures summoned in this way can be active at a time; attempting to summon a fourth fails; the wight can't take this action again until one of the three dies. When the wight dies, any creature summoned in this way also dies.
 
