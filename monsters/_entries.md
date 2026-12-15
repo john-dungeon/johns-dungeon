@@ -244,7 +244,7 @@ saves: Con, Int, Wis
 skills: Medicine +14, Perception +10
 immunities: Fire, Necrotic, Poison; Charmed, Exhaustion, Frightened, Poisoned
 senses: Blindsight 120 ft., Darkvision 300 ft.
-languages: Understands Common but can't speak; telepathy 300 ft. (only with **[[monsters:greedy-bird|Greedy Birds]]**, **[[monsters:hungry-bird|Hungry Birds]]**, and **[[monsters:violent-bird|Violent Birds]]**)
+languages: Understands Common but can't speak; telepathy 120 ft.
 cr: 12
 settings: Jingyu City
 tags: Area[Cone, Cylinder, Emanation, Line], Condition[Blinded, Prone, Restrained, Stunned], Damage[Bludgeoning, Fire, Necrotic, Piercing, Slashing, Thunder], Debuff, Forced Movement, Saving Throw[Strength, Dexterity, Constitution], Summon, Teleportation, Tribute
