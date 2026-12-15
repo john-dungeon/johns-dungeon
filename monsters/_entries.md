@@ -252,7 +252,7 @@ flavor: The **Bird of Disaster**, also known as the "Beast that Defiles the Heav
 
 traits:
 - trait_1: Demonic Servant
-  description: The bird is in servitude to **[[monsters:kamsa|Kamsa the Hermit]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from **[[monsters:kamsa|Kamsa the Hermit]]**, ignoring the bird's Immunity to the Charmed condition.
+  description: The bird is treated as if it were always under the effect of the *Dominate Monster* spell from **[[monsters:kamsa|Kamsa the Hermit]]**, ignoring the bird's Immunity to the Charmed condition.
 - trait_2: Legendary Resistance (3/Day)
   description: If the bird fails a saving throw, it can choose to succeed instead.
 - trait_3: Magic Resistance
@@ -445,7 +445,7 @@ traits:
 - trait_1: Abduct
   description: The bird needn't spend extra movement to move a creature it is grappling.
 - trait_2: Demonic Servant
-  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+  description: The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
 
 actions:
 - action_1: Multiattack
@@ -601,7 +601,7 @@ flavor: The **[[monsters:bird-of-disaster|Bird of Disaster]]** is accompanied by
 
 traits:
 - trait_1: Demonic Servant
-  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+  description: The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
 - trait_2: Magic Resistance
   description: The bird has Advantage on saving throws against spells and other magical effects.
 - trait_3: Regeneration
@@ -869,7 +869,7 @@ flavor: The **[[monsters:bird-of-disaster|Bird of Disaster]]** is accompanied by
 
 traits:
 - trait_1: Demonic Servant
-  description: The bird is in servitude to the **[[monsters:bird-of-disaster|Bird of Disaster]]**. The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
+  description: The bird is treated as if it were always under the effect of the *Dominate Monster* spell from the **[[monsters:bird-of-disaster|Bird of Disaster]]**.
 - trait_2: Pack Tactics
   description: The bird has Advantage on an attack roll against a creature if at least one of the bird's allies is within 5 feet of the creature and the ally doesn't have the Incapacitated condition.
 
