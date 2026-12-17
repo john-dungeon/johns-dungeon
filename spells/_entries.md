@@ -1972,7 +1972,7 @@ material: a magnifying glass
 duration: Concentration
 concentration_max: 10 minutes
 settings: Erisia
-description: For the duration, you sense the presence of traps within 30 feet of yourself. A trap, for the purpose of this spell, includes any object or mechanism that was created to cause damage or other danger. Thus, the spell would sense the *Alarm* or *Glyph of Warding* spell or a mechanical pit trap, but it wouldn't reveal a natural weakness in the floor, an unstable ceiling, or a hidden sinkhole.
+description: For the duration, you sense the presence of traps within 30 feet of yourself. A trap, for the purpose of this spell, includes any object or mechanism that was created to cause damage or other danger in response to a trigger. Thus, the spell would sense the *Alarm* or *Glyph of Warding* spell or a mechanical pit trap, but it wouldn't reveal a natural weakness in the floor, an unstable ceiling, or a hidden sinkhole.
 
 If you sense a trap with this spell, you can take the Magic action to see a faint outline around that trap until the end of the duration; you can see this outline through Total Cover, allowing you to see a hidden trap's exact location. When you see a trap in this way, you automatically know what kind of trap it is, but you don't receive any information about its mechanics and triggers. For example, you might see an arrow trap and be able to identify it as such, but you wouldn't know whether it is activated by a tripwire, a pressure plate, or something else.
 
