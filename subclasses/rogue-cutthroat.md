@@ -38,7 +38,7 @@ You can bolster your Sneak Attack with brutish tactics. The following effects ar
 
 A wounded target or another creature within 5 feet of it can take an action to make a Wisdom (Medicine) check (DC 8 plus your Dexterity modifier and Proficiency Bonus), staunching the wound and ending the effect on a success. The effect also ends if the target regains any Hit Points.
 
-***Menace (Cost: 2d6).*** The target and each creature of your choice within 10 feet of it must succeed on a Wisdom saving throw or have the Frightened condition until the start of your next turn. A Frightened target can't take Reactions while you're within its line of sight.
+***Menace (Cost: 2d6).*** The target and each creature of your choice within 10 feet of it must succeed on a Wisdom saving throw or have the Frightened condition until the end of your next turn. A Frightened target can't take Reactions while you're within its line of sight.
 
 ## Level 13: Underhanded Tactics
 You master the ability to exploit your opponents at their most vulnerable states. When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 1d6 damage with the attack for each requirement the target fulfills from the following:
