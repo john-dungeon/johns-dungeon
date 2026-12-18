@@ -16,7 +16,7 @@ outline:
 ---
 
 ## Level 3: Brutal Grit
-Your life experiences have taught you tenacity and tempered your will to survive by any means necessary. Your tenacity is represented by your Grit Dice, which fuel certain abilities you have from this subclass. The Number column of the Grit Dice table shows the number of these dice you have when you reach certain Rogue levels, and the Max Expenditure column shows the maximum number of dice you can spend at a time for any of your abilities.
+Your life experiences have taught you tenacity and tempered your will to survive by any means necessary. Your tenacity is represented by your Grit Dice, which fuel certain abilities you have from this subclass. The Grit Dice table shows the number of these dice you have and the maximum number of dice you can spend at a time for any of your abilities when you reach certain Rogue levels, shown in the Number and Max Expenditure columns, respectively.
 
 ### Grit Dice
 
