@@ -29,7 +29,7 @@ You gain two additional Grit Dice when you reach Rogue levels 5 (six dice total)
 ## Level 3: Close Quarters Combat
 You gain an additional way to use your Sneak Attack: you don't need Advantage on the attack roll to use your Sneak Attack against a creature if it is Grappled by you and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
 
-Immediately before or after you make an attack roll against a creature on your turn, you can use the Grapple or Shove option of your Unarmed Strike on that creature (no action required). In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save and escape DCs.
+When you take the Attack action on your turn, you can make one Unarmed Strike (no action required), using either the Grapple or Shove option for it. You can make this Unarmed Strike only once per turn. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.
 
 ## Level 9: Savage Strike
 You can bolster your Sneak Attack with brutish tactics. The following effects are now among your Cunning Strike options.
