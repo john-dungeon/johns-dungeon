@@ -18,7 +18,9 @@ outline:
 ## Level 3: Brutal Grit
 Your life experiences have taught you tenacity and tempered your will to survive by any means necessary. Your tenacity is represented by your Grit Dice, which fuel certain abilities you have from this subclass.
 
-***Grit Dice.*** Your Grit Dice are d6s, and you have a number of them equal to two times your Proficiency Bonus. Some of your abilities expend a Grit Die, as specified in the ability's description. You regain all expended Grit Dice when you finish a Short or Long Rest.
+***Grit Dice.*** You have four Grit Dice, which are d6s. Some of your abilities expend a Grit Die, as specified in the ability's description. You regain all expended Grit Dice when you finish a Short or Long Rest.
+
+You gain two additional Grit Dice when you reach Rogue levels 5 (six dice total), 9 (eight dice total), 13 (ten dice total), and 17 (twelve dice total).
 
 ***Sneak Attack.*** When you use your Sneak Attack, you can expend a number of Grit Dice up to your Proficiency Bonus and add them to that Sneak Attack's extra damage.
 
