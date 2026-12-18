@@ -29,11 +29,11 @@ Your life experiences have taught you tenacity and tempered your will to survive
 | 17 | 18 | 10 |
 {: .catalog }
 
-The maximum number of Grit Dice you can expend at a time for any of this subclass's abilities is shown in the Max Expenditure column of the table above. You regain all expended Grit Dice when you finish a Short or Long Rest.
+The following abilities expend Grit Dice. You regain all expended Grit Dice when you finish a Short or Long Rest.
 
 ***Sneak Attack.*** When you use your Sneak Attack, you can expend a number of Grit Dice and add them to that Sneak Attack's extra damage.
 
-***Cunning Strike.*** Beginning when you reach Rogue level 5, you can substitute your Sneak Attack dice with Grit Dice for the die costs of your Cunning Strike options. When you do so, expend a number of Grit Dice for the Cunning Strike option instead of forgoing an equal amount of Sneak Attack dice.
+***Cunning Strike.*** Beginning when you reach Rogue level 5, you can substitute your Sneak Attack dice with Grit Dice for the die costs of your Cunning Strike options. When you do so, expend a number of Grit Dice for the Cunning Strike option instead of forgoing an equal number of Sneak Attack dice.
 
 ## Level 3: Close Quarters Combat
 You gain an additional way to use your Sneak Attack: you don't need Advantage on the attack roll to use your Sneak Attack against a creature if it is Grappled by you and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
