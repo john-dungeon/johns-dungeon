@@ -41,7 +41,7 @@ A wounded target or another creature within 5 feet of it can take an action to m
 ***Menace (Cost: 2d6).*** The target and each creature of your choice within 10 feet of it must succeed on a Wisdom saving throw or have the Frightened condition until the start of your next turn. A Frightened target can't take Reactions while you're within its line of sight.
 
 ## Level 13: Underhanded Tactics
-You master the ability to exploit your opponents at their most vulnerable states. When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 1d6 damage with the attack for each requirement the target fulfills:
+You master the ability to exploit your opponents at their most vulnerable states. When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 1d6 damage with the attack for each requirement the target fulfills from the following:
 
 - **Disabled.** The target has the Blinded, Deafened, or Incapacitated condition.
 - **Hesitant.** The target has the Charmed or Frightened condition.
