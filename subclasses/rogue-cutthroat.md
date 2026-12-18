@@ -22,11 +22,12 @@ Your life experiences have taught you tenacity and tempered your will to survive
 
 | Rogue Level | Number | Max Expenditure |
 | :---: | :---: | :---: |
-| 3 | 6 | 4 |
-| 5 | 9 | 6 |
-| 9 | 12 | 8 |
-| 13 | 15 | 10 |
-| 17 | 18 | 12 |
+| 3 | 6 | 2 |
+| 5 | 9 | 4 |
+| 9 | 12 | 6 |
+| 13 | 15 | 8 |
+| 17 | 18 | 10 |
+{: .catalog }
 
 The maximum number of Grit Dice you can expend at a time for any of this subclass's abilities is shown in the Max Expenditure column of the table above. You regain all expended Grit Dice when you finish a Short or Long Rest.
 
