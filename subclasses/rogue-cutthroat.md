@@ -38,7 +38,7 @@ The following abilities expend Grit Dice. You regain all expended Grit Dice when
 ## Level 3: Close Quarters Combat
 You gain an additional way to use your Sneak Attack: you don't need Advantage on the attack roll to use your Sneak Attack against a creature if it is Grappled by you and you don't have Disadvantage on the attack roll. All the other rules for Sneak Attack still apply to you.
 
-When you take the Attack action on your turn, you can make one Unarmed Strike (no action required), using either the Grapple or Shove option for it. You can make this Unarmed Strike only once per turn. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.
+When you take the Attack action on your turn, you can make one extra Unarmed Strike as part of that Attack action, using either the Grapple or Shove option for it. You can make this extra Unarmed Strike only once per turn. In addition, when you use the Grapple or Shove option of your Unarmed Strike, you can use your Dexterity modifier instead of your Strength modifier to determine the save DC.
 
 ## Level 9: Savage Strike
 You can bolster your Sneak Attack with brutish tactics. The following effects are now among your Cunning Strike options.
@@ -50,12 +50,12 @@ A wounded target or another creature within 5 feet of it can take an action to m
 ***Menace (Cost: 2d6).*** The target and each creature of your choice within 10 feet of it must succeed on a Wisdom saving throw or have the Frightened condition until the end of your next turn. A Frightened target can't take Reactions while you're within its line of sight.
 
 ## Level 13: Underhanded Tactics
-You master the ability to exploit your opponents at their most vulnerable states. When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 1d6 damage with the attack for each requirement the target fulfills from the following:
+You master the ability to exploit your opponents at their most vulnerable states. When you hit a creature with an attack roll and use your Sneak Attack, you can deal an extra 1d6 damage with the attack for each requirement the target fulfills from among the following:
 
 - **Disabled.** The target has the Blinded, Deafened, or Incapacitated condition.
 - **Hesitant.** The target has the Charmed or Frightened condition.
 - **Pinned.** The target has the Grappled, Prone, or Restrained condition.
-- **Wounded.** The target is Bloodied.
+- **Wounded.** The target is Bloodied or affected by the Lacerate option of your Cunning Strike.
 
 The extra damage's type is the same as your Sneak Attack's damage type.
 
