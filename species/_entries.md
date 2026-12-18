@@ -1,5 +1,5 @@
 name: Dwarf
-id: dwarf-erisia
+id: dwarf-1
 description: Dwarves are the denizens of the earth, born and raised in the deep, dark underground. They are perfectly adapted to subterranean life, with superb night vision and the ability to sense things by the vibrations they make in the ground. Due to the wealth of resources found underground, dwarves have also developed a robust artisan culture and are known all across Erisia for their craftsmanship.
 
 Dwarves are short and stout, built for navigating small subterranean crevices. Among men and women alike, dwarves are muscular and often sport robust beards. They use their small size and great strength to bore tunnels through the earth by hand, mining it for its precious minerals and magical materials.
@@ -30,7 +30,7 @@ You can use this Bonus Action a number of times equal to your Proficiency Bonus,
 ---
 
 name: Troll
-id: troll-erisia
+id: troll-1
 description: Trolls are tribal folk who possess robust physiques and extreme regenerative abilities. Being more resilient than almost any other species, trolls have established homes in nearly every biome in Erisia, except for extremely hot environments like the Sea of Fire. In the past, hartens and trolls had a strained relationship, as hartens would indiscriminately attack trolls, mistaking them for monsters due to their immense stature, imposing appearances, and monstrous regeneration. However, since trolls are resilient and relatively patient, tensions eventually smoothed over. Nowadays, trolls are generally known for their work as wandering shamans in harten societies, using bizarre blood rites to tell and shift fortunes.
 
 Trolls are tall individuals, typically with lean builds rather than muscular ones. They typically have green skin tones, but also other cool colors such as blue or purple. At a glance, they might resemble orcs. However, their most distinguishing features are their giant tusks, which curve far out of their lower jaws like an elephant's tusks. To trolls, the longer one's tusks, the more noble the individual. Special care is given to these tusks, which are often also adorned with jewelry and painted designs.
