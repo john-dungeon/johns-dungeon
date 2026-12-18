@@ -16,13 +16,21 @@ outline:
 ---
 
 ## Level 3: Brutal Grit
-Your life experiences have taught you tenacity and tempered your will to survive by any means necessary. Your tenacity is represented by your Grit Dice, which fuel certain abilities you have from this subclass.
+Your life experiences have taught you tenacity and tempered your will to survive by any means necessary. Your tenacity is represented by your Grit Dice, which fuel certain abilities you have from this subclass. The Number column of the Grit Dice table shows the number of these dice you have when you reach certain Rogue levels, and the Max Expenditure column shows the maximum number of dice you can spend at a time for any of your abilities.
 
-***Grit Dice.*** You have four Grit Dice, which are d6s. Some of your abilities expend a Grit Die, as specified in the ability's description. You regain all expended Grit Dice when you finish a Short or Long Rest.
+### Grit Dice
 
-You gain two additional Grit Dice when you reach Rogue levels 5 (six dice total), 9 (eight dice total), 13 (ten dice total), and 17 (twelve dice total).
+| Rogue Level | Number | Max Expenditure |
+| :---: | :---: | :---: |
+| 3 | 6 | 4 |
+| 5 | 9 | 6 |
+| 9 | 12 | 8 |
+| 13 | 15 | 10 |
+| 17 | 18 | 12 |
 
-***Sneak Attack.*** When you use your Sneak Attack, you can expend a number of Grit Dice up to your Proficiency Bonus and add them to that Sneak Attack's extra damage.
+The maximum number of Grit Dice you can expend at a time for any of this subclass's abilities is shown in the Max Expenditure column of the table above. You regain all expended Grit Dice when you finish a Short or Long Rest.
+
+***Sneak Attack.*** When you use your Sneak Attack, you can expend a number of Grit Dice and add them to that Sneak Attack's extra damage.
 
 ***Cunning Strike.*** Beginning when you reach Rogue level 5, you can substitute your Sneak Attack dice with Grit Dice for the die costs of your Cunning Strike options. When you do so, expend a number of Grit Dice for the Cunning Strike option instead of forgoing an equal amount of Sneak Attack dice.
 
