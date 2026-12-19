@@ -16,7 +16,7 @@ traits:
   description: You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
 - trait_3: Six Arms
   description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
-- trait_4: Asura’s Ambition
+- trait_4: Asura's Ambition
   description: When you reach character level 3, you choose one of the following benefits, representing your ambition; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:
 
 **Conquest.** When you take the Attack action on your turn, you can make one extra attack or Unarmed Strike as part of that Attack action. You can use this benefit only once per turn.
@@ -24,6 +24,31 @@ traits:
 **Erudition.** As a Bonus Action, you can magically transmit knowledge to a willing creature you can see within 15 feet. That creature can add your Proficiency Bonus to the next D20 Test it makes within the next minute.
 
 **Sorcery.** As a Bonus Action, you can teleport to an unoccupied space you can see within 30 feet. When you do so, you can also leave a magical mist that fills a 10-foot-radius Sphere centered on the space you left. The Sphere is Heavily Obscured and lasts until the end of your next turn.
+
+---
+
+name: Automaton
+id: automaton-1
+description: Beneath Solachia, tucked away in the darkest corners of the city where not even devils roam, automatons labor to keep the unwaking city functioning. They have no say in their circumstances, though lacking wills of their own, most wouldn't have an opinion even if given the chance. Sometimes, however, an automaton gains an ego, whether through possession by a lost soul, the collective suffering of the city's denizens condensing into one, or some other cause.
+age: Up to about 10 years without maintenance on average; otherwise functionally immortal
+type: Construct, Humanoid
+size: Medium (about 5–8 feet tall), Small (about 3–4 feet tall)
+speed: 30 feet
+settings: Solachia
+tags: Bonus[Armor Class], Healing, Immunity[Poison, Poisoned], Special Sense[Darkvision]
+traits:
+- trait_1: Arcane Maintenance
+  description: You can be targeted with the *Mending* spell. When the spell is cast on you, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum healing of 1). You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+- trait_2: Construct Nature
+  description: You have Immunity to Poison damage and the Poisoned condition.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 60 feet.
+- trait_4: Integrated Protection
+  description: You gain a +1 bonus to your Armor Class. In addition, armor you have donned can't be removed against your will while you're alive.
+- trait_5: Sentry's Rest
+  description: You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.
+- trait_6: Tireless
+  description: You don't gain Exhaustion levels from dehydration, malnutrition, or suffocation.
 
 ---
 
