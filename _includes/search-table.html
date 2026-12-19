@@ -81,8 +81,13 @@
     {%- assign st_shown = st_cell -%}
     {%- if forloop.first -%}
       {%- capture st_name_note %}{% include table/note.html col=st_col note=st_note_raw %}{% endcapture -%}
+      {%- capture st_alt_raw %}{% include table/field.html packed=st_packed key="alt" %}{% endcapture -%}
+      {%- capture st_alt_text %}{% include table/list.html csv=st_alt_raw sep="/" %}{% endcapture -%}
       {%- assign st_entry_name = st_cell -%}
-      {%- assign st_shown = st_cell | append: st_name_note -%}
+      {%- if st_alt_text != "" -%}
+        {%- assign st_shown = st_shown | append: "/" | append: st_alt_text -%}
+      {%- endif -%}
+      {%- assign st_shown = st_shown | append: st_name_note -%}
       {%- assign st_entry_label = st_shown -%}
     {%- endif -%}
 
