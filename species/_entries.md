@@ -32,7 +32,7 @@ id: automaton-1
 description: Beneath Solachia, tucked away in the darkest corners of the city where not even devils roam, automatons labor to keep the unwaking city functioning. They have no say in their circumstances, though lacking wills of their own, most wouldn't have an opinion even if given the chance. Sometimes, however, an automaton gains an ego, whether through possession by a lost soul, the collective suffering of the city's denizens condensing into one, or some other cause.
 age: Up to about 10 years without maintenance on average; otherwise functionally immortal
 type: Construct, Humanoid
-size: Medium (about 5–8 feet tall), Small (about 3–4 feet tall)
+size: Medium (about 4–8 feet tall), Small (about 3–4 feet tall)
 speed: 30 feet
 settings: Solachia
 tags: Bonus[Armor Class], Healing, Immunity[Poison, Poisoned], Special Sense[Darkvision]
@@ -49,6 +49,35 @@ traits:
   description: You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 6 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.
 - trait_6: Tireless
   description: You don't gain Exhaustion levels from dehydration, malnutrition, or suffocation.
+
+---
+
+name: Centaur
+id: centaur-1
+description: Being half-man, half-horse, centaurs are fleet-footed individuals who rule the Bronzen Prairie and other flatlands across Erisia. The centaurs of the Bronzen Prairie typically belong to one of two tribes: the Kerantes or the Pyrikai. The former is a tribe of nomadic hunter-gatherers who live in concord with nature and its spirits, seldom interacting with settled civilizations. The latter is a raider tribe made up of powerful warriors who live by pillaging villages, robbing caravans, and holding hostages for ransom. Erisians' perception of centaurs is often soured as a consequence of this one tribe's way of life.
+
+Centaurs resemble muscular elves in their upper bodies, while their lower bodies resemble the full bodies of horses. This means that they sport a total of six limbs: two arms and four legs. They are usually smaller than the average horse, though they can run just as fast and are just as sturdy as their bestial lookalikes.
+
+### Trivia: Tempest Trials
+
+A culture shared by all centaurs, regardless of their tribe, is their immense respect for speed. The faster an individual can run, the greater their prestige. Many centaur ceremonies, such as chieftain succession rituals, revolve around racing through the Bronzen Prairies at lightning pace. Common conflicts are also resolved with racing. Unlike other civilizations, which might resolve grudges with duels, centaurs will challenge others in Tempest Trials, in which two individuals race each other to prove a point. These contests often become public spectacles, and the winner of the race not only wins the argument but also gains respect in the eyes of their fellow tribesmen.
+age: Up to about 80 years on average
+type: Fey, Humanoid
+size: Medium (about 6–8 feet tall)
+speed: 40 feet
+settings: Erisia
+tags: Buff, Condition[Prone], Damage[Bludgeoning], Forced Movement, Proficiency[Skill], Saving Throw[Strength]
+traits:
+- trait_1: Charge Attack
+  description: If you move at least 10 feet in a straight line toward a target immediately before hitting it with a melee attack roll as part of the Attack action, you can force the target to make a Strength saving throw (DC 8 plus your Strength modifier and Proficiency Bonus), provided the target is no more than one size larger than you. On a failed save, the target is either pushed up to 10 feet away from you or has the Prone condition (your choice). You can use this benefit only once per turn.
+- trait_2: Equine Build
+  description: Due to your unusual body shape, you can only wear clothing and armor fitted for creatures with your body shape, but you can still wield weapons and manipulate objects normally. In addition, while you're climbing, each foot of movement costs 4 extra feet (9 extra feet in Difficult Terrain) instead of the normal amount.
+
+You have Advantage on any ability check you make to end the Grappled condition, and you don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller. You also count as one size larger when determining your carrying capacity and for the purpose of mounting other creatures and acting as a mount. When another creature mounts you, you act as an independent mount.
+- trait_3: Hooves
+  description: You have hooves, which you can use to make Unarmed Strikes. When you use your Unarmed Strike and take the Damage option with your hooves, you deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of dealing the normal damage for your Unarmed Strike.
+- trait_4: Natural Prowess
+  description: You gain proficiency in one of the following skills of your choice: Acrobatics, Animal Handling, Athletics, or Survival.
 
 ---
 
