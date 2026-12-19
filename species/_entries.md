@@ -1,3 +1,32 @@
+name: Asura
+id: asura-1
+description: Asuras are the celestial goliaths of Chayu. They carry themselves with the regal, imposing presence of the demigods spoken of in human myths, and with towering physiques, brightly colored skin, and six arms, they hardly need to do anything to reinforce those legends.
+
+Asuras tend to be ambitious individuals, and that ambition takes many forms. Sometimes, it manifests violently, turning them into conquerors. Other times, it turns inward, making them deeply philosophical artists and scholars. Still others chase mastery of the mystical arts, bending the world to their will through sorcery.
+age: Up to about 2,000 years on average
+type: Celestial, Humanoid
+size: Medium (about 6–8 feet tall)
+speed: 35 feet
+settings: Chayu
+tags: Area[Sphere], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
+traits:
+- trait_1: Celestial Resilience
+  description: You have Resistance to Radiant damage. You also have Advantage on saving throws you make to avoid or end the Charmed condition.
+- trait_2: Powerful Build
+  description: You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
+- trait_3: Six Arms
+  description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
+- trait_4: Asura’s Ambition
+  description: When you reach character level 3, you choose one of the following benefits, representing your ambition; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:
+
+**Conquest.** When you take the Attack action on your turn, you can make one extra attack or Unarmed Strike as part of that Attack action. You can use this benefit only once per turn.
+
+**Erudition.** As a Bonus Action, you can magically transmit knowledge to a willing creature you can see within 15 feet. That creature can add your Proficiency Bonus to the next D20 Test it makes within the next minute.
+
+**Sorcery.** As a Bonus Action, you can teleport to an unoccupied space you can see within 30 feet. When you do so, you can also leave a magical mist that fills a 10-foot-radius Sphere centered on the space you left. The Sphere is Heavily Obscured and lasts until the end of your next turn.
+
+---
+
 name: Dwarf
 id: dwarf-1
 description: Dwarves are the denizens of the earth, born and raised in the deep, dark underground. They are perfectly adapted to subterranean life, with superb night vision and the ability to sense things by the vibrations they make in the ground. Due to the wealth of resources found underground, dwarves have also developed a robust artisan culture and are known all across Erisia for their craftsmanship.
