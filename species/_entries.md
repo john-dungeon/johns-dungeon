@@ -261,11 +261,77 @@ traits:
 
   You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 - trait_4: Transformation Magic
-  description: As a Bonus Action, you can shape-shift to change your size to Medium. This transformation doesn't change your weight, and the Giant's Strength and Large Build traits don't function for its duration. Your transformation ends if you have the Incapacitated condition or die, or if you end it as a Bonus Action, provided you're in a big enough space.
+  description: As a Bonus Action, you can shape-shift to change your size to Medium. This transformation doesn't change your weight, and your Giant's Strength and Large Build traits don't function for its duration. Your transformation ends if you have the Incapacitated condition or die, or if you end it as a Bonus Action, provided you're in a big enough space.
   
   Whenever you finish a Short or Long Rest, you can touch a number of Large or smaller objects up to your Proficiency Bonus, inscribing a rune on each one. To be eligible, an object must be a weapon, a suit of armor, a Shield, a piece of jewelry, or something else you can wear or hold in a hand. Your rune remains on an object until you finish a Short or Long Rest.
 
   When you shape-shift with this trait, each object inscribed with a rune changes size to match yours; you can wield or manipulate an affected object as normal. This doesn't change an affected object's weight. A piece of ammunition used to make a ranged attack roll with an affected weapon temporarily changes size to match the weapon's. The ammunition returns to normal size immediately after it hits or misses a target. When your transformation ends, each affected object returns to its normal size, provided it's in a big enough space.
+
+---
+
+name: Dragonkin
+id: dragonkin-1
+description: Dragonkin, as their name suggests, are the humanoid descendants of Erisia's mighty elemental dragons. Like their ancestors, they are naturally powerful, wielding authority over the elements and an imposing presence befitting their heritage. Their extraordinary longevity also enables them to learn and master a wide range of skills and magicks throughout their lives. Recognizing this threat, the Demon Lord made an effort to wipe out all dragonkin, leaving only a few in the world.
+
+Pure dragonkin resemble miniature bipedal dragons, characterized by colorful scales, thick-boned horns, reptilian eyes, a powerful tail, and a pair of membranous wings on their backs. However, since the Demon Lord's purge, it has become far more common to see half-dragonkin than pure-blooded ones, though it's still rare to see either. Half-dragonkin possess horns, scales, and other features similar to those of their pure-blooded counterparts, but have human-like faces and more fleshy skin, rather than reptilian faces and scaly skin.
+
+### Trivia: Founder of Modern Magic
+
+Dragonkin have an innate affinity for magic and possess a great library of experience due to their extraordinary longevity, so it's only natural that one of their kind would eventually invent magic studies. The modern magic system was founded thousands of years ago by Managoras, a half-dragonkin and Erisia's first mage scholar. Prior magic had been based on folk rituals and pure instinct, and was generally treated as esotericism. However, Managoras learned many arcane secrets over the years and revolutionized magic by systematically compiling her knowledge into a field of study. She would then erect the Tower of Arcana, where she would teach magic to others for centuries before her passing.
+age: Up to about 800 years on average
+type: Dragon, Humanoid
+size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
+speed: 30 feet, Fly equal to your Speed
+settings: Erisia
+tags: Area[Cone, Line], Condition[Blinded, Frightened, Prone], Damage[Acid, Cold, Fire, Psychic, Radiant, Thunder], Debuff, Forced Movement, Resistance[Acid, Cold, Fire, Psychic, Radiant, Thunder], Saving Throw[Dexterity], Shape-Shifter, Special Sense[Darkvision], Special Speed[Fly]
+traits:
+- trait_1: Draconic Lineage
+  description: You are part of a lineage of elemental dragons. Choose a lineage from the Draconic Lineages table. Your choice affects your Breath Weapon and Damage Resistance traits as well as your appearance.
+
+### Draconic Lineages
+
+| Lineage | Damage Type | Breath Weapon Effect |
+| :--- | :--- | :--- |
+| Earth Dragon | Acid | The creature has the Prone condition. |
+| Fire Dragon | Fire | The creature takes an extra 1d10 Fire damage. |
+| Light Dragon | Radiant | The creature has the Blinded condition until the start of your next turn. |
+| Shadow Dragon | Psychic | The creature drops whatever it is holding and has the Frightened condition until the start of your next turn. |
+| Water Dragon | Cold | The creature's Speed is reduced by 30 feet until the start of your next turn. |
+| Wind Dragon | Thunder | The creature is pushed up to 15 feet away. |
+{: .catalog }
+- trait_2: Breath Weapon
+  description: When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of a certain type and suffers an additional effect, both determined by your Draconic Lineage trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).
+
+  You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+- trait_2: Damage Resistance
+  description: You have Resistance to the damage type determined by your Draconic Lineage trait.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 60 feet.
+- trait_4: Flight
+  description: When you reach character level 5, your wings become strong enough to lift you off the ground. You have a Fly Speed equal to your Speed. You can't use this Fly Speed if you're wearing Medium or Heavy armor.
+- trait_5: Visage
+  description: As a Magic action, you can shape-shift into a Humanoid form called your visage, or back to your true form. Your visage has a specific appearance that you choose when you select this species, including your coloration, height and weight, hair length, and sex. While transformed, your Flight trait doesn't function. Transforming with this trait doesn't change your clothing, equipment, or game statistics.
+
+---
+
+name: Dragonkin
+id: dragonkin-1
+description: Dragonkin, as their name suggests, are the humanoid descendants of Erisia's mighty elemental dragons. Like their ancestors, they are naturally powerful, wielding authority over the elements and an imposing presence befitting their heritage. Their extraordinary longevity also enables them to learn and master a wide range of skills and magicks throughout their lives. Recognizing this threat, the Demon Lord made an effort to wipe out all dragonkin, leaving only a few in the world.
+
+Pure dragonkin resemble miniature bipedal dragons, characterized by colorful scales, thick-boned horns, reptilian eyes, a powerful tail, and a pair of membranous wings on their backs. However, since the Demon Lord's purge, it has become far more common to see half-dragonkin than pure-blooded ones, though it's still rare to see either. Half-dragonkin possess horns, scales, and other features similar to those of their pure-blooded counterparts, but have human-like faces and more fleshy skin, rather than reptilian faces and scaly skin.
+
+### Trivia: Founder of Modern Magic
+
+Dragonkin have an innate affinity for magic and possess a great library of experience due to their extraordinary longevity, so it's only natural that one of their kind would eventually invent magic studies. The modern magic system was founded thousands of years ago by Managoras, a half-dragonkin and Erisia's first mage scholar. Prior magic had been based on folk rituals and pure instinct, and was generally treated as esotericism. However, Managoras learned many arcane secrets over the years and revolutionized magic by systematically compiling her knowledge into a field of study. She would then erect the Tower of Arcana, where she would teach magic to others for centuries before her passing.
+age: Up to about 800 years on average
+type: Dragon, Humanoid
+size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
+speed: 30 feet, Fly equal to your Speed
+settings: Erisia
+tags: Text
+traits:
+- trait_1: Text
+  description: Text
 
 ---
 
