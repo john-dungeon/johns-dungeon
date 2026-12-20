@@ -84,6 +84,7 @@
       {%- capture st_alt_raw %}{% include table/field.html packed=st_packed key="alt" %}{% endcapture -%}
       {%- capture st_alt_text %}{% include table/list.html csv=st_alt_raw sep="/" %}{% endcapture -%}
       {%- assign st_entry_name = st_cell -%}
+      {%- assign st_entry_title = st_cell | append: st_name_note -%}
       {%- if st_alt_text != "" -%}
         {%- assign st_shown = st_shown | append: "/" | append: st_alt_text -%}
       {%- endif -%}
@@ -100,7 +101,7 @@
 
   {%- capture st_entry_slug %}{% include table/anchor.html packed=st_packed name=st_entry_name %}{% endcapture -%}
   {%- capture st_row_html -%}
-  <tr class="st-row" id="{{ st_entry_slug }}" tabindex="0" data-tag-names="{{ st_tags_csv | escape }}"{{ st_row_attrs }}>
+  <tr class="st-row" id="{{ st_entry_slug }}" tabindex="0" data-tag-names="{{ st_tags_csv | escape }}" data-title="{{ st_entry_title | escape }}"{{ st_row_attrs }}>
     <td><span class="st-name">{{ st_entry_label | escape }}</span>{{ st_marker_html }}</td>
     {{ st_row_cells }}
   </tr>
