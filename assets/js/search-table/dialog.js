@@ -40,7 +40,7 @@ export function createDialog(root, tagCol) {
   return function openItem(row) {
     const source = root.querySelector(`.st-details [data-for="${row.id}"]`);
 
-    title.textContent = row.querySelector('.st-name').textContent;
+    title.textContent = row.dataset.title;
     dialog.setAttribute('aria-label', title.textContent);
 
     tagLine.textContent = '';
