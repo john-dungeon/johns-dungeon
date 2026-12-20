@@ -261,9 +261,11 @@ traits:
 
   You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 - trait_4: Transformation Magic
-  description: As a Bonus Action, you can shape-shift to change your size to Medium. This transformation doesn't change your weight, and the Giant's Strength and Large Build traits don't function for its duration. If you're in a big enough space, your transformation ends if you have the Incapacitated condition or die, or if you end it as a Bonus Action.
+  description: As a Bonus Action, you can shape-shift to change your size to Medium. This transformation doesn't change your weight, and the Giant's Strength and Large Build traits don't function for its duration. Your transformation ends if you have the Incapacitated condition or die, or if you end it as a Bonus Action, provided you're in a big enough space.
+  
+  Whenever you finish a Short or Long Rest, you can touch a number of Large or smaller objects up to your Proficiency Bonus, inscribing a rune on each one. To be eligible, an object must be a weapon, a suit of armor, a Shield, a piece of jewelry, or something else you can wear or hold in a hand. Your rune remains on an object until you finish a Short or Long Rest.
 
-  When you shape-shift or as a Bonus Action, you can change the size of any Large or smaller object that you're wearing or carrying to match your size. This change doesn't change the affected objects' weights, and you can wield or manipulate the object as normal. An affected object returns to normal size if you drop it or take a Bonus Action to do so. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target. An affected object returns to its normal size only if it's in a big enough space.
+  When you shape-shift with this trait, each object inscribed with a rune changes size to match yours; you can wield or manipulate an affected object as normal. This doesn't change an affected object's weight. A piece of ammunition used to make a ranged attack roll with an affected weapon temporarily changes size to match the weapon's. The ammunition returns to normal size immediately after it hits or misses a target. When your transformation ends, each affected object returns to its normal size, provided it's in a big enough space.
 
 ---
 
