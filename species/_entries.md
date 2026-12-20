@@ -10,20 +10,20 @@ speed: 35 feet
 settings: Chayu
 tags: Area[Sphere], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
 traits:
-- trait_1: Celestial Resilience
-  description: You have Resistance to Radiant damage. You also have Advantage on saving throws you make to avoid or end the Charmed condition.
-- trait_2: Powerful Build
-  description: You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
-- trait_3: Six Arms
-  description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
-- trait_4: Asura's Ambition
+- trait_1: Asura's Ambition
   description: When you reach character level 3, you choose one of the following benefits, representing your ambition; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:
 
-**Conquest.** When you take the Attack action on your turn, you can make one extra attack or Unarmed Strike as part of that Attack action. You can use this benefit only once per turn.
+  **Conquest.** When you take the Attack action on your turn, you can make one extra attack or Unarmed Strike as part of that Attack action. You can use this benefit only once per turn.
 
-**Erudition.** As a Bonus Action, you can magically transmit knowledge to a willing creature you can see within 15 feet. That creature can add your Proficiency Bonus to the next D20 Test it makes within the next minute.
+  **Erudition.** As a Bonus Action, you can magically transmit knowledge to a willing creature you can see within 15 feet. That creature can add your Proficiency Bonus to the next D20 Test it makes within the next minute.
 
-**Sorcery.** As a Bonus Action, you can teleport to an unoccupied space you can see within 30 feet. When you do so, you can also leave a magical mist that fills a 10-foot-radius Sphere centered on the space you left. The Sphere is Heavily Obscured and lasts until the end of your next turn.
+  **Sorcery.** As a Bonus Action, you can teleport to an unoccupied space you can see within 30 feet. When you do so, you can also leave a magical mist that fills a 10-foot-radius Sphere centered on the space you left. The Sphere is Heavily Obscured and lasts until the end of your next turn.
+- trait_2: Celestial Resilience
+  description: You have Resistance to Radiant damage. You also have Advantage on saving throws you make to avoid or end the Charmed condition.
+- trait_3: Powerful Build
+  description: You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
+- trait_4: Six Arms
+  description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
 
 ---
 
@@ -66,14 +66,14 @@ type: Fey, Humanoid
 size: Medium (about 6–8 feet tall)
 speed: 40 feet
 settings: Erisia
-tags: Buff, Condition[Prone], Damage[Bludgeoning], Forced Movement, Proficiency[Skill], Saving Throw[Strength]
+tags: Buff, Condition[Prone], Damage[Bludgeoning], Debuff, Forced Movement, Proficiency[Skill], Saving Throw[Strength]
 traits:
 - trait_1: Charge Attack
   description: If you move at least 10 feet in a straight line toward a target immediately before hitting it with a melee attack roll as part of the Attack action, you can force the target to make a Strength saving throw (DC 8 plus your Strength modifier and Proficiency Bonus), provided the target is no more than one size larger than you. On a failed save, the target is either pushed up to 10 feet away from you or has the Prone condition (your choice). You can use this benefit only once per turn.
 - trait_2: Equine Build
   description: Due to your unusual body shape, you can only wear clothing and armor fitted for creatures with your body shape, but you can still wield weapons and manipulate objects normally. In addition, while you're climbing, each foot of movement costs 4 extra feet (9 extra feet in Difficult Terrain) instead of the normal amount.
 
-You have Advantage on any ability check you make to end the Grappled condition, and you don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller. You also count as one size larger when determining your carrying capacity and for the purpose of mounting other creatures and acting as a mount. When another creature mounts you, you act as an independent mount.
+  You have Advantage on any ability check you make to end the Grappled condition, and you don't have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller. You also count as one size larger when determining your carrying capacity and for the purpose of mounting other creatures and acting as a mount. When another creature mounts you, you act as an independent mount.
 - trait_3: Hooves
   description: You have hooves, which you can use to make Unarmed Strikes. When you use your Unarmed Strike and take the Damage option with your hooves, you deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of dealing the normal damage for your Unarmed Strike.
 - trait_4: Natural Prowess
@@ -106,9 +106,151 @@ traits:
 - trait_4: Earth Boring
   description: As a Bonus Action, you can bolster yourself with the power to bore through earth for 10 minutes. For the duration, you gain Tremorsense with a range of 60 feet and a Burrow Speed equal to half your Speed. When you burrow, you leave a 5-foot-diameter tunnel in your wake. In addition, you can burrow through solid rock, though only at a rate of 5 feet per minute.
 
-You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+  You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 - trait_5: Powerful Build
   description: You have Advantage on any ability check you make to end the Grappled condition. You also count as one size larger when determining your carrying capacity.
+
+---
+
+name: Elf
+id: elf-1
+description: Elves are the aloof and lofty people of the forests and the stars, being born blessed with longevity and a natural affinity for magic. Many elves live in Eldarya, the Elder Woods, where they share homes among the treetops with animals and nature spirits, with whom they live in harmony. As a result of this lifestyle, elves have garnered a strange reputation in Erisia as “tree-huggers”, or so dwarven adventurers say.
+
+According to legends, the primeval elves were not inherently magical beings. Instead, they used spirit magic and were the first spirit contractors, entering pacts with nature spirits and harnessing their powers at an age predating even the Imperial Era. As the relationship between spirits and elves deepened, elves became more intertwined with magic, eventually even passing on their patron spirits' powers to their children. In the current era, light elves inherently wield the might of the Sun and dark elves the power of the Moon. However, elven mages will still often seek a contract with a spirit in pursuit of greater magical power.
+
+Elves are lean, lack body hair, and possess long, pointed ears. They possess conventionally beautiful appearances, having ethereal faces and delicate features. Light elves have light, warmer skin tones, ranging from peach to bronze in color. Meanwhile, dark elves have darker, cooler skin tones, ranging from browns to dark blues and purples.
+
+### Trivia: Nature Spirits
+
+Nature spirits are avatars of physical aspects of the world, such as lakes, mountains, and forests. A nature spirit manifests when nature roots itself in the world and grows an ego. They channel magical energy from their surroundings, growing stronger as they consolidate their identities and root themselves deeper into their fixture in the world. Nature spirits die only when their physical aspects cease to be. Elves, having formed strong symbiotic relationships with nature spirits over generations, are keen on protecting nature from outsiders in an effort to preserve their spirit allies.
+age: Up to about 320 years on average
+type: Humanoid
+size: Medium (about 4–7 feet tall), Small (about 2–4 feet tall)
+speed: 30 feet
+settings: Erisia
+tags: Bonus[Damage], Buff, Damage[Force, Psychic, Radiant], Debuff, Forced Movement, Light[Bright Light, Dim Light], Proficiency[Skill], Resistance[Psychic, Radiant], Special Sense[Darkvision], Spellcaster, Temporary Hit Points
+traits:
+- trait_1: Elven Lineage
+  description: You are part of a lineage that is embraced by nature spirits. Choose a lineage from the Elven Lineages table. You gain the level 1 benefit of that lineage. Your choice also affects your Channel Spirits and Darkvision traits as well as your appearance.
+
+  When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.
+
+  Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select the lineage).
+
+### Elven Lineages
+
+| Lineage | Level 1 | Level 3 | Level 5 |
+| :--- | :--- | :--- | :--- |
+| Dark Elf | You have Resistance to Psychic damage. You also know the *Dancing Lights* cantrip. | *Faerie Fire* | *Invisibility* |
+| Light Elf | You have Resistance to Radiant damage. You also know the *Light* cantrip. | *Guiding Bolt* | *Misty Step* |
+{: .catalog }
+- trait_2: Channel Spirits
+  description: As a Bonus Action, you can channel spiritual power, taking on a spirit form determined by your Elven Lineage trait. The form lasts for 1 minute or until you end it (no action required). Once you use this trait, you can't use it again until you finish a Long Rest.
+
+  Once on each of your turns before the form ends, you can deal extra damage to one target when you deal damage to it with an attack or a spell. The extra damage equals your Proficiency Bonus, and the extra damage's type is either Psychic (if you selected the Dark Elf lineage) or Radiant (if you selected the Light Elf lineage).
+
+  **Lunar Spirit (Dark Elf).** Your body darkens and illuminates with a misty veil of sparkling lights, resembling a clear night sky. For the duration, you shed Dim Light in a 10-foot radius, and you can move through creatures as if they were Difficult Terrain, but you take 1d10 Force damage and are moved to the nearest unoccupied space if you end your turn inside a creature. In addition, at the end of each of your turns for the duration, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.
+
+  **Solar Spirit (Light Elf).** Your body glows brightly with a mantle of searing radiance, resembling blistering sunlight. For the duration, you shed Bright Light in a 10-foot radius and Dim Light for an additional 10 feet, and creatures within 10 feet of you can't benefit from the Invisible condition. In addition, at the end of each of your turns for that duration, each creature within 10 feet of you of your choice takes Radiant damage equal to your Proficiency Bonus.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 60 feet (if you selected the Light Elf lineage) or 120 feet (if you selected the Dark Elf lineage).
+- trait_4: Keen Senses
+  description: You have proficiency in the Insight, Perception, or Survival skill.
+
+---
+
+name: Ettin
+id: ettin-1
+description: By nature of being giants, ettins tower over most common folk. However, despite their immense statures, ettins are seldom seen. They use their signature transformation magic to shrink themselves to an unassuming size, which allows them to blend into harten societies and avoid the wary eyes of their diminutive peers. Many people live their entire lives not knowing that their neighbor is an ettin.
+
+It is said that in the Imperial Era, ettins were the pillars of the empire. They served as the grand emperor's advisors and high mages, using their boundless wisdom and powerful magic to maintain the emperor's reign. However, since the fall of the empire, ettin mages have become a rare sight, with their magic disappearing with that era.
+
+Ettins have similar appearances to hartens, except they are multiple times their size, often reaching heights of about 15 feet. Nowadays, ettins spend most of their time shrunken to the size of a harten, blending into harten civilizations and living peaceful lives among the unknowing masses.
+
+### Trivia: Emperor's Decree
+
+There are several theories from the Tower of Arcana about the true reason for the disappearance of ettin magic. One such theory stems from their discoveries in ancient magic, namely a spell called *[[spells:spell-pact|Spell Pact]]*, which magically binds the very life forces of its contractors to a spellbound contract. The tower's wizards theorize that there might have existed a pact between the Grand Emperor and his court mages, which could have led to the sudden vanishment of ettin magic when the empire fell, whether directly or indirectly.
+age: Up to about 240 years on average
+type: Giant, Humanoid
+size: Large (about 9–16 feet tall)
+speed: 35 feet
+settings: Erisia
+tags: Bonus[Damage], Buff, Debuff, Forced Movement, Saving Throw[Strength], Shape-Shifter
+traits:
+- trait_1: Giant's Strength
+  description: You have Advantage on Strength checks and Strength saving throws. In addition, once on each of your turns, you can deal extra damage to a target when you hit it with a Melee weapon or an Unarmed Strike. The extra damage equals your Proficiency Bonus, and the extra damage's type is the same as the weapon's or Unarmed Strike's type.
+- trait_2: Large Build
+  description: Due to your size, you can only wear clothing and armor fitted for creatures of your size. You can wield weapons and manipulate objects that are made for creatures of a smaller size than you, but you have Disadvantage on any attack rolls and ability checks you make with them.
+- trait_3: Mighty Hurl
+  description: When you take the Attack action on your turn, you can replace one of your attacks with hurling a creature. Choose a creature within your reach that is at least one size smaller than you. That creature must succeed on a Strength saving throw (DC 8 plus your Strength modifier and Proficiency Bonus) or be moved to an unoccupied space of your choice within a certain distance of you. The distance equals five times your Strength modifier (minimum of 10 feet).
+
+  You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+- trait_4: Transformation Magic
+  description: As a Bonus Action, you can shape-shift to change your size to Medium. This transformation doesn't change your weight, and the Giant's Strength and Large Build traits don't function for its duration. If you're in a big enough space, your transformation ends if you have the Incapacitated condition or die, or if you end it as a Bonus Action.
+
+  When you shape-shift or as a Bonus Action, you can change the size of any Large or smaller object that you're wearing or carrying to match your size. This change doesn't change the affected objects' weights, and you can wield or manipulate the object as normal. An affected object returns to normal size if you drop it or take a Bonus Action to do so. A thrown weapon or piece of ammunition returns to normal size immediately after it hits or misses a target. An affected object returns to its normal size only if it's in a big enough space.
+
+---
+
+name: Orc
+id: orc-1
+description: Orcs make up the majority of the Demonic Empire's citizens, serving as its primary military force. They were originally part of a nomadic Ghor Haruk empire that roamed the world on wyvern-back, led by Ghoran Khan. However, when the Demon Lord invoked a Kai Khorigan and handily defeated Ghoran Khan, nearly the entirety of the khan's empire became absorbed into the Demonic Empire as the price of victory. Several factions refused subservience to the Demon Lord and broke off into clans that now roam various parts of Erisia. The largest of these is the Hari Kar clan, which wanders the Bronzen Prairie.
+
+Orcs respect strength and glory, with warfare being intertwined with their culture. From infancy, orcish children are trained and pushed to the limit to become excellent warriors, and they often grow to become terrifying combatants. Despite their cultural beliefs, orcs do not necessarily look down on the weak, nor are the strong obligated to carry the feeble. Instead, it is expected that the strong help the weak become strong themselves, and only when those weaklings refuse to help themselves are they abandoned by society.
+
+Orcs are tough-bodied, naturally muscular, colorfully skinned individuals with large tusks jutting from their lower jaws. Typically, orcs have green skin, but their skin tones can vary from red to apricot to even pale white.
+
+### Trivia: Kai Khorigan
+
+In orcish culture, might makes right. One manifestation of this belief is their duels of honor, known as Kai Khorigan. For almost any reason, ranging from small slights to bitter grudges to even avoiding punishment for crimes, an orc can invoke a Kai Khorigan and demand a price from another individual. The challenged can, in turn, demand their own price, and the two will duel until one surrenders or can no longer fight. The winner takes their price, whether from the loser or from the loser's family if they died in combat. Technically speaking, an orc can refuse a Kai Khorigan, but doing so paints them as a coward to all of their peers, a social death sentence in orc society.
+age: Up to about 60 years on average
+type: Humanoid
+size: Medium (about 5–8 feet tall)
+speed: 30 feet
+settings: Erisia
+tags: Bonus[Damage, Speed], Revival, Special Sense[Darkvision], Temporary Hit Points
+traits:
+- trait_1: Adrenaline Rush
+  description: You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.
+
+  You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.
+- trait_2: Blood Rage
+  description: While you're Bloodied, your Speed increases by 10 feet. In addition, once on each of your turns while you're Bloodied, you can deal extra damage to a target when you hit it with a Melee weapon or an Unarmed Strike. The extra damage equals your Proficiency Bonus, and the extra damage's type is the same as the weapon's or Unarmed Strike's type.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 120 feet.
+- trait_4: Relentless Endurance
+  description: When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can't do so again until you finish a Long Rest.
+
+---
+
+name: Seelie
+id: seelie-1
+description: Hailing from the Feywood, seelies are miniature flying tricksters and the quintessential fey. Each one is born when a Feyrose, a special flower that grows exclusively in the Feywood, blooms, emerging from its center when the flower's petals unfurl. Seelies are naturally playful and mischievous, and use their innate magic to play pranks on wandering adventurers in the Feywood.
+
+Seelies have a variety of different appearances, ranging from looking like miniature elves to insect-like humanoids to even plants. One feature shared by all seelies is their insectoid wings, though even these are highly varied. Most seelies have large, colorful wings like butterflies and moths, with patterns unique to each individual, but many have translucent wings resembling those of dragonflies and bees. Regardless, with their child-like appearances and large, beady eyes, seelies are considered cute by many.
+
+### Trivia: Secret Kingdom of Ceflore
+
+Deep in the Feywood exists a hidden kingdom ruled by the Seelie Queen, the magical kingdom of Ceflore. The Seelie Queen and her Vernal Court enforce the secrecy of the kingdom and together work to protect seelies from the dangers that exist beyond the edge of the forest. Thanks to their efforts, little is known about seelies, with many common folk even considering stories about them and the Feywood legend.
+age: Up to about 80 years on average
+type: Fey, Humanoid
+size: Small (about 2–4 feet tall)
+speed: 30 feet, Fly equal to your Speed
+settings: Erisia
+tags: Buff, Condition[Invisible], Special Speed[Fly], Spellcaster
+traits:
+- trait_1: Fey Ancestry
+  description: You have Advantage on saving throws you make to avoid or end the Charmed condition.
+- trait_2: Flight
+  description: You have a Fly Speed equal to your Speed. You can't use this Fly Speed if you're wearing Medium or Heavy armor.
+- trait_3: Seelie Magic
+  description: You know the *Dancing Lights* and *Druidcraft* cantrips. When you reach certain character levels, you learn the *Faerie Fire* (character level 3) and *Invisibility* (character level 5) spells. You always have those spells prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a Long Rest. You can also cast these spells using spell slots you have of the appropriate level.
+
+  Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose the ability when you select this species).
+- trait_4: Vanishing Trick
+  description: Immediately after you take damage, you can take a Reaction to have the Invisible condition until the end of your next turn, or until you make an attack roll, deal damage, or cast a spell. As part of this Reaction, you can move up to half your Speed without provoking Opportunity Attacks.
+
+  You can use this Reaction a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 
 ---
 
