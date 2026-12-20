@@ -27,9 +27,47 @@ traits:
 
 ---
 
+name: Asura-Type War Machine
+id: asura-type-war-machine-1
+description: Forged in the depths of Vermilion Technologies's underground military research facilities, the Asura-Type War Machine is a cutting-edge weapon against humanity. Armed with pulse thrusters and blasters, the strongest batteries the megacorporation has to offer, and more arms than necessary, the war machine is akin to an all-terrain tank with near-infinite fuel and the mobility to navigate a super-urban cityscape. Whomever Vermilion Technologies deploys these against, they may as well be already dead.
+age: Up to about 100 years without maintenance on average; otherwise functionally immortal
+type: Construct, Humanoid
+size: Medium (about 4–8 feet tall), Small (about 3–4 feet tall)
+speed: 30 feet
+evolution: true
+note_evolution: Evolves from a Level 9+ [[species:automaton-1|Intelligent Construct]]
+settings: Jingyu City
+tags: Bonus[Armor Class], Forced Movement, Healing, Immunity[Poison, Exhaustion, Poisoned], Special Sense[Darkvision], Special Speed[Fly], Spellcaster
+traits:
+- trait_1: Arcane Maintenance
+  description: You can be targeted with the *Mending* spell. When the spell is cast on you, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point). You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+- trait_2: Construct Nature
+  description: You have Immunity to Poison damage and the Exhaustion and Poisoned conditions.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 60 feet.
+- trait_4: Integrated Protection
+  description: You gain a +1 bonus to your Armor Class. In addition, armor you have donned can't be removed against your will while you're alive.
+- trait_5: Pulse Cannon
+  description: You know the *Eldritch Blast* cantrip. When you cast the spell, you can push a target 5 feet away from you on a hit. Intelligence is your spellcasting ability for it.
+- trait_6: Sentry's Rest
+  description: You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 2 hours if you spend those hours in an inactive, motionless state. During this time, you appear inert but remain conscious.
+- trait_7: Six Arms
+  description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
+- trait_8: Thruster Flight
+  description: You can activate your pulse thrusters to give yourself temporary flight. As a Bonus Action, you activate your thrusters for 10 minutes or until you deactivate them (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your thrusters have no effect other than granting you a Fly Speed. Once you use this trait, you can't use it again until you finish a Long Rest.
+
+---
+
 name: Automaton
+alt: Intelligent Construct
 id: automaton-1
 description: Beneath Solachia, tucked away in the darkest corners of the city where not even devils roam, automatons labor to keep the unwaking city functioning. They have no say in their circumstances, though lacking wills of their own, most wouldn't have an opinion even if given the chance. Sometimes, however, an automaton gains an ego, whether through possession by a lost soul, the collective suffering of the city's denizens condensing into one, or some other cause.
+
+### Setting-Specific Variant (Jingyu City): Intelligent Construct
+
+Intelligent constructs are machines equipped with level 3 or higher artificial intelligence, making them capable of feeling emotions. They are typically humanoid, but can vary widely in build and function, depending on their intended purpose. Ever since the worldwide recognition of intelligent constructs as sovereign individuals, construct rights have been a subject of social debate. Unfortunately, intelligent constructs are still often treated like objects.
+
+Most intelligent constructs are equipped with an inherent understanding of Binary, the language of computers. Binary can be spoken both verbally and electronically and consists of rapid "beeps" and "boops", which represent "0" and "1", respectively.
 age: Up to about 10 years without maintenance on average; otherwise functionally immortal
 type: Construct, Humanoid
 size: Medium (about 4–8 feet tall), Small (about 3–4 feet tall)
