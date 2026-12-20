@@ -137,7 +137,7 @@ type: Humanoid, Monstrosity
 size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
 speed: 35 feet
 settings: Erisia
-tags: Healing, Proficiency[Skill], Special Sense[Darkvision], Spellcaster
+tags: Healing, Monstrous, Proficiency[Skill], Special Sense[Darkvision], Spellcaster
 traits:
 - trait_1: Abyssal Hunger
   description: As a Magic action, you can roll a number of d8s equal to your Proficiency Bonus. You regain a number of Hit Points equal to the total rolled plus your Constitution modifier (minimum of 1 Hit Point).
@@ -303,33 +303,35 @@ traits:
   description: When you take the Attack action on your turn, you can replace one of your attacks with an exhalation of magical energy in either a 15-foot Cone or a 30-foot Line that is 5 feet wide (choose the shape each time). Each creature in that area must make a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus). On a failed save, a creature takes 1d10 damage of a certain type and suffers an additional effect, both determined by your Draconic Lineage trait. On a successful save, a creature takes half as much damage. This damage increases by 1d10 when you reach character levels 5 (2d10), 11 (3d10), and 17 (4d10).
 
   You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
-- trait_2: Damage Resistance
+- trait_3: Damage Resistance
   description: You have Resistance to the damage type determined by your Draconic Lineage trait.
-- trait_3: Darkvision
+- trait_4: Darkvision
   description: You have Darkvision with a range of 60 feet.
-- trait_4: Flight
+- trait_5: Flight
   description: When you reach character level 5, your wings become strong enough to lift you off the ground. You have a Fly Speed equal to your Speed. You can't use this Fly Speed if you're wearing Medium or Heavy armor.
-- trait_5: Visage
+- trait_6: Visage
   description: As a Magic action, you can shape-shift into a Humanoid form called your visage, or back to your true form. Your visage has a specific appearance that you choose when you select this species, including your coloration, height and weight, hair length, and sex. While transformed, your Flight trait doesn't function. Transforming with this trait doesn't change your clothing, equipment, or game statistics.
 
 ---
 
-name: Dragonkin
-id: dragonkin-1
-description: Dragonkin, as their name suggests, are the humanoid descendants of Erisia's mighty elemental dragons. Like their ancestors, they are naturally powerful, wielding authority over the elements and an imposing presence befitting their heritage. Their extraordinary longevity also enables them to learn and master a wide range of skills and magicks throughout their lives. Recognizing this threat, the Demon Lord made an effort to wipe out all dragonkin, leaving only a few in the world.
+name: Goblin
+id: goblin-1
+description: Notorious across all of Erisia, goblins are known as general nuisances to adventurers and the Demonic Empire alike. Adventurers often underestimate goblins, but they are numerous and tricky to pin down in a skirmish. Many inexperienced and unprepared adventurers are quickly overwhelmed by goblin ambush parties, often losing their money, equipment, and even their lives at the hands of creatures they deemed insignificant. Indeed, while the wider world considers goblins primitive and unintelligent, goblins are, in fact, not only cunning but also possess great tenacity and ingenuity rivalling even those of hartens. However, there is some truth behind the prevailing opinion of goblins, as they tend to lack emotional control. They often act on raw impulse, whether it be out of anger, hunger, greed, or some other impetus, sometimes plunging them into dire situations of their own creation.
 
-Pure dragonkin resemble miniature bipedal dragons, characterized by colorful scales, thick-boned horns, reptilian eyes, a powerful tail, and a pair of membranous wings on their backs. However, since the Demon Lord's purge, it has become far more common to see half-dragonkin than pure-blooded ones, though it's still rare to see either. Half-dragonkin possess horns, scales, and other features similar to those of their pure-blooded counterparts, but have human-like faces and more fleshy skin, rather than reptilian faces and scaly skin.
+Goblins possess strong bonds with their communities and often rely on those bonds when individual effort fails. Sometimes, a goblin clan might even be led by a hobgoblin, also known as a goblin king, making them even more coordinated and dangerous to adventurers. It is unknown exactly how hobgoblins come to be, but it has been observed that in times of desperation, a goblin might evolve into a hobgoblin and lead their clan to prosperity, utilizing their enhanced physical abilities and intelligence for the betterment of their community.
 
-### Trivia: Founder of Modern Magic
+Goblins are typically short and lean, possess large, pointed noses and long, pointed ears, and have mouths full of sharp teeth. Their skin color is typically green, but can also be a variety of colors, such as blue, red, yellow, or white. Hobgoblins appear identical to regular goblins, except that they are taller and more muscular, making them obvious in a horde of goblins as they tower over their peers.
 
-Dragonkin have an innate affinity for magic and possess a great library of experience due to their extraordinary longevity, so it's only natural that one of their kind would eventually invent magic studies. The modern magic system was founded thousands of years ago by Managoras, a half-dragonkin and Erisia's first mage scholar. Prior magic had been based on folk rituals and pure instinct, and was generally treated as esotericism. However, Managoras learned many arcane secrets over the years and revolutionized magic by systematically compiling her knowledge into a field of study. She would then erect the Tower of Arcana, where she would teach magic to others for centuries before her passing.
-age: Up to about 800 years on average
-type: Dragon, Humanoid
-size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
-speed: 30 feet, Fly equal to your Speed
+### Trivia: Rite of Morkulz
+
+Goblin clans engage in many activities together to strengthen their bonds, but the most important of them all is the Rite of Morkulz, named after the mythical goblin king who supposedly founded it. As part of the annual rite, each member of the clan puts their blood in a bowl, and the bowl is passed around to each clan member to take a sip from. To goblins, the sharing of blood during the rite is akin to forging unbreakable familial bonds.
+age: Up to about 40 years on average
+type: Humanoid
+size: Medium (about 4–5 feet tall), Small (about 2–4 feet tall)
+speed: 30 feet
 settings: Erisia
 tags: Text
-traits:
+traits: Monstrous
 - trait_1: Text
   description: Text
 
@@ -351,7 +353,7 @@ type: Humanoid
 size: Medium (about 5–8 feet tall)
 speed: 30 feet
 settings: Erisia
-tags: Bonus[Damage, Speed], Revival, Special Sense[Darkvision], Temporary Hit Points
+tags: Bonus[Damage, Speed], Monstrous, Revival, Special Sense[Darkvision], Temporary Hit Points
 traits:
 - trait_1: Adrenaline Rush
   description: You can take the Dash action as a Bonus Action. When you do so, you gain a number of Temporary Hit Points equal to your Proficiency Bonus.
@@ -385,7 +387,7 @@ traits:
 - trait_1: Fey Ancestry
   description: You have Advantage on saving throws you make to avoid or end the Charmed condition.
 - trait_2: Flight
-  description: You have a Fly Speed equal to your Speed. You can't use this Fly Speed if you're wearing Medium or Heavy armor.
+  description: When you reach character level 5, you grow a pair of insectoid wings on your back. You have a Fly Speed equal to your Speed. You can't use this Fly Speed if you're wearing Medium or Heavy armor.
 - trait_3: Seelie Magic
   description: You know the *Dancing Lights* and *Druidcraft* cantrips. When you reach certain character levels, you learn the *Faerie Fire* (character level 3) and *Invisibility* (character level 5) spells. You always have those spells prepared. You can cast each of these spells without expending a spell slot. Once you cast either spell in this way, you can't cast that spell in this way again until you finish a Long Rest. You can also cast these spells using spell slots you have of the appropriate level.
 
@@ -411,7 +413,7 @@ type: Giant, Humanoid
 size: Medium (about 6–8 feet tall)
 speed: 35 feet
 settings: Erisia
-tags: Buff, Healing, Monstrous, Resistance[Poison], Special Sense[Darkvision]
+tags: Buff, Healing, Resistance[Poison], Special Sense[Darkvision]
 traits:
 - trait_1: Darkvision
   description: You have Darkvision with a range of 60 feet.
