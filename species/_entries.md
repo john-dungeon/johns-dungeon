@@ -38,7 +38,7 @@ settings: Solachia
 tags: Bonus[Armor Class], Healing, Immunity[Poison, Poisoned], Special Sense[Darkvision]
 traits:
 - trait_1: Arcane Maintenance
-  description: You can be targeted with the *Mending* spell. When the spell is cast on you, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum healing of 1). You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+  description: You can be targeted with the *Mending* spell. When the spell is cast on you, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point). You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 - trait_2: Construct Nature
   description: You have Immunity to Poison damage and the Poisoned condition.
 - trait_3: Darkvision
@@ -78,6 +78,41 @@ traits:
   description: You have hooves, which you can use to make Unarmed Strikes. When you use your Unarmed Strike and take the Damage option with your hooves, you deal Bludgeoning damage equal to 1d6 plus your Strength modifier instead of dealing the normal damage for your Unarmed Strike.
 - trait_4: Natural Prowess
   description: You gain proficiency in one of the following skills of your choice: Acrobatics, Animal Handling, Athletics, or Survival.
+
+---
+
+name: Demon
+id: demon-1
+description: Demons are a species of powerful curse-wielding hunters, born with an innate talent for magic and deceptive appearances, which they use with terrifying efficiency to hunt and eat humans. Demons were once solitary predators, but have learned over the centuries that cooperation with one another makes them more effective hunters and have thus organized powerful alliances. One such alliance evolved into the Demonic Empire and now threatens to destroy the known world.
+
+The longer a demon lives, the stronger it becomes as it accumulates more mana in its body. At the end of every 100 years, a demon reaches the end of its life cycle. It enters a cocoon and begins metamorphosis to evolve into a stronger form. Demon hunters seek to take advantage of this time when demons are vulnerable to exterminate them, but demons have learned to hide their cocoons well.
+
+The appearances of demons vary greatly, though they seem to imitate the features of local non-demons, such as having pointed ears like elves or fur like beastfolk. However, demons do have characteristic traits, namely their horns and unusually colored eyes. Most demons are female, but even the males tend to appear feminine. The weakest and strongest demons alike often possess more monstrous appearances, while those in between tend to resemble other humans more closely.
+
+### Trivia: Predatory Evolution
+
+Scholars of the Tower of Arcana believe that demons are predators that have evolved specifically to hunt humans. The tower's leading theory is that the demons' feminine appearances help them dissuade human attackers and exploit the empathy of their human prey. The weakest demons, being unfit, have monstrous appearances that hinder their kind's deceptive hunting tactics. However, the strongest demons do not need to rely on deception to hunt, and so they can survive despite their monstrous appearances.
+age: Up to about 100 years on average per life cycle
+type: Humanoid, Monstrosity
+size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
+speed: 35 feet
+settings: Erisia
+tags: Healing, Proficiency[Skill], Special Senses[Darkvision], Spellcaster
+traits:
+- trait_1: Abyssal Hunger
+  description: As a Magic action, you can roll a number of d8s equal to your Proficiency Bonus. You regain a number of Hit Points equal to the total rolled plus your Constitution modifier (minimum of 1 Hit Point).
+
+  As part of the Magic action, you can touch a Medium or larger creature that isn't a Construct or an Undead and that has died within the last minute. If you do so, the creature immediately decays, and you can roll an additional number of d8s equal to your Proficiency Bonus for the healing.
+
+  Once you use this trait, you can't use it again until you finish a Long Rest.
+- trait_2: Curse Magic
+  description: When you reach character level 3, you learn the *Hex* spell and always have it prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Short or Long Rest. You can also cast the spell using any spell slots you have of the appropriate level. Charisma is your spellcasting ability for it.
+- trait_3: Darkvision
+  description: You have Darkvision with a range of 120 feet.
+- trait_4: Deceitful Instincts
+  description: You have proficiency in one of the following skills of your choice: Deception, Insight, Intimidation, Performance, or Persuasion.
+- trait_5: Unsettling Presence
+  description: You know the *Thaumaturgy* cantrip. Charisma is your spellcasting ability for it.
 
 ---
 
