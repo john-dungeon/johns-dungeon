@@ -29,7 +29,7 @@ traits:
 
 name: Asura-Type War Machine
 id: asura-type-war-machine-1
-description: Forged in the depths of Vermilion Technologies's underground military research facilities, the Asura-Type War Machine is a cutting-edge weapon against humanity. Armed with pulse thrusters and blasters, the strongest batteries the megacorporation has to offer, and more arms than necessary, the war machine is akin to an all-terrain tank with near-infinite fuel and the mobility to navigate a super-urban cityscape. Whomever Vermilion Technologies deploys these against, they may as well be already dead.
+description: Forged in the depths of Vermilion Technologies's underground military research facilities, the Asura-Type War Machine is a cutting-edge weapon against humanity. Armed with pulse thrusters and blasters, the strongest batteries the megacorporation has to offer, and more arms than necessary, the war machine is akin to an all-terrain tank with fantastic fuel efficiency and the mobility to navigate a dense, super-urban cityscape. Whomever Vermilion Technologies deploys these against, they may as well be already dead.
 age: Up to about 100 years without maintenance on average; otherwise functionally immortal
 type: Construct, Humanoid
 size: Medium (about 4–8 feet tall), Small (about 3–4 feet tall)
@@ -37,14 +37,14 @@ speed: 30 feet
 evolution: true
 note_evolution: Evolves from a Level 9+ [[species:automaton-1|Intelligent Construct]]
 settings: Jingyu City
-tags: Bonus[Armor Class], Forced Movement, Healing, Immunity[Poison, Exhaustion, Poisoned], Special Sense[Darkvision], Special Speed[Fly], Spellcaster
+tags: Bonus[Armor Class], Forced Movement, Healing, Immunity[Poison, Poisoned], Special Sense[Darkvision], Special Speed[Fly], Spellcaster
 traits:
 - trait_1: Arcane Maintenance
   description: You can be targeted with the *Mending* spell. When the spell is cast on you, you can expend one of your Hit Point Dice, roll the die, and regain a number of Hit Points equal to the roll plus your Constitution modifier (minimum of 1 Hit Point). You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
 - trait_2: Construct Nature
-  description: You have Immunity to Poison damage and the Exhaustion and Poisoned conditions.
+  description: You have Immunity to Poison damage and the Poisoned condition.
 - trait_3: Darkvision
-  description: You have Darkvision with a range of 60 feet.
+  description: You have Darkvision with a range of 120 feet.
 - trait_4: Integrated Protection
   description: You gain a +1 bonus to your Armor Class. In addition, armor you have donned can't be removed against your will while you're alive.
 - trait_5: Pulse Cannon
@@ -55,6 +55,8 @@ traits:
   description: You have two extra pairs of arms, totaling six arms. Each of these arms functions as a normal arm. For example, you can use any of your arms to hold a Shield, wield a weapon, or perform the Somatic components of a spell.
 - trait_8: Thruster Flight
   description: You can activate your pulse thrusters to give yourself temporary flight. As a Bonus Action, you activate your thrusters for 10 minutes or until you deactivate them (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your thrusters have no effect other than granting you a Fly Speed. Once you use this trait, you can't use it again until you finish a Long Rest.
+- trait_9: Tireless
+  description: You don't gain Exhaustion levels from dehydration, malnutrition, or suffocation.
 
 ---
 
@@ -228,7 +230,7 @@ traits:
 - trait_3: Darkvision
   description: You have Darkvision with a range of 60 feet (if you selected the Light Elf lineage) or 120 feet (if you selected the Dark Elf lineage).
 - trait_4: Keen Senses
-  description: You have proficiency in the Insight, Perception, or Survival skill.
+  description: You have proficiency in one of the following skills of your choice: Insight, Perception, or Survival.
 
 ---
 
