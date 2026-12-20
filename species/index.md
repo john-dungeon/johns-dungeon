@@ -21,3 +21,8 @@ An Alteration is a special category of species that grants additional traits to 
 An Evolution is a special category of species that can't be chosen when you create a character. Instead, you can evolve by fulfilling certain conditions during a campaign, changing your species to the Evolution. The conditions for evolving are specified in the Evolution's description, but they may be determined by the DM instead.
 
 </details>
+<summary markdown="span">**Monstrous Species**</summary>
+
+A monstrous species is not a formal category. Rather, the label serves as a warning to any player who chooses it. Monstrous species are generally considered enemies in the setting that they're part of, which may provide a compelling backstory or potential roadblocks in a campaign.
+
+</details>
