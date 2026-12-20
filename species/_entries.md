@@ -97,7 +97,7 @@ type: Humanoid, Monstrosity
 size: Medium (about 4–8 feet tall), Small (about 2–4 feet tall)
 speed: 35 feet
 settings: Erisia
-tags: Healing, Proficiency[Skill], Special Senses[Darkvision], Spellcaster
+tags: Healing, Proficiency[Skill], Special Sense[Darkvision], Spellcaster
 traits:
 - trait_1: Abyssal Hunger
   description: As a Magic action, you can roll a number of d8s equal to your Proficiency Bonus. You regain a number of Hit Points equal to the total rolled plus your Constitution modifier (minimum of 1 Hit Point).
