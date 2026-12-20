@@ -75,7 +75,7 @@
 {{ sps_tagline }}{{ sps_description }}
 {%- if sps_block != "" or sps_traits != "" %}
 
-### {{ sps_name }} Traits
+## {{ sps_name }} Traits
 {{ sps_block }}
 
 {{ sps_intro }}
