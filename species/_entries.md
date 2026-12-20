@@ -72,7 +72,7 @@ age: Up to about 10 years without maintenance on average; otherwise functionally
 type: Construct, Humanoid
 size: Medium (about 4–8 feet tall), Small (about 3–4 feet tall)
 speed: 30 feet
-settings: Solachia
+settings: Jingyu City, Solachia
 tags: Bonus[Armor Class], Healing, Immunity[Poison, Poisoned], Special Sense[Darkvision]
 traits:
 - trait_1: Arcane Maintenance
