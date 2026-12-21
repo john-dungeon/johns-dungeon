@@ -376,9 +376,9 @@ traits:
 
   When you take the Help action with this trait, you can choose one of the following options:
 
-  **Coordinated Attack.** When you use the Assist an Attack Roll option of your Help action, you can take a Reaction to make one attack or Unarmed Strike against the enemy you're distracting immediately after an ally makes an attack roll against that enemy.
+  **Coordinated Attack.** When you take the Help action to assist an ally's attack roll against an enemy, you can take a Reaction to make one attack or Unarmed Strike against that enemy immediately after an ally makes an attack roll against the enemy.
 
-  **Coordinated Effort.** When you use the Assist an Ability Check option of your Help action, the ally you help gains a bonus to the next ability check they make before the start of your next turn with the chosen skill or tool. The bonus equals your Proficiency Bonus.
+  **Coordinated Effort.** When you take the Help action to assist an ally's ability check, that ally gains a bonus to the next ability check they make before the start of your next turn with the chosen skill or tool. The bonus equals your Proficiency Bonus.
 - trait_6: Royal Authority
   description: You have Advantage on saving throws you make to avoid or end the Charmed condition.
 - trait_7: Strength in Unity
