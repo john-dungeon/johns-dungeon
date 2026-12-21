@@ -8,7 +8,7 @@ type: Celestial, Humanoid
 size: Medium (about 6–8 feet tall)
 speed: 35 feet
 settings: Chayu
-tags: Area[Sphere], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
+tags: Area[Sphere], Bonus[Ability Check, Attack Roll, Saving Throw], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
 traits:
 - trait_1: Asura's Ambition
   description: When you reach character level 3, you choose one of the following benefits, representing your ambition; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:
@@ -166,7 +166,7 @@ Dwarves are short and stout, built for navigating small subterranean crevices. A
 
 Dwarves and elves share a mutual grudge that spans millennia, lasting so long because of both species' long lifespans. Though its origins have long been forgotten, few find the feud surprising. Dwarves champion mastery over stone and steel, determined to shape the world in their image, while elves revere the untouched beauty of the natural world, even worshiping it in folk religions. Such opposing ideals have fueled conflict for generations, whatever first ignited it. Several attempts have been made to unite the two species in harmony, but no truce has ever lasted longer than a few years.
 age: Up to about 240 years on average
-type: Humanoid
+type: Humanoid (Dwarf)
 size: Medium (about 4–5 feet tall), Small (about 2–4 feet tall)
 speed: 30 feet
 settings: Erisia
@@ -199,7 +199,7 @@ Elves are lean, lack body hair, and possess long, pointed ears. They possess con
 
 Nature spirits are avatars of physical aspects of the world, such as lakes, mountains, and forests. A nature spirit manifests when nature roots itself in the world and grows an ego. They channel magical energy from their surroundings, growing stronger as they consolidate their identities and root themselves deeper into their fixture in the world. Nature spirits die only when their physical aspects cease to be. Elves, having formed strong symbiotic relationships with nature spirits over generations, are keen on protecting nature from outsiders in an effort to preserve their spirit allies.
 age: Up to about 320 years on average
-type: Humanoid
+type: Humanoid (Elf)
 size: Medium (about 4–7 feet tall), Small (about 2–4 feet tall)
 speed: 30 feet
 settings: Erisia
@@ -271,7 +271,7 @@ traits:
 
 name: Dragonkin
 id: dragonkin-1
-description: Dragonkin, as their name suggests, are the humanoid descendants of Erisia's mighty elemental dragons. Like their ancestors, they are naturally powerful, wielding authority over the elements and an imposing presence befitting their heritage. Their extraordinary longevity also enables them to learn and master a wide range of skills and magicks throughout their lives. Recognizing this threat, the Demon Lord made an effort to wipe out all dragonkin, leaving only a few in the world.
+description: Dragonkin, as their name suggests, are the humanoid descendants of Erisia's mighty elemental dragons. Like their ancestors, they are naturally powerful, wielding authority over the elements and an imposing presence befitting their heritage. Their extraordinary longevity also enables them to learn and master a wide range of skills and magics throughout their lives. Recognizing this threat, the Demon Lord made an effort to wipe out all dragonkin, leaving only a few in the world.
 
 Pure dragonkin resemble miniature bipedal dragons, characterized by colorful scales, thick-boned horns, reptilian eyes, a powerful tail, and a pair of membranous wings on their backs. However, since the Demon Lord's purge, it has become far more common to see half-dragonkin than pure-blooded ones, though it's still rare to see either. Half-dragonkin possess horns, scales, and other features similar to those of their pure-blooded counterparts, but have human-like faces and more fleshy skin, rather than reptilian faces and scaly skin.
 
@@ -325,15 +325,66 @@ Goblins are typically short and lean, possess large, pointed noses and long, poi
 ### Trivia: Rite of Morkulz
 
 Goblin clans engage in many activities together to strengthen their bonds, but the most important of them all is the Rite of Morkulz, named after the mythical goblin king who supposedly founded it. As part of the annual rite, each member of the clan puts their blood in a bowl, and the bowl is passed around to each clan member to take a sip from. To goblins, the sharing of blood during the rite is akin to forging unbreakable familial bonds.
-age: Up to about 40 years on average
-type: Humanoid
+age: Up to about 20 years on average
+type: Humanoid (Goblinoid)
 size: Medium (about 4–5 feet tall), Small (about 2–4 feet tall)
 speed: 30 feet
 settings: Erisia
-tags: Text
-traits: Monstrous
-- trait_1: Text
-  description: Text
+tags: Bonus[Ability Check, Attack, Saving Throw], Monstrous, Special Sense[Darkvision]
+traits:
+- trait_1: Coordinated Maneuver
+  description: When you hit a creature with an attack roll, you can choose a willing ally within 30 feet of you who can see or hear you. That ally can use its Reaction to move up to half its Speed without provoking Opportunity Attacks from the target of your attack. You can use this benefit only once on each of your turns.
+
+  You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.
+- trait_2: Darkvision
+  description: You have Darkvision with a range of 120 feet.
+- trait_3: Nimble Escape
+  description: You can take the Disengage or Hide action as a Bonus Action.
+- trait_4: Strength in Unity
+  description: If you fail a D20 Test, you can gain a bonus to the roll equal to the number of allies you can see within 30 feet of you who don't have the Incapacitated condition (maximum bonus of +5).
+
+  Once you use this trait, you can't use it again until you finish a Short or Long Rest.
+
+---
+
+name: Hobgoblin
+id: hobgoblin-1
+description: Hobgoblins arise from times of hardship for the sole purpose of leading their clans to prosperity. Specifically, as determined by the archlich and Demon Lord's royal mage, Igris del Karne, through brutal experimentation, a goblin subject to enough stress has a chance to unlock latent genes in its body, triggering a sudden development in mental and physical capacity as well as the ability to exert limited control over its fellow goblins. This organization of leadership exponentially improves a goblin clan's chance of survival in the short term, but also paints a target on them for adventurers and rival clans.
+age: Up to about 60 years on average
+type: Humanoid (Goblinoid)
+size: Medium (about 4–7 feet tall)
+speed: 30 feet
+evolution: true
+note_evolution: Evolves from a Level 5+ [[species:goblin-1|Goblin]] with 5 Exhaustion levels
+settings: Erisia
+tags: Bonus[Ability Check, Attack, Saving Throw], Buff, Monstrous, Special Sense[Darkvision], Spellcaster
+traits:
+- trait_1: Coordinated Maneuver
+  description: When you hit a creature with an attack roll, you can choose a willing ally within 30 feet of you who can see or hear you. That ally can use its Reaction to move up to half its Speed without provoking Opportunity Attacks from the target of your attack. You can use this benefit only once on each of your turns.
+
+  You can use this trait a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Short or Long Rest.
+- trait_2: Darkvision
+  description: You have Darkvision with a range of 120 feet.
+- trait_3: King's Command
+  description: You can cast the *Suggestion* spell without requiring spell components or Concentration (no action required), targeting a Goblinoid that isn't a Hobgoblin. Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose the ability when you evolve into this species).
+
+  Once you use this trait, you can't use it again until you finish a Short or Long Rest.
+- trait_4: Nimble Escape
+  description: You can take the Disengage or Hide action as a Bonus Action.
+- trait_5: One for All
+  description: You can take the Help action as a Bonus Action. You can do so a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest.
+
+  When you take the Help action with this trait, you can choose one of the following options:
+
+  **Coordinated Attack.** When you use the Assist an Attack Roll option of your Help action, you can take a Reaction to make one attack or Unarmed Strike against the enemy you're distracting immediately after an ally makes an attack roll against that enemy.
+
+  **Coordinated Effort.** When you use the Assist an Ability Check option of your Help action, the ally you help gains a bonus to the next ability check they make before the start of your next turn with the chosen skill or tool. The bonus equals your Proficiency Bonus.
+- trait_6: Royal Authority
+  description: You have Advantage on saving throws you make to avoid or end the Charmed condition.
+- trait_7: Strength in Unity
+  description: If you fail a D20 Test, you can gain a bonus to the roll equal to the number of allies you can see within 30 feet of you who don't have the Incapacitated condition (maximum bonus of +5).
+
+  Once you use this trait, you can't use it again until you finish a Short or Long Rest.
 
 ---
 
@@ -349,7 +400,7 @@ Orcs are tough-bodied, naturally muscular, colorfully skinned individuals with l
 
 In orcish culture, might makes right. One manifestation of this belief is their duels of honor, known as Kai Khorigan. For almost any reason, ranging from small slights to bitter grudges to even avoiding punishment for crimes, an orc can invoke a Kai Khorigan and demand a price from another individual. The challenged can, in turn, demand their own price, and the two will duel until one surrenders or can no longer fight. The winner takes their price, whether from the loser or from the loser's family if they died in combat. Technically speaking, an orc can refuse a Kai Khorigan, but doing so paints them as a coward to all of their peers, a social death sentence in orc society.
 age: Up to about 60 years on average
-type: Humanoid
+type: Humanoid (Orc)
 size: Medium (about 5–8 feet tall)
 speed: 30 feet
 settings: Erisia
