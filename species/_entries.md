@@ -8,7 +8,7 @@ type: Celestial, Humanoid
 size: Medium (about 6–8 feet tall)
 speed: 35 feet
 settings: Chayu
-tags: Area[Sphere], Bonus[Ability Check, Attack Roll, Saving Throw], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
+tags: Area[Sphere], Bonus[Ability Check, Attack, Saving Throw], Buff, Obscured Area[Heavily Obscured], Resistance[Radiant], Teleportation
 traits:
 - trait_1: Asura's Ambition
   description: When you reach character level 3, you choose one of the following benefits, representing your ambition; you can use the chosen benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest:
