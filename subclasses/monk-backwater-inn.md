@@ -25,7 +25,7 @@ You have amassed several unique skills during your time as an innkeeper, gaining
 ***Emergency Measures.*** You gain proficiency with improvised weapons, which are considered Monk weapons for you.
 
 ## Level 3: Protect the Customer
-If a creature you can see makes an attack roll against a target within 30 feet of you other than yourself, you can take a Reaction to move up to half your Speed toward that target without provoking Opportunity Attacks. If you end the movement within 5 feet of the target and within the reach or range of the attack, you can become the target of the attack roll instead. If the trigger for your Deflect Attacks feature is then met, you can use it as part of the same Reaction for this feature.
+If a creature you can see makes an attack roll against a target within 30 feet of you other than yourself, you can take a Reaction to move up to half your Speed toward that target without provoking Opportunity Attacks. If you end the movement within 5 feet of that target, you can swap places with it and become the target of the triggering attack roll instead. If the trigger for your Deflect Attacks feature is then met, you can use it as part of the same Reaction for this feature.
 
 ## Level 6: Pacify the Rowdy
 When you redirect an attack's force with your Deflect Attacks feature, it deals extra damage equal to one roll of your Martial Arts die. In addition, a creature that succeeds on its save against your Deflect Attacks feature still takes half of the damage.
