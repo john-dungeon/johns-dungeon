@@ -140,9 +140,9 @@ settings: Erisia
 tags: Healing, Monstrous, Proficiency[Skill], Special Sense[Darkvision], Spellcaster
 traits:
 - trait_1: Abyssal Hunger
-  description: As a Magic action, you can roll a number of d8s equal to your Proficiency Bonus. You regain a number of Hit Points equal to the total rolled plus your Constitution modifier (minimum of 1 Hit Point).
+  description: As a Magic action, you can roll a number of d6s equal to your Proficiency Bonus and regain a number of Hit Points equal to the roll's total.
 
-  As part of the Magic action, you can touch a Medium or larger creature that isn't a Construct or an Undead and that has died within the last minute. If you do so, the creature immediately decays, and you can roll an additional number of d8s equal to your Proficiency Bonus for the healing.
+  Alternatively, you can spend 10 minutes to consume a dead creature. To be eligible, the creature must not be a Construct or an Undead, and it must be at least your size but no more than one size larger than you. When you finish consuming the creature, you can roll a number of d6s equal to the creature's Challenge Rating (round up) (or its level if it doesn't have a Challenge Rating). You regain a number of Hit Points equal to the roll's total. Consuming a creature in this way provides enough nourishment to sustain you for three days.
 
   Once you use this trait, you can't use it again until you finish a Long Rest.
 - trait_2: Curse Magic
@@ -475,6 +475,6 @@ traits:
 - trait_4: Troll Resilience
   description: You have Resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the Poisoned condition.
 - trait_5: Vital Surge
-  description: As a Bonus Action, you can roll a number of d4s equal to two times your Proficiency Bonus. You regain a number of Hit Points equal to the roll's total. Once you use this trait, you can't do so again until you finish a Long Rest, and your Regeneration trait doesn't function until you finish a Short or Long Rest.
+  description: As a Bonus Action, you can roll a number of d6s equal to two times your Proficiency Bonus and regain a number of Hit Points equal to the roll's total. Once you use this trait, you can't do so again until you finish a Long Rest, and your Regeneration trait doesn't function until you finish a Short or Long Rest.
 
 ---
