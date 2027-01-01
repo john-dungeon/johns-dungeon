@@ -469,7 +469,7 @@ attunement: false
 cost: 50
 weight: 0
 tags: Consumable, Debuff, Tribute
-description: This aquamarine rose has an ambiguous, indescribable smell and is surrounded by a veil of Transmutation magic. As a Utilize action, you can eat the rose, magically distorting your face for 1 hour. While your facial features are distorted, your face appears flat and resembles a crudely drawn smiley face, and you are unable to make other expressions. At the end of the duration, your face returns to normal.
+description: This aquamarine rose has an ambiguous, indescribable smell and is surrounded by a veil of magic of the Transmutation school. As a Utilize action, you can eat the rose, magically distorting your face for 1 hour. While your facial features are distorted, your face appears flat and resembles a crudely drawn smiley face, and you are unable to make other expressions. At the end of the duration, your face returns to normal.
 
 If you steep the rose's petals in hot water for at least 10 minutes, you can create a blue rose tea (8 ounces). As a Utilize action, you can drink the tea and gain the rose's effects for 4 hours.
 
