@@ -934,7 +934,7 @@ attunement: false
 cost: 100
 weight: 0
 tags: Area[Emanation], Light[Bright Light, Dim Light], Tribute
-description: This pebble has a green luster and a strange smell that faintly exudes from it, specifically evoking memories of a busy seaside tavern, even if you've never been to one before. Whenever a Goblinoid, Orc, or another green-skinned Humanoid or human-shaped creature enters a 120-foot Emanation around the pebble, the pebble glows and sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The pebble returns to normal if no creatures of those kinds are in the Emanation.
+description: This pebble has a green luster and a strange smell that faintly exudes from it, specifically evoking memories of a busy seaside tavern, even if you've never been to one before. Whenever a Goblinoid, Orc, or another green-skinned Humanoid enters a 120-foot Emanation around the pebble, the pebble glows and sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. The pebble returns to normal if no creatures of those kinds are in the Emanation.
 
 ---
 
