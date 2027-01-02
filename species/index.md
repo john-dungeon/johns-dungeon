@@ -18,7 +18,7 @@ An Alteration is a special category of species that grants additional traits to 
 <details markdown="1">
 <summary markdown="span">**Evolutions**</summary>
 
-An Evolution is a special category of species that can't be chosen when you create a character. Instead, you can evolve by fulfilling certain conditions during a campaign, changing your species to the Evolution. The conditions for evolving are specified in the Evolution's description, but they may be determined by the DM instead.
+An Evolution is a special category of species that can't be chosen when you create a character. Instead, you can evolve by fulfilling certain conditions during a campaign, changing your species to the Evolution if both you and the DM agree to do so. The conditions for evolving are specified in the Evolution's description, but they may be determined by the DM instead.
 
 </details>
 
